@@ -1,0 +1,67 @@
+[
+  {
+    "title": "All the Time in the World",
+    "file": "all-the-time-in-the-world.mp3",
+    "sourceFile": "All the Time in the World.mp3",
+    "id": "fenumion/all-the-time-in-the-world",
+    "change": "added",
+    "playlist": "i-am",
+    "bytes": 6833096,
+    "sha256": "cc2eb3751c14d29d622c2b0c0df08a964c96d24faf1a5c43a84431ea9e168226",
+    "durationSeconds": 309.72,
+    "sunoUrl": "https://suno.com/song/95131c9f-b220-40d4-9027-6e22fa0637fc",
+    "playlistReason": "Character ballad: Wren, Olokun/pana and Swift Foot references match the public Vaemyr profile; inferred subject, not a canonical event source."
+  },
+  {
+    "title": "Big Krone",
+    "file": "big-krone.mp3",
+    "sourceFile": "Big Krone.mp3",
+    "id": "fenumion/big-krone",
+    "change": "added",
+    "playlist": "fenumion-rhymes",
+    "bytes": 4206750,
+    "sha256": "77d653a1fe91e5fd29d5ed4680d26b408d033abe5e757c5a7e2d232eda15cbc6",
+    "durationSeconds": 184.03,
+    "sunoUrl": "https://suno.com/song/ab0639b7-1161-4f0b-88e4-d8333b7bdbc3",
+    "playlistReason": "Rap/hip-hop style metadata; owner requested Fenustyle Rhymes."
+  },
+  {
+    "title": "Gardener Runs the Game",
+    "file": "gardener-runs-the-game.mp3",
+    "sourceFile": "Gardener Runs the Game.mp3",
+    "id": "fenumion/gardener-runs-the-game",
+    "change": "added",
+    "playlist": "fenumion-rhymes",
+    "bytes": 5388674,
+    "sha256": "1f20c007620c197ee5bc16d0744496807262e4c8342097a8b507ecfccb6fa886",
+    "durationSeconds": 235.1,
+    "sunoUrl": "https://suno.com/song/f05aba77-8754-4c96-8ce7-5523c9d49f7c",
+    "playlistReason": "Rap/hip-hop style metadata; owner requested Fenustyle Rhymes."
+  },
+  {
+    "title": "The Gardener",
+    "file": "the-gardener.mp3",
+    "sourceFile": "The Gardener.mp3",
+    "id": "fenumion/the-gardener",
+    "change": "added",
+    "playlist": "fenumion-rhymes",
+    "bytes": 5398640,
+    "sha256": "f9eaebbac8ef1f293b280d5cca170ea9765fb56f5efe44d2d559bef4afb0472d",
+    "durationSeconds": 233.64,
+    "sunoUrl": "https://suno.com/song/c2880b77-d6fa-4fb3-836c-48589ac203b4",
+    "playlistReason": "Rap/hip-hop style metadata; owner requested Fenustyle Rhymes."
+  },
+  {
+    "title": "Usa La Cabeza",
+    "file": "usa-la-cabeza.mp3",
+    "sourceFile": "Usa La Cabeza.mp3",
+    "id": "fenumion/usa-la-cabeza",
+    "change": "added",
+    "playlist": "fenumion-rhymes",
+    "bytes": 4774927,
+    "sha256": "906feece1365d00ac518bad8dd5eb6f977895ffd375c487a3b0d1254e4d84228",
+    "durationSeconds": 204.43,
+    "sunoUrl": "https://suno.com/song/fa3209e8-0134-46ab-ad6a-de963f57beb8",
+    "playlistReason": "Rap/hip-hop style metadata; owner requested Fenustyle Rhymes."
+  }
+]

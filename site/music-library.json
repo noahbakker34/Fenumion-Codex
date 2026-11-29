@@ -26,6 +26,12 @@
       "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e5ac95ca3bd3ef64538ac4c0bb051a6f54dc0518/site/assets/music/fenumion/aiya-elen-sila.mp3"
     },
     {
+      "id": "fenumion/all-the-time-in-the-world",
+      "title": "All the Time in the World",
+      "style": "fenumion",
+      "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion/all-the-time-in-the-world.mp3"
+    },
+    {
       "id": "fenumion/aria-before-the-crown",
       "title": "Aria Before the Crown",
       "style": "fenumion",
@@ -36,6 +42,12 @@
       "title": "Babel",
       "style": "fenumion",
       "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e5ac95ca3bd3ef64538ac4c0bb051a6f54dc0518/site/assets/music/fenumion/babel.mp3"
+    },
+    {
+      "id": "fenumion/big-krone",
+      "title": "Big Krone",
+      "style": "fenumion",
+      "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion/big-krone.mp3"
     },
     {
       "id": "fenumion/breath-of-the-wild",
@@ -102,6 +114,12 @@
       "title": "Gael",
       "style": "fenumion",
       "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e5ac95ca3bd3ef64538ac4c0bb051a6f54dc0518/site/assets/music/fenumion/gael.mp3"
+    },
+    {
+      "id": "fenumion/gardener-runs-the-game",
+      "title": "Gardener Runs the Game",
+      "style": "fenumion",
+      "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion/gardener-runs-the-game.mp3"
     },
     {
       "id": "fenumion/go-gently-friend",
@@ -296,6 +314,12 @@
       "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e3c120ef41db27de35d265c11e859447794712ca/site/assets/music/fenumion/the-entrance.mp3"
     },
     {
+      "id": "fenumion/the-gardener",
+      "title": "The Gardener",
+      "style": "fenumion",
+      "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion/the-gardener.mp3"
+    },
+    {
       "id": "fenumion/the-horrors-of-the-void",
       "title": "The Horrors of the Void",
       "style": "fenumion",
@@ -324,6 +348,12 @@
       "title": "The Void",
       "style": "fenumion",
       "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e5ac95ca3bd3ef64538ac4c0bb051a6f54dc0518/site/assets/music/fenumion/the-void.mp3"
+    },
+    {
+      "id": "fenumion/usa-la-cabeza",
+      "title": "Usa La Cabeza",
+      "style": "fenumion",
+      "url": "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion/usa-la-cabeza.mp3"
     },
     {
       "id": "fenumion/will-babel-claim-you",
@@ -1177,12 +1207,14 @@
       "id": "fenumion",
       "name": "All Fenumion songs",
       "collection": "custom",
-      "description": "Custom Fenumion · Suno · 54 tracks.",
+      "description": "Custom Fenumion · Suno · 59 tracks.",
       "track_ids": [
         "fenumion/adventure",
         "fenumion/aiya-elen-sila",
+        "fenumion/all-the-time-in-the-world",
         "fenumion/aria-before-the-crown",
         "fenumion/babel",
+        "fenumion/big-krone",
         "fenumion/breath-of-the-wild",
         "fenumion/carmen-and-paco",
         "fenumion/carry-the-flame",
@@ -1194,6 +1226,7 @@
         "fenumion/follow-the-moon",
         "fenumion/four-came-in",
         "fenumion/gael",
+        "fenumion/gardener-runs-the-game",
         "fenumion/go-gently-friend",
         "fenumion/i-am-adelia",
         "fenumion/i-am-aria",
@@ -1226,11 +1259,13 @@
         "fenumion/send-us-out-to-die",
         "fenumion/the-battle-approaches",
         "fenumion/the-entrance",
+        "fenumion/the-gardener",
         "fenumion/the-horrors-of-the-void",
         "fenumion/the-horrors-of-the-void-2",
         "fenumion/the-march-goes-on",
         "fenumion/the-reckoning",
         "fenumion/the-void",
+        "fenumion/usa-la-cabeza",
         "fenumion/will-babel-claim-you",
         "fenumion/zarathis"
       ],
@@ -1240,8 +1275,9 @@
       "id": "i-am",
       "name": "I Am",
       "collection": "custom",
-      "description": "Custom Fenumion · Suno · 16 tracks.",
+      "description": "Custom Fenumion · Suno · 17 tracks.",
       "track_ids": [
+        "fenumion/all-the-time-in-the-world",
         "fenumion/follow-the-moon",
         "fenumion/i-am-adelia",
         "fenumion/i-am-aria",
@@ -1288,6 +1324,19 @@
         "fenumion/the-horrors-of-the-void",
         "fenumion/the-horrors-of-the-void-2",
         "fenumion/the-void"
+      ],
+      "shuffle": false
+    },
+    {
+      "id": "fenumion-rhymes",
+      "name": "Fenustyle Rhymes",
+      "collection": "custom",
+      "description": "Custom Fenumion · Suno · 4 tracks.",
+      "track_ids": [
+        "fenumion/big-krone",
+        "fenumion/gardener-runs-the-game",
+        "fenumion/the-gardener",
+        "fenumion/usa-la-cabeza"
       ],
       "shuffle": false
     },

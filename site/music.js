@@ -4,6 +4,7 @@ const FENUMION_MUSIC_BASE = "https://raw.githubusercontent.com/noahbakker34/Fenu
 const FENUMION_ADDITIONAL_MUSIC_BASE = "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/d10fccb4981d26359ec4798946f421b623414afe/site/assets/music/fenumion";
 
 const FENUMION_NOVEMBER_MUSIC_BASE = "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/e3c120ef41db27de35d265c11e859447794712ca/site/assets/music/fenumion";
+const FENUMION_NOVEMBER_29_MUSIC_BASE = "https://raw.githubusercontent.com/noahbakker34/Fenumion-Codex/6e2587e3437121a41fa08c81b4731fbb2b4a2460/site/assets/music/fenumion";
 const refreshedFenumionFiles = new Set(["i-am-fenwick.mp3", "the-battle-approaches.mp3"]);
 
 const musicStyles = [
@@ -12,6 +13,7 @@ const musicStyles = [
   { id: "i-am", label: "I Am", collection: "custom" },
   { id: "prima", label: "Prima", collection: "custom" },
   { id: "fenumion-void", label: "Void", collection: "custom" },
+  { id: "fenumion-rhymes", label: "Fenustyle Rhymes", collection: "custom" },
   { id: "fenumion-tales", label: "Tales & Remembrance", collection: "custom" },
   { id: "fenumion-places", label: "Places & Journeys", collection: "custom" },
   { id: "fenumion-peril", label: "Peril & Resolve", collection: "custom" },
@@ -256,8 +258,31 @@ const novemberFenumionSongs = [
   ]
 ].map(([title, file]) => ({ title, file, style: "fenumion", src: `${FENUMION_NOVEMBER_MUSIC_BASE}/${file}` }));
 
+const lateNovemberFenumionSongs = [
+  [
+    "All the Time in the World",
+    "all-the-time-in-the-world.mp3"
+  ],
+  [
+    "Big Krone",
+    "big-krone.mp3"
+  ],
+  [
+    "Gardener Runs the Game",
+    "gardener-runs-the-game.mp3"
+  ],
+  [
+    "The Gardener",
+    "the-gardener.mp3"
+  ],
+  [
+    "Usa La Cabeza",
+    "usa-la-cabeza.mp3"
+  ]
+].map(([title, file]) => ({ title, file, style: "fenumion", src: `${FENUMION_NOVEMBER_29_MUSIC_BASE}/${file}` }));
+
 // Prima membership follows the checked Hardanger fiddle generation prompts.
-// See docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_13.json and SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_26.json.
+// See the dated SOUNDTRACK_INSTRUMENT_REVIEW JSON receipts for 13, 26 and 29 November 2026.
 const primaMusicFiles = new Set([
   "prima-adventure.mp3",
   "prima-battle-at-home.mp3",
@@ -272,6 +297,9 @@ const primaMusicFiles = new Set([
 
 // Editorial listening groups: these memberships make no new lore claims.
 const fenumionListeningPlaylists = {
+  "fenumion-rhymes": new Set([
+    "big-krone.mp3", "gardener-runs-the-game.mp3", "the-gardener.mp3", "usa-la-cabeza.mp3"
+  ]),
   "fenumion-void": new Set([
     "the-void.mp3", "the-horrors-of-the-void.mp3", "the-horrors-of-the-void-2.mp3"
   ]),
@@ -290,8 +318,9 @@ const fenumionListeningPlaylists = {
   ])
 };
 
-// Owner-confirmed character songs whose titles do not start with I Am. Follow the Moon is about Nuru.
-const characterMusicFiles = new Set(["saint-anky.mp3", "follow-the-moon.mp3"]);
+// Character songs retain their supplied titles. The owner identifies Follow the Moon as Nuru.
+// All the Time in the World matches Vaemyr’s Wren, Olokun and Swift Foot story.
+const characterMusicFiles = new Set(["saint-anky.mp3", "follow-the-moon.mp3", "all-the-time-in-the-world.mp3"]);
 
 function musicPlaylistIncludes(track, playlist) {
   const custom = track.style === "fenumion";
@@ -451,7 +480,7 @@ const fenumionSoundtrack = [
   ["Viking Encampment", "viking-encampment.mp3"],
   ["Viking War", "viking-war.mp3"]
 ].map(([title, file]) => ({ title, file, style: classifyMusicStyle(title), src: `${FENUMION_MUSIC_BASE}/action-drama/${file}` }))
-  .concat(fenumionSongs, additionalFenumionSongs, novemberFenumionSongs)
+  .concat(fenumionSongs, additionalFenumionSongs, novemberFenumionSongs, lateNovemberFenumionSongs)
   .sort((a, b) => {
     const styleOrder = musicStyles.findIndex(style => style.id === a.style) - musicStyles.findIndex(style => style.id === b.style);
     return styleOrder || a.title.localeCompare(b.title);

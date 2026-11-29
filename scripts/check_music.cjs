@@ -4,8 +4,9 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
 const novemberAdditions=require('../docs/SOUNDTRACK_ADDITIONS_2026_11_26.json');
-const additions=[...require('../docs/SOUNDTRACK_ADDITIONS_2026_11_13.json'),...novemberAdditions];
-const instrumentReview={songs:[...require('../docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_13.json').songs,...require('../docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_26.json').songs]};
+const lateNovemberAdditions=require('../docs/SOUNDTRACK_ADDITIONS_2026_11_29.json');
+const additions=[...require('../docs/SOUNDTRACK_ADDITIONS_2026_11_13.json'),...novemberAdditions,...lateNovemberAdditions];
+const instrumentReview={songs:[...require('../docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_13.json').songs,...require('../docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_26.json').songs,...require('../docs/SOUNDTRACK_INSTRUMENT_REVIEW_2026_11_29.json').songs]};
 const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
 (async()=>{
  const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
@@ -25,7 +26,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
   const group=page.locator('#music-style'),track=page.locator('#music-track-select');
   assert(await page.locator('#music-audio').evaluate(audio=>audio.paused),'no autoplay on entry');
   await group.selectOption('i-am');
-  const characterTitles=await track.locator('option').allTextContents();assert.equal(characterTitles.length,16);assert(characterTitles.includes('Saint Anky'));assert(characterTitles.includes('Follow the Moon'));assert(characterTitles.every(title=>/^I Am |^Saint Anky$|^Follow the Moon$/.test(title)));
+  const characterTitles=await track.locator('option').allTextContents();assert.equal(characterTitles.length,17);assert(characterTitles.includes('Saint Anky'));assert(characterTitles.includes('Follow the Moon'));assert(characterTitles.includes('All the Time in the World'));assert(characterTitles.every(title=>/^I Am |^Saint Anky$|^Follow the Moon$|^All the Time in the World$/.test(title)));
   assert.equal(await page.locator('#music-style-label').textContent(),'I Am');
   await track.selectOption('saint-anky.mp3');assert(await page.locator('#music-audio').evaluate(audio=>audio.paused),'selection does not start playback');
   await page.locator('#music-play').click();await page.waitForFunction(()=>!musicAudio.paused&&musicAudio.currentTime>.3);
@@ -37,7 +38,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
   await page.locator('#music-previous').click();assert.notEqual(await track.inputValue(),'saint-anky.mp3');
   await page.locator('#music-next').click();assert.equal(await track.inputValue(),'saint-anky.mp3','next stays inside the playlist');
   await page.locator('#music-audio').evaluate(audio=>audio.dispatchEvent(new Event('ended')));await page.waitForFunction(()=>musicTrackSelect.value!=="saint-anky.mp3");
-  assert.equal(await track.inputValue(),'follow-the-moon.mp3','loop wraps at the end of the character playlist');
+  assert.equal(await track.inputValue(),'all-the-time-in-the-world.mp3','loop wraps at the end of the character playlist');
   await page.locator('#music-audio').evaluate(audio=>audio.pause());
   await track.selectOption('saint-anky.mp3');await page.locator('#music-loop').click();await page.locator('#music-audio').evaluate(audio=>audio.dispatchEvent(new Event('ended')));
   assert.equal(await page.locator('#music-status').innerText(),'Playlist complete');assert.equal(await track.inputValue(),'saint-anky.mp3');
@@ -50,22 +51,23 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
   assert.equal(await page.locator('#music-style-label').textContent(),'Prima');
   await track.selectOption('the-march-goes-on.mp3');await page.waitForTimeout(50);assert.equal(await page.locator('#music-title').textContent(),'The March Goes On','calendar formatting preserves song titles');
   await track.selectOption('prima-strings-alternate.mp3');await group.selectOption('fenumion');assert.equal(await track.inputValue(),'prima-strings-alternate.mp3','overlapping collection retains current song');
-  assert.equal(await page.locator('#music-style-label').textContent(),'All Fenumion songs');assert.equal(await track.locator('option').count(),54);
+  assert.equal(await page.locator('#music-style-label').textContent(),'All Fenumion songs');assert.equal(await track.locator('option').count(),59);
   assert.equal(await track.locator('option').filter({hasText:/^Four Came In$/}).count(),1,'identical audio has one entry');
   for(const title of ['The Battle Approaches','Carmen and Paco','Carry the Flame'])assert((await track.locator('option').allTextContents()).includes(title));
   await group.selectOption('all');assert.equal(await track.locator('option').count(),139,'background collection excludes all custom songs');
   const entries=await page.evaluate(()=>fenumionSoundtrack.map(track=>({title:track.title,file:track.file,src:track.src,style:track.style})));
-  assert.equal(new Set(entries.map(row=>row.file)).size,193);assert.equal(entries.filter(row=>row.style!=='fenumion').length,139,'original background library remains intact');
+  assert.equal(new Set(entries.map(row=>row.file)).size,198);assert.equal(entries.filter(row=>row.style!=='fenumion').length,139,'original background library remains intact');
   // Every custom song has one thematic home, and no playlist mixes source collections.
   const customFiles=new Set(entries.filter(row=>row.style==='fenumion').map(row=>row.file));
   const sharedResponse=await page.request.get(base+'music-library.json');assert(sharedResponse.ok(),'shared public playlist catalogue');
   const shared=await sharedResponse.json();assert.equal(shared.schema_version,1);assert.equal(shared.tracks.length,entries.length);
   const publicRows=entries.map(row=>({id:new URL(row.src).pathname.split('/assets/music/')[1].replace(/\.mp3$/,''),title:row.title,style:row.style,url:row.src}));assert.deepEqual(shared.tracks,publicRows,'bot catalogue exactly matches the website recordings');
   assert.deepEqual(await group.locator('optgroup').evaluateAll(nodes=>nodes.map(node=>node.label)),['Custom Fenumion · Suno','Background soundtrack']);
-  const themes=[['i-am',16],['prima',9],['fenumion-void',3],['fenumion-tales',8],['fenumion-places',7],['fenumion-peril',11]],covered=[];
+  const themes=[['i-am',17],['prima',9],['fenumion-void',3],['fenumion-rhymes',4],['fenumion-tales',8],['fenumion-places',7],['fenumion-peril',11]],covered=[];
   for(const [id,count] of themes){await group.selectOption(id);const files=await track.locator('option').evaluateAll(nodes=>nodes.map(node=>node.value));assert.equal(files.length,count,id);assert(files.every(file=>customFiles.has(file)),id+' is custom only');covered.push(...files);}
-  assert.equal(covered.length,54);assert.equal(new Set(covered).size,54,'custom themes do not overlap');assert.deepEqual([...new Set(covered)].sort(),[...customFiles].sort(),'every custom song is organized');
+  assert.equal(covered.length,59);assert.equal(new Set(covered).size,59,'custom themes do not overlap');assert.deepEqual([...new Set(covered)].sort(),[...customFiles].sort(),'every custom song is organized');
   await group.selectOption('fenumion-void');assert.deepEqual(await track.locator('option').allTextContents(),['The Horrors of the Void','The Horrors of the Void 2','The Void'],'Void contains its three custom songs');
+  await group.selectOption('fenumion-rhymes');assert.deepEqual(await track.locator('option').allTextContents(),['Big Krone','Gardener Runs the Game','The Gardener','Usa La Cabeza'],'Fenustyle Rhymes contains its four rap songs');
   const playlistIds=await group.locator('option').evaluateAll(nodes=>nodes.map(node=>({id:node.value,custom:node.parentElement.label.startsWith('Custom')})));
   for(const playlist of playlistIds){
    await group.selectOption(playlist.id);
@@ -80,11 +82,11 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
   await group.selectOption('battle');await page.locator('#music-recommendation').click();await page.waitForFunction(()=>musicAudio.currentTime>.15&&!musicAudio.paused);await page.locator('#music-play').click();assert.equal(await group.inputValue(),'battle','a background recommendation retains its playlist');
   // Old mixed-list preferences migrate without losing a saved custom song.
   await page.evaluate(()=>{localStorage.setItem('fenumion-music-style','all');localStorage.setItem('fenumion-music-file','i-am-olokun.mp3');});
-  await page.reload();await page.waitForFunction(()=>document.querySelector('#music-style').value==='fenumion');assert.equal(await track.inputValue(),'i-am-olokun.mp3');assert.equal(await track.locator('option').count(),54);
+  await page.reload();await page.waitForFunction(()=>document.querySelector('#music-style').value==='fenumion');assert.equal(await track.inputValue(),'i-am-olokun.mp3');assert.equal(await track.locator('option').count(),59);
   await page.evaluate(()=>{localStorage.setItem('fenumion-music-style','all');localStorage.setItem('fenumion-music-file','middle-earth.mp3');});
   await page.reload();await page.waitForFunction(()=>document.querySelector('#music-style').value==='all');assert.equal(await track.inputValue(),'middle-earth.mp3');assert.equal(await track.locator('option').count(),139);
   await page.locator('#music-toggle').click();
-  // Actually play all 54 Fenumion recordings, including every new file and the existing Four Came In.
+  // Actually play all 59 Fenumion recordings, including every new file and the existing Four Came In.
   const songs=entries.filter(track=>track.style==='fenumion');
   for(let index=0;index<songs.length;index+=2){
    const rows=songs.slice(index,index+2).map(row=>({...row,durationSeconds:[...additions].reverse().find(track=>track.file===row.file)?.durationSeconds}));
@@ -104,6 +106,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
    assert.equal(matching[0].title,addition.title);
    assert(matching[0].src.includes('/e3c120ef41db27de35d265c11e859447794712ca/'),'supplied recording pinned '+addition.file);
   }
+  for(const addition of lateNovemberAdditions){const matching=entries.filter(row=>row.file===addition.file);assert.equal(matching.length,1);assert.equal(matching[0].title,addition.title);assert(matching[0].src.includes('/6e2587e3437121a41fa08c81b4731fbb2b4a2460/'),'supplied recording pinned '+addition.file);}
   // The approved silent feast is artwork only, never a Discord/audio recording.
   await group.selectOption('fenumion');await track.selectOption('one-more-plate.mp3');
   assert(await page.locator('#music-artwork').isVisible(),'feast artwork belongs to One More Plate');
@@ -126,6 +129,6 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
   await page.setViewportSize({width:1440,height:1000});await page.evaluate(async()=>{await document.fonts.ready;await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));});await page.screenshot({path:'/tmp/fenumion-music-playlists-desktop.png'});
   await group.selectOption('fenumion');await track.selectOption('one-more-plate.mp3');await page.setViewportSize({width:390,height:844});await page.screenshot({path:'/tmp/fenumion-music-playlists-mobile.png'});
   assert.deepEqual(errors,[]);
-  console.log('PASS six custom playlists cover 54 Suno songs once; seven mood playlists cover 139 background tracks; source-isolated collections/recommendations/navigation; legacy preference migration; all 54 custom MP3s play; controls/persistence and 4 widths');
+  console.log('PASS seven custom playlists cover 59 Suno songs once; seven mood playlists cover 139 background tracks; source-isolated collections/recommendations/navigation; legacy preference migration; all 59 custom MP3s play; controls/persistence and 4 widths');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exit(1);});

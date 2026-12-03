@@ -35,6 +35,10 @@
  .intro .over{margin-bottom:8px}.intro .name{font-size:40px}
  .intro .subtitle{margin-top:8px}.intro .rule{margin-top:12px}
 }
+
+.stage{touch-action:pan-x pinch-zoom;outline:none}
+#reading-note{position:fixed;bottom:calc(60px + env(safe-area-inset-bottom,0px));left:50%;translate:-50% 0;z-index:7;margin:0;padding:5px 9px;background:#020303dd;color:#dacda8;font:12px/1.4 system-ui,sans-serif;text-align:center;max-width:90vw;pointer-events:none}
+#reading-note:empty{display:none}
 </style>
 </head>
 <body>
@@ -42,6 +46,7 @@
 <audio id="flame-audio" src="assets/opening/carry-the-flame.mp3" preload="none"></audio>
 
 <button class="music-switch" id="music-switch" hidden>Enable sound</button>
+<p id="reading-note" role="status" aria-live="polite"></p>
 <canvas id="sky" aria-hidden="true"></canvas><div class="shade"></div><div class="border"></div>
 <svg class="ornament left" viewBox="0 0 250 1000" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M122 1000C95 850 165 790 117 640S175 340 115 5M118 820C25 740 80 660 25 570M124 730C230 670 170 560 238 490M120 610C20 550 76 425 15 350M128 475C220 380 160 285 224 230M126 330C52 270 102 160 52 110M118 160C184 104 170 64 192 12"/><path d="M122 1000C154 918 147 887 167 857M122 1000C82 934 83 888 57 862M122 1000C192 960 192 936 227 921M122 1000C48 974 60 938 12 925M25 570C10 533 12 502 28 492M25 570C59 549 64 520 55 502M238 490C254 458 249 438 234 423M238 490C201 472 198 452 204 435"/><path d="M52 110Q17 106 18 73Q54 77 52 110ZM192 12Q227 28 211 56Q184 43 192 12ZM15 350Q-5 320 14 299Q37 325 15 350ZM224 230Q245 200 225 176Q206 204 224 230Z"/></svg>
 <svg class="ornament right" viewBox="0 0 250 1000" aria-hidden="true"><path d="M122 1000C95 850 165 790 117 640S175 340 115 5M118 820C25 740 80 660 25 570M124 730C230 670 170 560 238 490M120 610C20 550 76 425 15 350M128 475C220 380 160 285 224 230M126 330C52 270 102 160 52 110M118 160C184 104 170 64 192 12M122 1000C154 918 147 887 167 857M122 1000C82 934 83 888 57 862" fill="none" stroke="currentColor"/></svg>
@@ -50,7 +55,7 @@
 <svg class="sigil" viewBox="0 0 100 120" fill="none" stroke="currentColor" aria-hidden="true"><path d="M50 101V30M50 65L25 46M50 52L72 32M50 40L39 25M50 77L76 53M50 89L31 74M50 101L29 112M50 101L72 113M50 101L50 117M50 101L12 104M50 101L88 104" stroke-width="1.6"/><path d="M25 46C7 38 13 18 31 20C28 5 50 0 58 14C70 2 90 14 80 30C97 37 87 55 76 53M25 46C10 54 19 71 31 74M76 53C90 65 77 83 64 78"/><circle cx="50" cy="55" r="43" stroke-opacity=".25"/><path d="M7 55H0M100 55H93M50 12V5"/></svg>
 <p class="over">The Sea of Dreams</p><h1 class="name">Fenumion</h1><h2 class="subtitle">The Light of Etz Chaim</h2><div class="rule"></div>
 </div>
-<main class="stage" id="stage" aria-label="Animated opening prologue"><div class="plane"><article class="crawl" id="crawl">
+<main class="stage" id="stage" tabindex="0" aria-label="Opening chronicle. Scroll or swipe to read at your own pace."><div class="plane"><article class="crawl" id="crawl">
 <p class="eyebrow">The Chronicles of Fenumion</p><h1>In the Beginning</h1><p class="subhead">The Light of Etz Chaim</p>
 <p class="first">In the beginning, the light sprung from Etz Chaim, the tree of life, and from that life the realm of Fenumion was born and from it poured all life. However, with light, there is also shadow, and constantly the shadow warred against the light.</p>
 <p>Under the eternal day, the two forces battled until each had claimed Arie, the daytime, and Undome, the nighttime. Their leaders, the first to wake in the light of Etz Chaim, were Cala, Lady of the Morning, and Nuru, Lord of Dusk. They did not start out as good and evil, for they simply sought to preserve the essences which held them together. But the battle sundered the world, tore up the very roots of the tree, leaving Death a means of entering. And so the mortal races were born, the only ones unafraid of its cold grasp. And so the magic of those elder days faded as Cala and Nuru fled from the land, to watch from afar, safe from Death.</p>
@@ -78,15 +83,16 @@
   const CROSSFADE = 5; let phase = 'prima', crossing = false, stopped = false;
   const DURATION = 300, INTRO = 8;
   let position = 0, last = 0, running = true, scrollHeight = 0, screenHeight = 0;
-  let soundAllowed = false, startingSound = false;
+  let soundAllowed = false, startingSound = false, manualReading = false, touchY = null;
+  let primaSeek = 0, flameSeek = 0;
   audio.volume = .65;
   audio.loop = false; flame.volume = 0;
   function measure() { scrollHeight = crawl.offsetHeight; screenHeight = stage.clientHeight || innerHeight; render(); }
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   function render() {
-    const progress = clamp((position - INTRO) / (DURATION - INTRO - 8), 0, 1);
-    crawl.style.transform = `translate3d(0,${screenHeight + 90 - progress * (scrollHeight + screenHeight + 800)}px,0)`;
-    stage.style.opacity = position < INTRO ? '0' : String(Math.min(1, (position - INTRO) / 2));
+    const progress = clamp((position - INTRO) / (DURATION - INTRO), 0, 1);
+    crawl.style.transform = `translate3d(0,${screenHeight + 90 - progress * (scrollHeight + screenHeight + 90)}px,0)`;
+    stage.style.opacity = position < INTRO ? '0' : String(Math.min(1, (position - INTRO) / 2) * clamp((DURATION - position) / 4, 0, 1));
     intro.style.opacity = String(Math.min(clamp(position / 1.8, 0, 1), clamp((INTRO - position) / 2, 0, 1)));
     intro.style.transform = `scale(${1 + Math.min(position, INTRO) * .003})`;
     const endFade = clamp((DURATION - position) / 4, 0, 1);
@@ -107,8 +113,22 @@
   }
   async function startSound() {
     if (startingSound || !running || document.hidden) return;
+    if (manualReading) {
+      manualReading = false;
+      $('reading-note').textContent = '';
+      last = performance.now();
+      const duration = Number.isFinite(audio.duration) ? audio.duration : 203.64;
+      const fadeStart = Math.max(0, duration - CROSSFADE);
+      crossing = position >= fadeStart && position < duration;
+      phase = position >= duration ? 'flame' : 'prima';
+      primaSeek = Math.min(position, duration);
+      flameSeek = Math.max(0, position - fadeStart);
+      if (audio.readyState >= 1) audio.currentTime = primaSeek;
+      if (flame.readyState >= 1) flame.currentTime = flameSeek;
+      if (embedded) parent.postMessage({type:'fenumion-intro-playing',remainingMs:Math.ceil((DURATION-position)*1000)},location.origin);
+    }
     startingSound = true;
-    try { await (phase === 'flame' ? flame : audio).play(); soundAllowed = true; sound.hidden = true; }
+    try { await (phase === 'flame' ? flame : audio).play(); if (manualReading || stopped) { audio.pause(); flame.pause(); return; } if (crossing) await flame.play(); if (manualReading || stopped) { audio.pause(); flame.pause(); return; } soundAllowed = true; sound.hidden = true; }
     catch { sound.hidden = false; sound.textContent = 'Enable sound'; }
     finally { startingSound = false; }
   }
@@ -119,19 +139,20 @@
   async function startFlame() {
     if (crossing || phase === 'flame' || stopped) return;
     crossing = true;
-    try { await flame.play(); }
+    try { await flame.play(); if (manualReading || stopped) { audio.pause(); flame.pause(); } }
     catch { phase = 'flame'; crossing = false; sound.hidden = false; sound.textContent = 'Enable sound'; }
   }
-  audio.addEventListener('ended', () => { if (!stopped && phase === 'prima') startFlame(); });
+  audio.addEventListener('ended', () => { if (!stopped && !manualReading && phase === 'prima') startFlame(); });
   audio.addEventListener('error', () => { sound.hidden = true; });
-  audio.addEventListener('loadedmetadata', () => { audio.currentTime = 0; });
+  audio.addEventListener('loadedmetadata', () => { audio.currentTime = primaSeek; });
+  flame.addEventListener('loadedmetadata', () => { flame.currentTime = flameSeek; });
   window.addEventListener('message', event => {
     if (event.source === parent && event.origin === location.origin && event.data?.type === 'fenumion-intro-stop') { running = false; stopped = true; audio.pause(); flame.pause(); }
   });
   document.addEventListener('visibilitychange', () => {
     last = performance.now();
     if (document.hidden) { audio.pause(); flame.pause(); }
-    else if (running && soundAllowed) { startSound(); if (crossing) flame.play().catch(() => {}); }
+    else if (running && soundAllowed && !manualReading) { startSound(); if (crossing) flame.play().catch(() => {}); }
   });
   const canvas = $('sky'), ctx = canvas.getContext('2d');
   let motes = [], w = 0, h = 0, seed = 58;
@@ -152,10 +173,44 @@
   }
   function frame(now) {
     if (!running) return;
-    if (last && !document.hidden) position = clamp(position + Math.min((now - last) / 1000, .15), 0, DURATION);
+    if (last && !document.hidden && !manualReading) position = clamp(position + Math.max(0, (now - last) / 1000), 0, DURATION);
     last = now; render(); sky();
     requestAnimationFrame(frame);
   }
+  function scrub(pixels) {
+    if (stopped || !Number.isFinite(pixels) || pixels === 0) return;
+    if (!manualReading) {
+      manualReading = true; soundAllowed = false;
+      if (embedded) parent.postMessage({type:'fenumion-intro-manual'},location.origin);
+    }
+    audio.pause(); flame.pause();
+    sound.hidden = false; sound.textContent = 'Enable sound';
+    $('reading-note').textContent = 'Music paused · Scroll or swipe to read';
+    const secondsPerPixel = (DURATION-INTRO)/(scrollHeight+screenHeight+90);
+    position = clamp(Math.max(INTRO,position)+pixels*secondsPerPixel,INTRO,DURATION);
+    render();
+  }
+  window.addEventListener('wheel', event => {
+    if (event.ctrlKey || event.target.closest?.('button,input')) return;
+    event.preventDefault();
+    scrub(event.deltaY*(event.deltaMode===1?20:event.deltaMode===2?screenHeight:1));
+  },{passive:false});
+  window.addEventListener('touchstart', event => {
+    touchY = event.touches.length===1 && !event.target.closest?.('button,input') ? event.touches[0].clientY : null;
+  },{passive:true});
+  window.addEventListener('touchmove', event => {
+    if (touchY===null || event.touches.length!==1) return;
+    const next=event.touches[0].clientY,delta=touchY-next;
+    if (Math.abs(delta)<2) return;
+    event.preventDefault();touchY=next;scrub(delta);
+  },{passive:false});
+  window.addEventListener('touchend',()=>{touchY=null},{passive:true});
+  window.addEventListener('touchcancel',()=>{touchY=null},{passive:true});
+  window.addEventListener('keydown',event=>{
+    if (event.target.closest?.('button,input')) return;
+    const step={ArrowDown:48,ArrowUp:-48,PageDown:screenHeight*.8,PageUp:-screenHeight*.8,Home:-1000000,End:1000000,' ':screenHeight*.8}[event.key];
+    if (step===undefined) return;event.preventDefault();scrub(event.shiftKey&&event.key===' '?-step:step);
+  });
   window.addEventListener('resize', () => { resizeSky(); measure(); });
   resizeSky(); measure(); startSound(); requestAnimationFrame(frame);
 })();

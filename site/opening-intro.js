@@ -3,6 +3,7 @@
   'use strict';
   const HIDDEN_KEY = 'fenumion-opening-hidden-v1';
   const SESSION_KEY = 'fenumion-opening-seen-v1';
+  const MAX_OPEN_MS = 305000; // Child completion normally dismisses at five minutes.
   const read = (store, key) => { try { return window[store].getItem(key) === '1'; } catch { return false; } };
   const write = (store, key, value) => { try { value ? window[store].setItem(key, '1') : window[store].removeItem(key); return true; } catch { return false; } };
   const dialog = document.createElement('dialog');
@@ -16,21 +17,25 @@
   const skip = dialog.querySelector('button');
   const remember = dialog.querySelector('input');
   const status = dialog.querySelector('[role="status"]');
-  let previousFocus = null, priorMusic = null, wasPlaying = false;
+  let previousFocus = null, priorMusic = null, wasPlaying = false, closeTimer = null;
   function open() {
     if (dialog.open) return;
+    clearTimeout(closeTimer);
     previousFocus = document.activeElement;
     priorMusic = document.getElementById('music-audio');
     wasPlaying = !!priorMusic && !priorMusic.paused;
     priorMusic?.pause();
     remember.checked = read('localStorage', HIDDEN_KEY);
     status.textContent = '';
-    frame.src = 'opening-crawl.html?v=3&embed=1';
+    frame.src = 'opening-crawl.html?v=4&embed=1';
     dialog.showModal();
     document.documentElement.classList.add('opening-intro-active');
     skip.focus();
+    closeTimer = setTimeout(close, MAX_OPEN_MS);
   }
   function close() {
+    clearTimeout(closeTimer);
+    closeTimer = null;
     if (!dialog.open) return;
     frame.contentWindow?.postMessage({ type: 'fenumion-intro-stop' }, location.origin);
     frame.removeAttribute('src');
@@ -49,7 +54,13 @@
       : 'This browser cannot save the preference.';
   });
   window.addEventListener('message', event => {
-    if (event.origin === location.origin && event.source === frame.contentWindow && event.data?.type === 'fenumion-intro-ended') close();
+    if (event.origin !== location.origin || event.source !== frame.contentWindow || !dialog.open) return;
+    if (event.data?.type === 'fenumion-intro-ended') close();
+    if (event.data?.type === 'fenumion-intro-manual') { clearTimeout(closeTimer); closeTimer=null; }
+    if (event.data?.type === 'fenumion-intro-playing') {
+      const remaining=Number(event.data.remainingMs);
+      if (Number.isFinite(remaining)) { clearTimeout(closeTimer);closeTimer=setTimeout(close,Math.max(0,Math.min(300000,remaining))+5000); }
+    }
   });
   document.addEventListener('play', event => {
     if (dialog.open && event.target instanceof HTMLMediaElement) event.target.pause();

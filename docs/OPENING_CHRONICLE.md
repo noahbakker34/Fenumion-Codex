@@ -28,3 +28,11 @@ Validation: JavaScript syntax, public record build, browser checks of automatic 
 ## Phone reading layout
 
 At phone widths and short landscape heights, the film uses nearly flat perspective, 20–24px left-aligned body text, 1.7 line spacing and a reserved reading window between the top controls and bottom preference. Skip, sound and preference targets are at least 44px tall. Safe-area insets and dynamic viewport height keep controls clear of display cutouts and browser chrome. The crawl measures its actual reading window on resize. Checked at 320×740, 390×844 and 844×390.
+
+## Completion timing
+
+The scroll finishes with its final line at the top of the reading window at five minutes, rather than moving the entire text beyond the window early and leaving a blank tail. Foreground animation uses elapsed time so a low frame rate cannot stretch the close time. The parent unloads the frame on the authenticated completion message and has an independent 305-second fallback; skip and replay clear the previous fallback timer.
+
+## Reading at your own pace
+
+Mouse wheel, one-finger swipes, arrow keys, Page Up/Down, Home and End move through the text. The first manual navigation pauses both tracks and the automatic crawl, and cancels the parent deadline so reading is not cut short. Scrolling to the end still closes the overlay. The existing Enable sound action resumes the film and synchronizes the music to the current position; no play/pause control is added. Pinch zoom and the overlay controls are excluded from scrolling interception.

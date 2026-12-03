@@ -51,6 +51,8 @@ jobs:
       - name: Check runtime syntax and whitespace
         run: |
           node --check site/app.js
+          node --check site/opening-intro.js
+          node scripts/check_opening_intro.cjs
           node --check site/codex-reader.js
           node --check site/region-hubs.js
           node --check site/protected-media.js

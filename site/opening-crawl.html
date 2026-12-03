@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenumion · The Light of Etz Chaim</title>
+<style>
+:root{color-scheme:dark;--ivory:#fff5dc;--gold:#d9b969;--dim:#82724c}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#020303;color:var(--ivory)}body{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif}button,input{font:inherit}button{cursor:pointer}#sky,.shade{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}.shade{background:radial-gradient(ellipse at 50% 86%,#78603013,transparent 60%),linear-gradient(90deg,#000b,transparent 20%,transparent 80%,#000b);z-index:1}.border{position:fixed;inset:20px;border:1px solid #bea65d24;pointer-events:none;z-index:5}.border:before,.border:after{content:'✧';position:absolute;top:-13px;font-size:22px;color:#c3a96588;background:#030404;padding:0 15px}.border:before{left:24px}.border:after{right:24px}.ornament{position:fixed;width:clamp(130px,22vw,350px);height:85vh;top:8vh;color:#a58b4660;opacity:.26;pointer-events:none;z-index:1}.ornament.left{left:-4vw}.ornament.right{right:-4vw;transform:scaleX(-1)}.stage{position:absolute;inset:0;perspective:650px;overflow:hidden;z-index:2;mask-image:linear-gradient(to bottom,transparent 1%,#000 25%,#000 93%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 1%,#000 25%,#000 93%,transparent 100%)}.plane{position:absolute;inset:0;transform:rotateX(22deg);transform-origin:50% 100%;transform-style:preserve-3d}.crawl{position:absolute;width:min(76vw,1040px);left:50%;margin-left:max(-38vw,-520px);top:0;will-change:transform;color:var(--ivory);font-size:clamp(25px,3.1vw,43px);line-height:1.68;text-align:justify;text-shadow:0 0 24px #e8c77616;letter-spacing:.015em}.crawl p{margin:0 0 1.8em}.crawl p.first:first-letter{float:left;font-size:3.15em;line-height:.94;margin:.03em .09em 0 0;color:var(--gold)}.crawl h1{font-size:clamp(40px,6vw,76px);font-weight:400;line-height:1.18;letter-spacing:.14em;color:var(--gold);text-align:center;margin:.35em 0 .6em;text-transform:uppercase}.crawl .eyebrow{text-align:center;font-size:.38em;letter-spacing:.48em;text-transform:uppercase;margin:0;color:#f6e6b7}.crawl .subhead{text-align:center;color:#e4cb8c;letter-spacing:.2em;font-size:.48em;font-weight:400;text-transform:uppercase;margin:.5em 0 3.3em}.divider{display:flex;align-items:center;justify-content:center;gap:22px;margin:2.2em auto;color:var(--gold);font-size:.7em}.divider:before,.divider:after{content:'';width:25%;height:1px;background:linear-gradient(90deg,transparent,#cbb36a)}.divider:after{transform:scaleX(-1)}.crawl h2{color:var(--gold);font-size:.85em;text-align:center;font-weight:400;letter-spacing:.12em;text-transform:uppercase;margin:1em 0 2em}.crawl .ending{text-align:center;letter-spacing:.3em;color:var(--gold);font-size:.5em;margin:5em 0 0}.intro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3;pointer-events:none;opacity:0}.sigil{color:var(--gold);width:100px;height:118px;margin-bottom:22px;filter:drop-shadow(0 0 17px #c4a04c33)}.intro .over{font-size:11px;letter-spacing:.55em;text-transform:uppercase;color:#e4cb8a;margin:0 0 19px}.intro .name{font-weight:400;letter-spacing:.19em;text-indent:.19em;font-size:clamp(38px,8vw,116px);margin:0;background:linear-gradient(#fff9e7 10%,#e8d49b 45%,#9d7f39 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 80px #e9c46b19}.intro .subtitle{font-size:clamp(12px,1.4vw,20px);font-weight:400;letter-spacing:.26em;margin-top:23px;text-transform:uppercase;color:#e3d8b9}.intro .rule{height:1px;width:min(330px,60vw);background:linear-gradient(90deg,transparent,#b99c50,transparent);margin:26px auto 0}.controls{position:fixed;left:50%;bottom:36px;transform:translateX(-50%);z-index:10;width:min(680px,calc(100% - 74px));padding:16px 20px 13px;border:1px solid #af955745;border-radius:12px;background:#080a09e8;box-shadow:0 8px 50px #0009;backdrop-filter:blur(14px);transition:opacity .45s,transform .45s}.controls.hidden{opacity:0;pointer-events:none;transform:translate(-50%,14px)}.row{display:flex;align-items:center;gap:10px}.controls button{border:1px solid #c1aa6450;border-radius:5px;color:#ecdbad;background:#c2a65b0c;padding:7px 11px;font-family:system-ui,sans-serif;font-size:12px;white-space:nowrap}.controls button:hover,.controls button:focus-visible{background:#c2a65b25;border-color:#e7ca7c}.controls .primary{min-width:70px;background:#d3b660;color:#10130f;font-weight:650}.controls .spacer{flex:1}.speed-label{font:11px system-ui,sans-serif;color:#b5ab90;display:flex;align-items:center;gap:8px}.speed-label input{width:80px;accent-color:var(--gold)}.timeline{display:flex;align-items:center;gap:10px;margin-top:13px}.timeline input{flex:1;min-width:0;accent-color:#d7bb72;height:3px}.time{font:10px ui-monospace,monospace;color:#a79b7b;white-space:nowrap;font-variant-numeric:tabular-nums}.hint{position:fixed;left:50%;top:38px;transform:translateX(-50%);z-index:4;color:#958465;font:10px system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;text-align:center;transition:opacity .5s;white-space:nowrap}.hint.hidden{opacity:0}.endcard{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:4;opacity:0;pointer-events:none;text-align:center}.endcard p{font-size:clamp(19px,3vw,36px);letter-spacing:.15em;color:var(--gold);margin:18px}.endcard span{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:#b6aa8b}.endcard button{pointer-events:auto;margin-top:35px;border:1px solid #a68d4f;background:transparent;color:#ead4a1;padding:12px 24px;font:12px system-ui,sans-serif;letter-spacing:.12em}.nojs{position:fixed;z-index:100;inset:0;padding:40px;background:#050706;overflow:auto}.sr{position:absolute;left:-9999px}#read-panel{position:fixed;inset:0;z-index:30;background:#080a09fa;overflow:auto;padding:clamp(28px,5vw,80px);display:none}#read-panel.open{display:block}#read-panel article{max-width:780px;margin:50px auto;font-size:20px;line-height:1.8;color:#eee1c2}#read-panel h1,#read-panel h2{color:var(--gold);font-weight:400}#read-panel .close{position:fixed;right:30px;top:26px;border:1px solid #b19b61;background:#0e100d;color:#ead7a6;border-radius:5px;padding:10px 17px}#read-panel .eyebrow,#read-panel .subhead{letter-spacing:.12em;text-transform:uppercase;font-size:13px}.read-footer{font:12px system-ui,sans-serif;color:#a99b7c;border-top:1px solid #84714355;padding-top:22px;margin-top:40px}@media(max-width:600px){.border{inset:10px}.controls{bottom:20px;width:calc(100% - 36px);padding:12px}.controls button{padding:7px 8px;font-size:11px}.row{gap:6px}.speed-label{font-size:10px;gap:3px}.speed-label{order:5;flex-basis:100%;justify-content:center;margin-top:4px}.speed-label input{width:100px}.row{flex-wrap:wrap}.row .spacer{display:none}.controls #full{margin-left:auto}.controls .primary{min-width:60px}.crawl{width:88vw;left:6vw;margin-left:0;font-size:clamp(20px,5.5vw,30px);text-align:left;letter-spacing:.005em}.plane{transform:rotateX(15deg)}.hint{top:27px;font-size:7px;letter-spacing:.08em}.ornament{opacity:.18}.sigil{width:75px;height:95px}}@media(prefers-reduced-motion:reduce){.controls,.hint{transition:none}}
+
+.start-gate{position:fixed;inset:0;z-index:8;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;padding:0 24px 20vh;background:linear-gradient(transparent 45%,#020303aa);text-align:center}.start-gate[hidden]{display:none}.start-gate button{border:1px solid #c9ab60;background:#d3b660;color:#11150f;padding:13px 22px;margin:6px;border-radius:4px;font:15px system-ui,sans-serif}.start-gate button.secondary{background:#080b09;color:#ead6a3}.start-gate p{font:14px system-ui,sans-serif;color:#c3b698;margin:10px}.music-switch{position:fixed;right:36px;top:80px;z-index:7;border:1px solid #9b824c80;background:#080b09dc;color:#f3dfad;padding:9px 14px;border-radius:4px;font:14px system-ui,sans-serif}.music-note{position:fixed;bottom:154px;left:50%;transform:translateX(-50%);z-index:9;font:14px system-ui,sans-serif;color:#dfceaa;max-width:85vw;text-align:center}.music-note:empty{display:none}.embedded .hint{display:none}.embedded .controls{bottom:68px}.embedded .music-switch{top:76px}.embedded .endcard{display:none}
+.music-switch[hidden]{display:none}.border{display:none}.music-switch,.embedded .music-switch{top:84px;right:clamp(16px,3vw,40px)}
+</style>
+</head>
+<body>
+<audio id="prologue-audio" src="assets/opening/prima-strings.mp3" preload="metadata"></audio>
+<audio id="flame-audio" src="assets/opening/carry-the-flame.mp3" preload="none"></audio>
+
+<button class="music-switch" id="music-switch" hidden>Enable sound</button>
+<canvas id="sky" aria-hidden="true"></canvas><div class="shade"></div><div class="border"></div>
+<svg class="ornament left" viewBox="0 0 250 1000" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M122 1000C95 850 165 790 117 640S175 340 115 5M118 820C25 740 80 660 25 570M124 730C230 670 170 560 238 490M120 610C20 550 76 425 15 350M128 475C220 380 160 285 224 230M126 330C52 270 102 160 52 110M118 160C184 104 170 64 192 12"/><path d="M122 1000C154 918 147 887 167 857M122 1000C82 934 83 888 57 862M122 1000C192 960 192 936 227 921M122 1000C48 974 60 938 12 925M25 570C10 533 12 502 28 492M25 570C59 549 64 520 55 502M238 490C254 458 249 438 234 423M238 490C201 472 198 452 204 435"/><path d="M52 110Q17 106 18 73Q54 77 52 110ZM192 12Q227 28 211 56Q184 43 192 12ZM15 350Q-5 320 14 299Q37 325 15 350ZM224 230Q245 200 225 176Q206 204 224 230Z"/></svg>
+<svg class="ornament right" viewBox="0 0 250 1000" aria-hidden="true"><path d="M122 1000C95 850 165 790 117 640S175 340 115 5M118 820C25 740 80 660 25 570M124 730C230 670 170 560 238 490M120 610C20 550 76 425 15 350M128 475C220 380 160 285 224 230M126 330C52 270 102 160 52 110M118 160C184 104 170 64 192 12M122 1000C154 918 147 887 167 857M122 1000C82 934 83 888 57 862" fill="none" stroke="currentColor"/></svg>
+
+<div class="intro" id="intro" aria-hidden="true">
+<svg class="sigil" viewBox="0 0 100 120" fill="none" stroke="currentColor" aria-hidden="true"><path d="M50 101V30M50 65L25 46M50 52L72 32M50 40L39 25M50 77L76 53M50 89L31 74M50 101L29 112M50 101L72 113M50 101L50 117M50 101L12 104M50 101L88 104" stroke-width="1.6"/><path d="M25 46C7 38 13 18 31 20C28 5 50 0 58 14C70 2 90 14 80 30C97 37 87 55 76 53M25 46C10 54 19 71 31 74M76 53C90 65 77 83 64 78"/><circle cx="50" cy="55" r="43" stroke-opacity=".25"/><path d="M7 55H0M100 55H93M50 12V5"/></svg>
+<p class="over">The Sea of Dreams</p><h1 class="name">Fenumion</h1><h2 class="subtitle">The Light of Etz Chaim</h2><div class="rule"></div>
+</div>
+<main class="stage" id="stage" aria-label="Animated opening prologue"><div class="plane"><article class="crawl" id="crawl">
+<p class="eyebrow">The Chronicles of Fenumion</p><h1>In the Beginning</h1><p class="subhead">The Light of Etz Chaim</p>
+<p class="first">In the beginning, the light sprung from Etz Chaim, the tree of life, and from that life the realm of Fenumion was born and from it poured all life. However, with light, there is also shadow, and constantly the shadow warred against the light.</p>
+<p>Under the eternal day, the two forces battled until each had claimed Arie, the daytime, and Undome, the nighttime. Their leaders, the first to wake in the light of Etz Chaim, were Cala, Lady of the Morning, and Nuru, Lord of Dusk. They did not start out as good and evil, for they simply sought to preserve the essences which held them together. But the battle sundered the world, tore up the very roots of the tree, leaving Death a means of entering. And so the mortal races were born, the only ones unafraid of its cold grasp. And so the magic of those elder days faded as Cala and Nuru fled from the land, to watch from afar, safe from Death.</p>
+<p>And so the world came to be. Before departing, the left one gift to mortals, a simple portal that would pull heroes in the land's time of need from all the realms of gods and deities, to save this land should death ever come for Etz Chaim itself.</p>
+<p>It is into this world that you enter, called to defend the tree. But you find the world weak, forgetful of its heritage, not ready for the storms coming your way. It is to this seemingly hopeless task that you have been called: to save all things from the hungry maw of Death.</p>
+<div class="divider" aria-hidden="true">✧</div><h2>The Shards of Life</h2>
+<p class="first">The uprooting of Etz Chaim was not its end, for life possesses an enduring resilience. Epicormic shoots sprang forth from its sundered roots. These resilient tendrils, now known as Shards, though born from the chaos, carried the essence of life within them. Around each of these Shards, life flourished in a remarkable display of nature's tenacity.</p>
+<p>In the wake of this rebirth, settlements emerged, nestled amidst the rejuvenated landscape. The Shards, like guardian sentinels, provided both protection and sustenance to those who recognized their life-giving power. However, as with any source of vitality, the darker aspects of sentient beings occasionally sought to exploit this newfound boon for personal or malicious gain.</p>
+<p>The settlements that formed near these vital nodes of life became centers of hope and prosperity, where communities thrived in harmony with the rejuvenated land. Yet, there were those who saw in this resurgence an opportunity for power. They devised methods to harness the life force for their own ends, often at the expense of the delicate balance that had been restored.</p>
+<p>As a defender of the realm, you find yourself in the midst of these emerging conflicts, tasked not only with fending off the encroaching darkness but also with safeguarding the Shards. Death, the malevolent force seeking to destroy the Shards, lurks in the shadows, attempting to unravel the very fabric of life that binds Fenumion together. The Shards, symbolic of life's indomitable spirit, stand as both a testament to the resilience of Fenumion and a beacon of hope in the face of looming shadows. Your quest takes on an added urgency as you strive to protect the Shards, the remnants of Etz Chaim, against Death's relentless pursuit.</p>
+<div class="divider" aria-hidden="true">✧</div><p class="ending">The Sea of Dreams</p>
+</article></div></main>
+<div class="endcard" id="endcard" aria-hidden="true"><p>Fenumion</p><span>The story awaits</span></div>
+
+
+<noscript><div class="nojs">This animated prologue needs JavaScript. Open this HTML file in Safari, Chrome, Edge or Firefox with JavaScript enabled.</div></noscript>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const crawl = $('crawl'), intro = $('intro'), stage = $('stage');
+  const embedded = new URLSearchParams(location.search).has('embed');
+  document.body.classList.toggle('embedded', embedded);
+  const audio = $('prologue-audio'), flame = $('flame-audio'), sound = $('music-switch');
+  const CROSSFADE = 5; let phase = 'prima', crossing = false, stopped = false;
+  const DURATION = 300, INTRO = 8;
+  let position = 0, last = 0, running = true, scrollHeight = 0, screenHeight = 0;
+  let soundAllowed = false, startingSound = false;
+  audio.volume = .65;
+  audio.loop = false; flame.volume = 0;
+  function measure() { scrollHeight = crawl.offsetHeight; screenHeight = innerHeight; render(); }
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  function render() {
+    const progress = clamp((position - INTRO) / (DURATION - INTRO - 8), 0, 1);
+    crawl.style.transform = `translate3d(0,${screenHeight + 90 - progress * (scrollHeight + screenHeight + 800)}px,0)`;
+    stage.style.opacity = position < INTRO ? '0' : String(Math.min(1, (position - INTRO) / 2));
+    intro.style.opacity = String(Math.min(clamp(position / 1.8, 0, 1), clamp((INTRO - position) / 2, 0, 1)));
+    intro.style.transform = `scale(${1 + Math.min(position, INTRO) * .003})`;
+    const endFade = clamp((DURATION - position) / 4, 0, 1);
+    const fadeStart = Number.isFinite(audio.duration) ? Math.max(0, audio.duration - CROSSFADE) : Infinity;
+    if (!crossing && phase === 'prima' && soundAllowed && audio.currentTime >= fadeStart && !audio.paused) startFlame();
+    if (crossing) {
+      const mix = clamp((audio.currentTime - fadeStart) / CROSSFADE, 0, 1);
+      audio.volume = .65 * Math.cos(mix * Math.PI / 2) * endFade;
+      flame.volume = .65 * Math.sin(mix * Math.PI / 2) * endFade;
+      if (mix >= 1) { phase = 'flame'; crossing = false; audio.pause(); }
+    } else if (phase === 'flame') { audio.volume = 0; flame.volume = .65 * endFade; }
+    else { audio.volume = .65 * endFade; }
+    if (position >= DURATION) {
+      running = false; stopped = true; audio.pause(); flame.pause();
+      if (embedded) parent.postMessage({ type: 'fenumion-intro-ended' }, location.origin);
+      else { $('endcard').style.opacity = '1'; $('endcard').setAttribute('aria-hidden', 'false'); }
+    }
+  }
+  async function startSound() {
+    if (startingSound || !running || document.hidden) return;
+    startingSound = true;
+    try { await (phase === 'flame' ? flame : audio).play(); soundAllowed = true; sound.hidden = true; }
+    catch { sound.hidden = false; sound.textContent = 'Enable sound'; }
+    finally { startingSound = false; }
+  }
+  sound.onclick = () => {
+    if (phase === 'prima') { flame.volume = 0; flame.play().then(() => { if (!crossing && phase === 'prima') { flame.pause(); flame.currentTime = 0; } }).catch(() => {}); }
+    startSound();
+  };
+  async function startFlame() {
+    if (crossing || phase === 'flame' || stopped) return;
+    crossing = true;
+    try { await flame.play(); }
+    catch { phase = 'flame'; crossing = false; sound.hidden = false; sound.textContent = 'Enable sound'; }
+  }
+  audio.addEventListener('ended', () => { if (!stopped && phase === 'prima') startFlame(); });
+  audio.addEventListener('error', () => { sound.hidden = true; });
+  audio.addEventListener('loadedmetadata', () => { audio.currentTime = 0; });
+  window.addEventListener('message', event => {
+    if (event.source === parent && event.origin === location.origin && event.data?.type === 'fenumion-intro-stop') { running = false; stopped = true; audio.pause(); flame.pause(); }
+  });
+  document.addEventListener('visibilitychange', () => {
+    last = performance.now();
+    if (document.hidden) { audio.pause(); flame.pause(); }
+    else if (running && soundAllowed) { startSound(); if (crossing) flame.play().catch(() => {}); }
+  });
+  const canvas = $('sky'), ctx = canvas.getContext('2d');
+  let motes = [], w = 0, h = 0, seed = 58;
+  const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  function resizeSky() {
+    w = innerWidth; h = innerHeight;
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    canvas.width = w * dpr; canvas.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    motes = Array.from({ length: 125 }, () => ({ x: rand() * w, y: rand() * h, r: rand() * .85 + .15, a: rand() * .3 + .04, v: rand() * 4 + 1, p: rand() * 6.28 }));
+  }
+  function sky() {
+    ctx.clearRect(0, 0, w, h);
+    for (const mote of motes) {
+      const y = (mote.y - position * mote.v + h * 1000) % h;
+      ctx.beginPath(); ctx.fillStyle = `rgba(225,205,151,${mote.a * (.7 + .3 * Math.sin(position * .4 + mote.p))})`;
+      ctx.arc(mote.x, y, mote.r, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+  function frame(now) {
+    if (!running) return;
+    if (last && !document.hidden) position = clamp(position + Math.min((now - last) / 1000, .15), 0, DURATION);
+    last = now; render(); sky();
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener('resize', () => { resizeSky(); measure(); });
+  resizeSky(); measure(); startSound(); requestAnimationFrame(frame);
+})();
+
+</script>
+</body></html>

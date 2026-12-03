@@ -1,0 +1,12 @@
+html.opening-intro-active { overflow: hidden; }
+.opening-intro { position:fixed; inset:0; margin:0; padding:0; width:100%; max-width:none; height:100%; max-height:none; border:0; background:#020303; color:#f9edcd; z-index:2147483000; }
+.opening-intro::backdrop { background:#020303; }
+.opening-intro iframe { position:absolute; inset:0; border:0; width:100%; height:100%; }
+.opening-intro-skip { position:absolute; right:clamp(16px,3vw,40px); top:24px; border:1px solid #ccb36a88; border-radius:5px; padding:12px 16px; background:#080b09eb; color:#f1dfb1; font:500 14px/1.4 system-ui,sans-serif; cursor:pointer; }
+.opening-intro-skip:hover,.opening-intro-skip:focus-visible { background:#d4b567; color:#0b100c; }
+.opening-intro-preference { position:absolute; bottom:22px; left:clamp(20px,4vw,54px); right:20px; display:flex; align-items:center; flex-wrap:wrap; gap:8px 20px; font:14px/1.5 system-ui,sans-serif; color:#eadbb5; }
+.opening-intro-preference label { display:flex; align-items:center; gap:9px; cursor:pointer; font:14px/1.5 system-ui,sans-serif; text-transform:none; letter-spacing:normal; font-variant:normal; padding:8px; background:#080b09dd; border-radius:4px; }
+.opening-intro-preference input { width:18px; height:18px; accent-color:#d4b567; }
+.opening-intro-preference span { font-size:12px; color:#c4b58d; }
+.opening-intro-replay { display:block; margin:18px auto; padding:10px 5px; width:100%; max-width:180px; border:1px solid #a38a4d66; border-radius:5px; background:#0d1712; color:#ead6a3; font:12px/1.4 system-ui,sans-serif; cursor:pointer; text-align:center; }
+@media(max-width:600px) { .opening-intro-skip { top:16px; right:16px; padding:10px 12px; } .opening-intro-preference { bottom:12px; left:12px; gap:2px; } .opening-intro-preference label { padding:6px; } }

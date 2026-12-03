@@ -24,3 +24,7 @@ Audio assets are outside assets/music because the current Pages package delibera
 ```
 
 Validation: JavaScript syntax, public record build, browser checks of automatic entry, audio metadata/playback, skip, persisted preference and replay; controlled-clock checks of the transition gains, final fade, automatic dismissal and stopping both tracks. Full existing-media integrity checks run in CI; the local sparse checkout omits those unrelated assets.
+
+## Phone reading layout
+
+At phone widths and short landscape heights, the film uses nearly flat perspective, 20–24px left-aligned body text, 1.7 line spacing and a reserved reading window between the top controls and bottom preference. Skip, sound and preference targets are at least 44px tall. Safe-area insets and dynamic viewport height keep controls clear of display cutouts and browser chrome. The crawl measures its actual reading window on resize. Checked at 320×740, 390×844 and 844×390.

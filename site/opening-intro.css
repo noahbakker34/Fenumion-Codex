@@ -10,3 +10,10 @@ html.opening-intro-active { overflow: hidden; }
 .opening-intro-preference span { font-size:12px; color:#c4b58d; }
 .opening-intro-replay { display:block; margin:18px auto; padding:10px 5px; width:100%; max-width:180px; border:1px solid #a38a4d66; border-radius:5px; background:#0d1712; color:#ead6a3; font:12px/1.4 system-ui,sans-serif; cursor:pointer; text-align:center; }
 @media(max-width:600px) { .opening-intro-skip { top:16px; right:16px; padding:10px 12px; } .opening-intro-preference { bottom:12px; left:12px; gap:2px; } .opening-intro-preference label { padding:6px; } }
+
+/* Keep the film and its tap targets inside phone browser chrome and display cutouts. */
+.opening-intro { height:100dvh; }
+.opening-intro-skip { min-height:44px; top:calc(16px + env(safe-area-inset-top,0px)); right:max(16px,env(safe-area-inset-right,0px)); }
+.opening-intro-preference { bottom:calc(12px + env(safe-area-inset-bottom,0px)); left:max(12px,env(safe-area-inset-left,0px)); }
+.opening-intro-preference label { min-height:44px; }
+@media(max-width:700px) { .opening-intro-skip { max-width:calc(100% - 154px); padding:10px 14px; font-size:14px; } .opening-intro-preference span { max-width:100%; } }

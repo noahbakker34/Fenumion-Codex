@@ -9,7 +9,7 @@
   dialog.className = 'opening-intro';
   dialog.setAttribute('aria-label', 'The opening chronicle of Fenumion');
   dialog.innerHTML = `<iframe title="Fenumion opening chronicle" allow="autoplay; fullscreen" allowfullscreen></iframe>
-    <button class="opening-intro-skip" type="button">Enter Fenumion · Skip intro</button>
+    <button class="opening-intro-skip" type="button">Skip intro</button>
     <div class="opening-intro-preference"><label><input type="checkbox"> Don’t show again</label><span role="status"></span></div>`;
   document.body.append(dialog);
   const frame = dialog.querySelector('iframe');
@@ -25,7 +25,7 @@
     priorMusic?.pause();
     remember.checked = read('localStorage', HIDDEN_KEY);
     status.textContent = '';
-    frame.src = 'opening-crawl.html?v=2&embed=1';
+    frame.src = 'opening-crawl.html?v=3&embed=1';
     dialog.showModal();
     document.documentElement.classList.add('opening-intro-active');
     skip.focus();

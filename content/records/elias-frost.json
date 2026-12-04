@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "elias-frost",
+  "title": "Elias Frost",
+  "category": "People",
+  "type": "New adventurer · student of magic",
+  "dek": "Recently welcomed to Prima himself, Elias listens carefully to strangers and soon becomes a guide for another new arrival.",
+  "tags": [
+    "Elias Frost"
+  ],
+  "facts": {
+    "Name": "Elias Frost",
+    "Origin": "An unnamed family of innate spellcasters, according to his account",
+    "Established activity": "Guides Carmine safely from the Gate to Pristinia."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576769119695544393",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772425234776146",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576776664891920398",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576787429396971563",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576822110062518285",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576828100547842121",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576830452818251857",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576991829017104555",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205153407017113",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205157282287656",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578207559616172163",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578212763317051524",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578223207092064409",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578224248286224525",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578226366371860621",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578230359672225813",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578233945861136405"
+  ],
+  "body": "\n<h2 id=\"elias-arrival\">A cautious arrival and a curious listener</h2><p>Elias Frost arrives through the Gate beside Kaelthir Voranis. He initially readies fire when Thorn seems like another possible Fey trick, then checks Kaelthir’s hostility toward their guide. Thorn leads both toward Pristinia.</p><p>Elias describes coming from a family of innate spellcasters whose name, Frost, contrasts with their fire and radiance. He wants to understand how magic works. When Uriel appears, this curiosity turns toward language, culture, the ship and practical help rather than treating a stranger’s unfamiliar customs as proof of danger.</p>\n<h2 id=\"elias-carmine-welcome\">Repaying the welcome by guiding someone else</h2><p>When a wolf threatens Carmine Calvara near the Gate, a pillar of earth drives it aside and Elias emerges to check that she is unharmed. He explains Prima, the Calling and the route to Pristinia as he walks with her.</p><p>At the walls, Tyson’s disassembled body reforms before them. Elias greets him and asks his name rather than attacking. He then brings Carmine to the Hearth and offers food and a room. The newcomer’s caution has become useful hospitality for someone newer still.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "elias-arrival",
+      "title": "A cautious arrival and a curious listener",
+      "chapter": "A cautious arrival and a curious listener",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576769119695544393",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772425234776146",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576776664891920398",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576787429396971563",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576822110062518285",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576828100547842121",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576830452818251857",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576991829017104555"
+        ]
+      }
+    },
+    {
+      "id": "elias-carmine-welcome",
+      "title": "Repaying the welcome by guiding someone else",
+      "chapter": "Repaying the welcome by guiding someone else",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205153407017113",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205157282287656",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578207559616172163",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578212763317051524",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578223207092064409",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578224248286224525",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578226366371860621",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578230359672225813",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578233945861136405"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "New adventurer · student of magic",
+    "significance": "Recently welcomed to Prima himself, Elias listens carefully to strangers and soon becomes a guide for another new arrival.",
+    "status": "In Prima, helping Uriel seek repairs and guiding Carmine to the Hearth; no later departure is established.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

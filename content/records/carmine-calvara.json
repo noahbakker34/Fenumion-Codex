@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "carmine-calvara",
+  "title": "Carmine Calvara",
+  "category": "People",
+  "type": "New adventurer · Feywild wanderer",
+  "dek": "A wary new arrival whose first path from the Gate is interrupted by a wolf and completed with Elias’s help.",
+  "tags": [
+    "Carmine Calvara"
+  ],
+  "facts": {
+    "People": "Tabaxi",
+    "Reported earlier home": "The Feywild",
+    "Current place": "Pristinia; guided to the Hearth by Elias"
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578200696929390733",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578203500842848309",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205153407017113",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578209060279427225",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578214896129015921",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578217295455588496",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578219424098291886",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578227134328082433",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1578231101682356285"
+  ],
+  "body": "\n<h2 id=\"carmine-gate\">A second unfamiliar world</h2><p>Carmine Calvara is a short Tabaxi who arrives through the Gate wary of another Feywild deception. She says she grew up in the Feywild after wandering into it, learned to survive by wit and pan-flute playing and discovered magic without understanding its source.</p><p>A wolf threatens her before Elias helps drive it away. She demonstrates Prestidigitation as they walk to Pristinia and accepts his suggestion that her gift is sorcery. At the walls she reacts bluntly to Tyson’s reforming corpse, then apologizes. Elias brings her toward the Hearth and offers a meal. Her history has begun with rescue and welcome; no later adventure is yet established.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "carmine-gate",
+      "title": "A second unfamiliar world",
+      "chapter": "A second unfamiliar world",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578200696929390733",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578203500842848309",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578205153407017113",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578209060279427225",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578214896129015921",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578217295455588496",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578219424098291886",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578227134328082433",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1578231101682356285"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "New adventurer · Feywild wanderer",
+    "significance": "A wary new arrival whose first path from the Gate is interrupted by a wolf and completed with Elias’s help.",
+    "status": "See the recorded scenes and their limits.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

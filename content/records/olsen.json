@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "olsen",
+  "title": "Olsen",
+  "category": "People",
+  "type": "Pristinian defender · fallen archer",
+  "dek": "A young defender who puts down his notebook to take up a bow against the walking hut, dies in the hag’s cold and is carried away for care.",
+  "tags": [
+    "Olsen"
+  ],
+  "facts": {
+    "Region": "Prima · Pristinia",
+    "Status": "Dead; remains preserved, no completed restoration recorded"
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576030337321140389",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576037185445175488",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576086947967803404",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576090248369143931",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092448244113463",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103000324448349",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103905761165444",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576104951090782210"
+  ],
+  "body": "\n<h2 id=\"olsen-hut-history\">The defense and its cost</h2><p>Olsen stands with the defenders of Pristinia. He asks what the townspeople need to know, records the preparations, then puts away his notebook to shoot. Despite the shaking ground and later arguments, he keeps attempting to hold the wall.</p><p>The hag’s cone of cold freezes him into an ice statue. The survivors mourn him as dead. Bohlale prays over his body; Pell takes charge of its preservation and services. Clive hopes to restore him, without a completed return in the source. His history here records an ordinary defender’s contribution and loss, not a resurrection inferred from a promise.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "olsen-hut-history",
+      "title": "The defense and its cost",
+      "chapter": "The defense and its cost",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576030337321140389",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576037185445175488",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576086947967803404",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576090248369143931",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092448244113463",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103000324448349",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103905761165444",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576104951090782210"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Pristinian defender · fallen archer",
+    "significance": "A young defender who puts down his notebook to take up a bow against the walking hut, dies in the hag’s cold and is carried away for care.",
+    "status": "Dead; remains preserved, no completed restoration recorded",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

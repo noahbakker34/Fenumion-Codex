@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "zera",
+  "title": "Zera",
+  "category": "People",
+  "type": "New adventurer · defender by choice",
+  "dek": "A newcomer whose anger at gods and experience of loss lead her toward protecting ordinary people on her own terms.",
+  "tags": [
+    "Zera"
+  ],
+  "facts": {
+    "Reported home": "Conflux",
+    "Commitment": "Protect those who cannot protect themselves, without pledging obedience to the gods",
+    "Lineage": "Meighna identifies a red-and-white draconic essence; Zera begins with no knowledge of it."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1574101792118280273",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1574103568229597459",
+    "https://discord.com/channels/1177270231513694249/1531328406489272330/1575920989613596776",
+    "https://discord.com/channels/1177270231513694249/1531328406489272330/1575926131927031902",
+    "https://discord.com/channels/1177270231513694249/1531328406489272330/1575932888774480074",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1576283236500513020",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1576290123358937251",
+    "https://discord.com/channels/1177270231513694249/1513545904697770014/1575709781564465203",
+    "https://discord.com/channels/1177270231513694249/1370049582784057528/1576424674055823571",
+    "https://discord.com/channels/1177270231513694249/1370049582784057528/1576430159316123649",
+    "https://discord.com/channels/1177270231513694249/1370049582784057528/1576430630063837445",
+    "https://discord.com/channels/1177270231513694249/1370049582784057528/1576431880507494524",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1577063839927894107",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1577110201209716898",
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1577111235462168630"
+  ],
+  "body": "\n<h2 id=\"zera-home-and-divine-distrust\">The history she brings to her distrust</h2><p>Zera describes a home world called Conflux, a lost mother and a father who died before she was born. In her account, the gods abandoned the world, magic faded and a devastating war followed. These are her memories and conclusions, not an independent history of another realm.</p><p>At Herb’s Greenhouses and the Hearth she questions the gods of Fenumion and rejects the idea that she must fight for them. Samgori shows her a copied account associated with Magnus; she treats it as a revelation about Nuru and Grace. Those readings deepen her distrust without establishing their cosmological conclusions.</p>\n<h2 id=\"zera-protection-and-friendship\">Protection without divine obedience</h2><p>Zera tells Pell she wants peace for the people of this world even if the gods demand otherwise. After hearing about Olsen’s death and judging Magnus’s conduct in the arena, her distrust grows. Thorn answers that repairing the broken world is itself a way of helping people, while Zera insists she will aid those affected rather than work for the gods.</p><p>Her response is not only argument. In the First Forest she offers Djö patient company, hears his fear that he belongs nowhere and invites him to share a home if she ever has one. Anger at grand powers sits beside a concrete attempt to make another person feel less alone.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "zera-home-and-divine-distrust",
+      "title": "The history she brings to her distrust",
+      "chapter": "The history she brings to her distrust",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1574101792118280273",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1574103568229597459",
+          "https://discord.com/channels/1177270231513694249/1531328406489272330/1575920989613596776",
+          "https://discord.com/channels/1177270231513694249/1531328406489272330/1575926131927031902",
+          "https://discord.com/channels/1177270231513694249/1531328406489272330/1575932888774480074",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1576283236500513020",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1576290123358937251"
+        ]
+      }
+    },
+    {
+      "id": "zera-protection-and-friendship",
+      "title": "Protection without divine obedience",
+      "chapter": "Protection without divine obedience",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1513545904697770014/1575709781564465203",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1576424674055823571",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1576430159316123649",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1576430630063837445",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1576431880507494524",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1577063839927894107",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1577110201209716898",
+          "https://discord.com/channels/1177270231513694249/1198722893337608402/1577111235462168630"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "New adventurer · defender by choice",
+    "significance": "A newcomer whose anger at gods and experience of loss lead her toward protecting ordinary people on her own terms.",
+    "status": "Continues training in Prima and commits herself to defending ordinary people; her future house and larger plans remain unrealized.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

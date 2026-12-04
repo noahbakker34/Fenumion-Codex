@@ -252,5 +252,9 @@
         ]
       }
     }
-  ]
+  ],
+  "image": "assets/characters/deraya-thorne-maw.webp",
+  "imageLayout": "landscape-hero",
+  "imageAlt": "Deraya Thorne reaches out in terror from the center of a black, swirling Maw as light and stone spiral around her.",
+  "imageCaption": "Deraya Thorne at the heart of the Maw · quest illustration."
 }

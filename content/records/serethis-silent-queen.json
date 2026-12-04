@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "serethis-silent-queen",
+  "title": "Serethis, the Silent Queen",
+  "category": "People",
+  "type": "Named authority · Larkhollow investigation",
+  "dek": "The authority invoked in a recovered Infernal letter ordering Vaelith Sorn to warn investigators away from protected workings and a passage.",
+  "tags": [
+    "Serethis, the Silent Queen"
+  ],
+  "facts": {
+    "Region": "Larkhollow / Verdelune",
+    "Status": "See the recorded encounter and its limits."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575001350255677616",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016343214886964",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+  ],
+  "body": "\n<h2 id=\"serethis-letter\">The instructions under her seal</h2><p>An Infernal letter recovered from Vaelith invokes Serethis, the Silent Queen. It orders him to identify those disturbing protected workings, warn them away and assess whether further intervention is needed. Concealment is explicit: he is not to disclose the workings, and a passage is to remain undisturbed.</p>\n<h2 id=\"serethis-limits\">An authority not yet encountered</h2><p>The company obtains a document, not an audience. The scene does not establish where Serethis is, the location of the passage or an identification with any other queen, tree or divine figure. The signature’s authority is part of the recovered record; its full reach remains unknown.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "serethis-letter",
+      "title": "The instructions under her seal",
+      "chapter": "The instructions under her seal",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575001350255677616",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016343214886964",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+        ]
+      }
+    },
+    {
+      "id": "serethis-limits",
+      "title": "An authority not yet encountered",
+      "chapter": "An authority not yet encountered",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Named authority · Larkhollow investigation",
+    "significance": "The authority invoked in a recovered Infernal letter ordering Vaelith Sorn to warn investigators away from protected workings and a passage.",
+    "status": "See the recorded encounter and its limits.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

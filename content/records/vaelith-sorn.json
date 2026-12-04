@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "vaelith-sorn",
+  "title": "Vaelith Sorn",
+  "category": "People",
+  "type": "Warning-bearer · escaped captive",
+  "dek": "A captive questioned after the Petal Market violence, linked by an Infernal letter to Serethis’s order to deter an investigation.",
+  "tags": [
+    "Vaelith Sorn"
+  ],
+  "facts": {
+    "Region": "Larkhollow / Verdelune",
+    "Status": "See the recorded encounter and its limits."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574983884615983215",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575000437906481163",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575001350255677616",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575003768053960735",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575006407705632778",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575007441786245172",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575010725204590595",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575012801011912705",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+  ],
+  "body": "\n<h2 id=\"vaelith-warning\">A warning and a capture</h2><p>The narrator places Vaelith delivering Nerithra’s warning during the market violence. He is restrained as a potential killer. He struggles in the carpet, is carried to Talla’s house and conceals more than one dagger.</p>\n<h2 id=\"vaelith-interrogation\">What he says, and what he leaves</h2><p>Vaelith resists Lucido’s interrogation, saying that he acts for the island and takes what should not be remembered. Threatened hands do not persuade him; he says he can replace them. He later offers two answers and escapes. The recovered letter addresses him by full name and invokes Serethis’s authority. His claims do not prove the whole memory-taking mechanism or assign every killing to him.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "vaelith-warning",
+      "title": "A warning and a capture",
+      "chapter": "A warning and a capture",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574983884615983215",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575000437906481163",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575001350255677616"
+        ]
+      }
+    },
+    {
+      "id": "vaelith-interrogation",
+      "title": "What he says, and what he leaves",
+      "chapter": "What he says, and what he leaves",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575003768053960735",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575006407705632778",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575007441786245172",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575010725204590595",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575012801011912705",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Warning-bearer · escaped captive",
+    "significance": "A captive questioned after the Petal Market violence, linked by an Infernal letter to Serethis’s order to deter an investigation.",
+    "status": "See the recorded encounter and its limits.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

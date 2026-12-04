@@ -1,0 +1,20 @@
+{
+  "reviewed": "2026-12-04",
+  "article": "deyara-thorn",
+  "sourceMessage": "1578253556245331968",
+  "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+  "sourceAttachment": "1578253555767316551",
+  "originalFilename": "0f55e8d4-2a95-43f1-a435-4aaafabf5616.png",
+  "originalDimensions": [
+    1448,
+    1086
+  ],
+  "originalSha256": "8f968ba2a00adc7d24a64c1524838a2045934bd92a22ae2f6bbb5ec0eb0110e3",
+  "publicAsset": "assets/characters/deraya-thorne-maw.webp",
+  "publicSha256": "b193289ac57b7825d25a7ef47ccf2f73b6987e76c2072938cd1ebd5728db2414",
+  "treatment": "Original composition retained; WebP encoding and a small browsing preview only. Visually inspected against the user’s description; no generated replacement.",
+  "usedIn": [
+    "deyara-thorn",
+    "end-of-the-maw"
+  ]
+}

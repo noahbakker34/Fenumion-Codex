@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "talla-briarwing",
+  "title": "Talla Briarwing",
+  "category": "People",
+  "type": "Larkhollow resident · keeper of a guarded welcome",
+  "dek": "A guarded source on Larkhollow’s missing history who shelters the company and its captives after violence interrupts the market.",
+  "tags": [
+    "Talla Briarwing"
+  ],
+  "facts": {
+    "Region": "Larkhollow / Verdelune",
+    "Status": "See the recorded encounter and its limits."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574982521207267369",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574986670342807603",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574989570892628009",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1574990115355365417",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575000437906481163",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245"
+  ],
+  "body": "\n<h2 id=\"talla-songs\">Did they keep their songs?</h2><p>Talla’s interrupted conversation about Larkhollow is followed by a battle at the Petal Market. Afterward she asks whether the company kept their songs. She offers her fabric-covered home as a place to carry the restrained Maelys and Vaelith, rest and talk.</p>\n<h2 id=\"talla-captives\">Shelter and an uncertain guard</h2><p>Talla assures the departing Minerva that the captives will be held. She remains at the house overnight and helps handle Vaelith’s restraints in the morning, when he almost strikes her. Lucido’s interrogation ends with his escape. The account shows her hospitality and guarded answers without establishing the hidden source of her knowledge.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "talla-songs",
+      "title": "Did they keep their songs?",
+      "chapter": "Did they keep their songs?",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574982521207267369",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574986670342807603"
+        ]
+      }
+    },
+    {
+      "id": "talla-captives",
+      "title": "Shelter and an uncertain guard",
+      "chapter": "Shelter and an uncertain guard",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574989570892628009",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574990115355365417",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575000437906481163",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Larkhollow resident · keeper of a guarded welcome",
+    "significance": "A guarded source on Larkhollow’s missing history who shelters the company and its captives after violence interrupts the market.",
+    "status": "See the recorded encounter and its limits.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

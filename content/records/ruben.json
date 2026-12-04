@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "ruben",
+  "title": "Ruben",
+  "category": "People",
+  "type": "Adventurer · defender of Pristinia",
+  "dek": "A practical defender whose attacks bring down the hag and whose attention returns to the danger of the fire after the battle.",
+  "tags": [
+    "Ruben"
+  ],
+  "facts": {
+    "Region": "Prima · Pristinia",
+    "Status": "Survives the defense; continues seeking help with the fire"
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576036209694871733",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576068975845056513",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576080428333277346",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576087071263559681",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092500706459802",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092962524233848",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096346278990005",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096570317996103",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576098156368625907",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576825763083198528",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576827263884984413",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576829590041526273",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576833054977302529",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576841235815989259"
+  ],
+  "body": "\n<h2 id=\"ruben-hut-history\">The defense and its cost</h2><p>Ruben engages the hag with blessed arrows, slows the battlefield and accepts Zera’s direction to keep attacking. After Olsen is frozen, he concentrates his anger into his final shots. The narrator confirms that Ruben kills the wailing hag.</p><p>As the building collapses he calls for water and searches for help to prevent further damage. His concern for resources and the town continues after the enemy falls. The battle gives him a confirmed killing blow, without making every uncompleted plan a separate success.</p>\n<h2 id=\"ruben-whaler-wreck\">Testing a stranger’s account</h2><p>Ruben inspects Uriel’s damaged vessel in Eovar. He finds whaling storage and a salvaged construction reinforced with I-beams, but no official documents. The inspection tests what the sailor has said without proving that he is lying. It does not complete repairs or establish a voyage to his reported home.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "ruben-hut-history",
+      "title": "The defense and its cost",
+      "chapter": "The defense and its cost",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576036209694871733",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576068975845056513",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576080428333277346",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576087071263559681",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092500706459802",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092962524233848",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096346278990005",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096570317996103",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576098156368625907"
+        ]
+      }
+    },
+    {
+      "id": "ruben-whaler-wreck",
+      "title": "Testing a stranger’s account",
+      "chapter": "Testing a stranger’s account",
+      "evidence": {
+        "kind": "mixed",
+        "label": "Observed scenes & attributed accounts",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576825763083198528",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576827263884984413",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576829590041526273",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576833054977302529",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576841235815989259"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Adventurer · defender of Pristinia",
+    "significance": "A practical defender whose attacks bring down the hag and whose attention returns to the danger of the fire after the battle.",
+    "status": "Survives the defense; continues seeking help with the fire",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

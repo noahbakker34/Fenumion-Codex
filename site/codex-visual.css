@@ -308,3 +308,9 @@ body.fenumion-world.atlas-workspace-view .atlas-banner { padding:.8rem;margin-bo
 .this-day-history{display:inline-block;padding:.5rem 0;font:500 .9rem/1.5 var(--sans);color:#e2ca92}
 .this-day :is(button,select,a,summary):focus-visible{outline:2px solid #eed18b;outline-offset:3px}
 .this-day-events button:hover{background:#203025;border-color:#d8bd7a}
+
+/* Preserve the full Maw scene instead of forcing it into a portrait crop. */
+.fenumion-world .chronicle-person .article-header:has(.maw-illustration) { padding-inline-start:1.5rem; }
+.chronicle-person-portrait.maw-illustration { position:relative;inset:auto;width:100%;height:auto;margin:0 0 1.4rem;border:1px solid #d8bd7a55;border-radius:6px;background:#0c1714; }
+.chronicle-person-portrait.maw-illustration img { width:100%;height:clamp(180px,37vw,400px);object-fit:contain;object-position:center; }
+.chronicle-person-portrait.maw-illustration figcaption { position:relative;inset:auto; }

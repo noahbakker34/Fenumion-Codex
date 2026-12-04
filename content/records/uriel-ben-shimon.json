@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "uriel-ben-shimon",
+  "title": "Uriel ben Shimon",
+  "category": "People",
+  "type": "Whale hunter · stranded sailor",
+  "dek": "A proud whaler stranded in Prima asks for help repairing the ship that could carry him home to people waiting beyond a relentless storm.",
+  "tags": [
+    "Uriel ben Shimon"
+  ],
+  "facts": {
+    "Known as": "Uriel of the Storm",
+    "Vessel": "Shover Haga’ot",
+    "Reported home": "Sela HaNer",
+    "Status": "Stranded in Prima; returns to rest after seeking help. Repairs and the voyage home remain uncompleted."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576768887670837280",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576771680036978799",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576774321857241144",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576781448290238516",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576784722514944144",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576787366448865352",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576824296938934283",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576778028837511171",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576782509406949457",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576790678178889898",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576792755001364551",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576793350588207278",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576795864939368631",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576831377649959043",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576832104724177048",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576987923658707076",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576775109455257631",
+    "https://discord.com/channels/1177270231513694249/1330584465952608308/1576798251670184059",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1576833054977302529",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1577005758808072195",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1577007063467294790",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1577007430980608152",
+    "https://discord.com/channels/1177270231513694249/1199169272149184703/1577011051067613378"
+  ],
+  "body": "\n<h2 id=\"uriel-storm-and-crew\">A proud sailor who needs other people</h2><p>Uriel ben Shimon, who calls himself Uriel of the Storm, is a young whale hunter stranded in Prima with the damaged Shover Haga’ot. He says he pursued a whale beyond the light that guides his people, lost his course in Geot Kimla and drifted until the shipwreck.</p><p>His cheer and pride coexist with grief. He says his crew died of a seafarer’s disease, understood in the conversation as scurvy, and that he sailed alone rather than take more young people from their families. He still needed to provide for his own. His recollections explain his decision without making the lone voyage safe.</p>\n<h2 id=\"uriel-reported-homeland\">The land beyond the storm, as he describes it</h2><p>Uriel calls his homeland Sela HaNer and says a persistent storm, Geot Kimla, makes travel deadly and prevents edible crops growing on the surface. He describes whale fat rendered to keep HaNer Hischor, the guiding light, burning. He does not recognize the visitors’ map or provide one of his own.</p><p>He rejects the suggestion of bringing Dasa refugees there because his people can barely feed themselves. He nevertheless offers to guide helpers back once his ship is ready. These are the stranded sailor’s descriptions of an unvisited place, without an established map position or an observed explanation for the storm.</p>\n<h2 id=\"uriel-help-and-rest\">Accepting repair, money and rest</h2><p>Camilla pays for food, offers a week at the Soirée and promises to rally help. Ruben separately inspects the wreck and finds reinforced salvage construction and no official papers. Kiralyn identifies the material cost of seaworthy repairs and gives Uriel money for food and lodging.</p><p>He admits that his mother, partner and child need his return and that worry keeps him from resting. Kiralyn argues that exhaustion would endanger them and the ship; he finally accepts the need to sleep. The promised aid is real organizing and care, but the scene stops before a repaired vessel or completed rescue voyage.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "uriel-storm-and-crew",
+      "title": "A proud sailor who needs other people",
+      "chapter": "A proud sailor who needs other people",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576768887670837280",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576771680036978799",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576774321857241144",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576781448290238516",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576784722514944144",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576787366448865352",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576824296938934283"
+        ]
+      }
+    },
+    {
+      "id": "uriel-reported-homeland",
+      "title": "The land beyond the storm, as he describes it",
+      "chapter": "The land beyond the storm, as he describes it",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576778028837511171",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576782509406949457",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576790678178889898",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576792755001364551",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576793350588207278",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576795864939368631",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576831377649959043",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576832104724177048",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576987923658707076"
+        ]
+      }
+    },
+    {
+      "id": "uriel-help-and-rest",
+      "title": "Accepting repair, money and rest",
+      "chapter": "Accepting repair, money and rest",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576775109455257631",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576798251670184059",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576833054977302529",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1577005758808072195",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1577007063467294790",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1577007430980608152",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1577011051067613378"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Whale hunter · stranded sailor",
+    "significance": "A proud whaler stranded in Prima asks for help repairing the ship that could carry him home to people waiting beyond a relentless storm.",
+    "status": "Stranded in Prima; returns to rest after seeking help. Repairs and the voyage home remain uncompleted.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

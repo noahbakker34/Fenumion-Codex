@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "kaelthir-voranis",
+  "title": "Kaelthir Voranis",
+  "category": "People",
+  "type": "New adventurer · Shadowfell survivor",
+  "dek": "A wary arrival seeking rest and answers, whose threatening first welcome gives way to questions, training and an offer to repair Prima’s defenses.",
+  "tags": [
+    "Kaelthir Voranis"
+  ],
+  "facts": {
+    "Identity": "Introduced as a Shadar-kai",
+    "Reported origin": "The Shadowfell",
+    "Status": "Reaches Pristinia with Thorn and Elias; seeks training and hopes to meet Nuru."
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576768809401065574",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772499188883581",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772908393562208",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576792343934410834",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576805174876577945",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576814155850317936",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576819536458555423",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576819762644918423",
+    "https://discord.com/channels/1177270231513694249/1198721306250719293/1576822030723059846"
+  ],
+  "body": "\n<h2 id=\"kaelthir-gate\">From the Shadowfell to Prima</h2><p>Kaelthir Voranis arrives through the Gate disoriented and looking for somewhere to rest. He identifies himself with the Shadowfell and says he escaped decades of imprisonment by Death giants. That history remains his testimony.</p><p>His first meeting with Thorn is tense: he readies his maul, challenges her language and asks whether she means harm. As she guides him and Elias toward town, the confrontation gives way to questions about Nuru, shadow and the island’s protections. At the damaged walls he offers carpentry and is directed toward Bohlale for training. No completed repair or meeting with Nuru follows.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "kaelthir-gate",
+      "title": "From the Shadowfell to Prima",
+      "chapter": "From the Shadowfell to Prima",
+      "evidence": {
+        "kind": "testimony",
+        "label": "Attributed accounts",
+        "summary": "Primary ambient RP actions and attributed testimony. Personal histories, theories, plans and extraordinary claims retain their speakers; quest outcomes take precedence.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576768809401065574",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772499188883581",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576772908393562208",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576792343934410834",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576805174876577945",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576814155850317936",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576819536458555423",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576819762644918423",
+          "https://discord.com/channels/1177270231513694249/1198721306250719293/1576822030723059846"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "New adventurer · Shadowfell survivor",
+    "significance": "A wary arrival seeking rest and answers, whose threatening first welcome gives way to questions, training and an offer to repair Prima’s defenses.",
+    "status": "Reaches Pristinia with Thorn and Elias; seeks training and hopes to meet Nuru.",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

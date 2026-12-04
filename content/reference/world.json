@@ -15453,6 +15453,445 @@
             ]
           }
         }
+      },
+      {
+        "title": "Pristinia stops the walking hut and loses Olsen",
+        "meta": "2026-11-27 · source posts",
+        "sort": "2026-11-27-siege-of-the-walking-hut",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest outcome",
+        "article": "siege-of-the-walking-hut",
+        "section": "hut-olsen-and-victory",
+        "location": "Pristinia",
+        "people": "Camilla; Clive; Di’trillio; Ruben; Zera; Bohlale; Olsen",
+        "summary": "A hag brings her moving home against Pristinia. The defenders stop it at the cost of two breaches and Olsen’s life; fears for captive children and disagreement over the fire divide the battle.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 4,
+        "importanceReason": "A hag brings her moving home against Pristinia. The defenders stop it at the cost of two breaches and Olsen’s life; fears for captive children and disagreement over the fire divide the battle.",
+        "regions": [
+          "prima"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-27",
+            "end": "2026-11-27",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 999,
+            "end": 999,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576026664993820945",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576028265947201687",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576030337321140389",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576030934115946538",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033136595308548",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033374961803344",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576036090983354550",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576037185445175488",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576040827489230940",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576041046603993281",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576045148280987679",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576051363475882108",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576053537325056074",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576056676946026598",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576064080081592452",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576068975845056513",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576074652911013908",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576077180851589312",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576079068045250643",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576080046144102531",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576081080929230929",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576086061166366762",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576089034932097107",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576089176481202179",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576081911128793100",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576086947967803404",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576090248369143931",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092448244113463",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092500706459802",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092962524233848",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576095165301661819",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576095211589992528",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576095496836223260",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096038027133059",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096406433956025",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576096570317996103",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576097550279114796",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576097990681038941",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576098895396872216",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576099445592817687",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576099979573985373",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576100429379670157",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103000324448349",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103586209734777",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576103905761165444",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576104438622458070",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576104951090782210"
+        ],
+        "story": "siege-of-the-walking-hut"
+      },
+      {
+        "title": "Larkhollow’s captives leave a letter and an escape",
+        "meta": "2026-11-24 · source posts",
+        "sort": "2026-11-18-last-flower-before-winter",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest outcome",
+        "article": "last-flower-before-winter",
+        "section": "flower-letter-and-escape",
+        "location": "Larkhollow; Talla’s house and Petal Market",
+        "people": "",
+        "summary": "The company questions Vaelith and recovers a letter invoking Serethis. He escapes; Maelys’s stall has vanished from the market.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The company questions Vaelith and recovers a letter invoking Serethis. He escapes; Maelys’s stall has vanished from the market.",
+        "regions": [
+          "verdelune"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-24",
+            "end": "2026-11-24",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 990,
+            "end": 990,
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "calendarAdjustment": {
+            "date": "2026-11-18",
+            "reason": "Continuous quest continuation; narrated overnight passage retained.",
+            "sources": [
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1574989570892628009",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1574999682009014453",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+            ]
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574989570892628009",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1574999682009014453",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1575016692835426315"
+        ],
+        "story": "last-flower-before-winter"
+      },
+      {
+        "title": "Scribonia declares his pursuit of apotheosis",
+        "meta": "2026-11-28 · source posts",
+        "sort": "2026-11-28-scribonia",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "scribonia",
+        "section": "scribonia-apotheosis-declared",
+        "location": "Babel / Skylight Refuge",
+        "people": "Scribonia; Saray; Nymera",
+        "summary": "During a hunt, Scribonia says he intends to seek godhood; Saray questions the irreversible cost and offers conditional support. His method and Saturnia’s intentions remain unconfirmed.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "During a hunt, Scribonia says he intends to seek godhood; Saray questions the irreversible cost and offers conditional support. His method and Saturnia’s intentions remain unconfirmed.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-28",
+            "end": "2026-11-28",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1000,
+            "end": 1000,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1455580231250350266/1576398841878544515",
+          "https://discord.com/channels/1177270231513694249/1455580231250350266/1576402822428107024",
+          "https://discord.com/channels/1177270231513694249/1455580231250350266/1576403732286144604",
+          "https://discord.com/channels/1177270231513694249/1455580231250350266/1576405609027346593",
+          "https://discord.com/channels/1177270231513694249/1455580231250350266/1576406795000356975"
+        ]
+      },
+      {
+        "title": "The Refuge council proposes a controlled mist test",
+        "meta": "2026-11-29 · source posts",
+        "sort": "2026-11-29-skylight-refuge",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "skylight-refuge",
+        "section": "refuge-testing-before-return",
+        "location": "Babel / Skylight Refuge",
+        "people": "Arjahn; Scribonia; Olokun; Nymera; Alyhotep",
+        "summary": "The companions compare mental, breathing and antimagic protections. Arjahn proposes testing skin exposure under restraint; no test or new recovery mission is performed.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "The companions compare mental, breathing and antimagic protections. Arjahn proposes testing skin exposure under restraint; no test or new recovery mission is performed.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-29",
+            "end": "2026-11-29",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1001,
+            "end": 1001,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1455628231091945686/1576740457965166724",
+          "https://discord.com/channels/1177270231513694249/1455628231091945686/1576742322325028986",
+          "https://discord.com/channels/1177270231513694249/1455628231091945686/1576752629386707000",
+          "https://discord.com/channels/1177270231513694249/1455628231091945686/1576756802522063062"
+        ]
+      },
+      {
+        "title": "The Plains company turns back after two attacks",
+        "meta": "2026-12-01 · source posts",
+        "sort": "2026-12-01-gael",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "gael",
+        "section": "gael-plains-second-attack",
+        "location": "Plains of Trial",
+        "people": "Lucido Spettoro; Thorn; Karnak; Rose",
+        "summary": "Vampiric butterflies badly hurt Thorn; the company continues into a second attack, then accepts Lucido’s call to return to the Tower.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "Vampiric butterflies badly hurt Thorn; the company continues into a second attack, then accepts Lucido’s call to return to the Tower.",
+        "regions": [
+          "gael"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-12-01",
+            "end": "2026-12-01",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1003,
+            "end": 1003,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577420613776048161",
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577437546076708926",
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577454730186072176",
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577455098156814418",
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577455220613718057",
+          "https://discord.com/channels/1177270231513694249/1250445552424980590/1577455567096778825"
+        ]
+      },
+      {
+        "title": "Uriel asks Prima for help returning beyond the storm",
+        "meta": "2026-11-30 · source posts",
+        "sort": "2026-11-30-uriel-ben-shimon",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "uriel-ben-shimon",
+        "section": "uriel-reported-homeland",
+        "location": "Prima; Pristinia and Eovar Harbor",
+        "people": "",
+        "summary": "A stranger’s arrival creates a possible new inter-island route and a request for practical aid, without a completed voyage.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 3,
+        "importanceReason": "A stranger’s arrival creates a possible new inter-island route and a request for practical aid, without a completed voyage.",
+        "regions": [
+          "prima"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-30",
+            "end": "2026-11-30",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1002,
+            "end": 1002,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576795864939368631",
+          "https://discord.com/channels/1177270231513694249/1330584465952608308/1576798251670184059",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1576833054977302529",
+          "https://discord.com/channels/1177270231513694249/1199169272149184703/1577011051067613378"
+        ]
+      },
+      {
+        "title": "Dorothea moves into the Twilight Observatory",
+        "meta": "2026-11-28 · source posts",
+        "sort": "2026-11-28-dorothea-waldner",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "dorothea-waldner",
+        "section": "dorothea-moves-to-observatory",
+        "location": "Twilight Observatory",
+        "people": "",
+        "summary": "A prior invitation becomes an observed move and a changed home.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "A prior invitation becomes an observed move and a changed home.",
+        "regions": [
+          "prima"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-28",
+            "end": "2026-11-28",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1000,
+            "end": 1000,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1565355447282700388/1576073078495121439",
+          "https://discord.com/channels/1177270231513694249/1565355447282700388/1576074956775755878",
+          "https://discord.com/channels/1177270231513694249/1565355447282700388/1576075220140167369"
+        ]
+      },
+      {
+        "title": "Clive’s sun-and-moon working succeeds",
+        "meta": "2026-12-03 · source posts",
+        "sort": "2026-12-03-clive-dragoon",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "clive-dragoon",
+        "section": "clive-sun-and-moon-working",
+        "location": "Archery Range",
+        "people": "",
+        "summary": "The Writer explicitly confirms the working, but unseen design details remain excluded.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "The Writer explicitly confirms the working, but unseen design details remain excluded.",
+        "regions": [
+          "prima"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-12-03",
+            "end": "2026-12-03",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1005,
+            "end": 1005,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1219690120811384922/1577968057597305016",
+          "https://discord.com/channels/1177270231513694249/1219690120811384922/1577969143943012454",
+          "https://discord.com/channels/1177270231513694249/1219690120811384922/1578055826835247175"
+        ]
+      },
+      {
+        "title": "Vessalia accepts Di’trillio’s proposal",
+        "meta": "2026-11-28 · source posts",
+        "sort": "2026-11-28-vessalia",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "vessalia",
+        "section": "vessalia-engagement",
+        "location": "Their cottage near the Lily Patch, Prima",
+        "people": "Vessalia; Di’trillio",
+        "summary": "After the walking-house defense makes him confront the possibility of no tomorrow, Di’trillio proposes at home. Vessalia accepts and he gives her the ring; marriage remains ahead.",
+        "tags": [
+          "Source update"
+        ],
+        "importance": 2,
+        "importanceReason": "After the walking-house defense makes him confront the possibility of no tomorrow, Di’trillio proposes at home. Vessalia accepts and he gives her the ring; marriage remains ahead.",
+        "regions": [
+          "prima"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Recorded source posting date; character claims and uncompleted plans remain attributed.",
+          "postingWindow": {
+            "start": "2026-11-28",
+            "end": "2026-11-28",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1000,
+            "end": 1000,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576113771930329120",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576117272060104704",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576119427525648476",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576123535791751220",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576124850848923759",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576127770277191711",
+          "https://discord.com/channels/1177270231513694249/1556023556348059739/1576128270288691393"
+        ]
       }
     ],
     "characters": [
@@ -15609,11 +16048,13 @@
         "title": "Empty",
         "meta": "Undead brawler · early Pristinian adventurer",
         "article": "empty",
-        "summary": "Empty comes through the Gate already undead, calls his body a meat suit and would usually rather have coffee than another warning. His reckless expeditions, lost memories and repeated search for a final rest sit beside moments when he tries to keep other people alive.",
+        "summary": "Empty comes through the Gate already undead, calls his body a meat suit and would usually rather have coffee than another warning. His reckless expeditions, lost memories and repeated search for a final rest sit beside moments when he tries to keep other people alive. Later accepts the name Tyson.",
         "image": "assets/characters/empty.jpg",
         "imageAlt": "Empty with spiked dark hair and black and red clothing against a dark red background",
         "imageCaption": "Empty",
-        "aliases": []
+        "aliases": [
+          "Tyson"
+        ]
       },
       {
         "title": "Elysian ‘Eli’ Voss",
@@ -16552,6 +16993,42 @@
         "aliases": [
           "Serath"
         ]
+      },
+      {
+        "title": "Zera",
+        "meta": "New adventurer · defender by choice",
+        "article": "zera",
+        "summary": "A newcomer whose anger at gods and experience of loss lead her toward protecting ordinary people on her own terms."
+      },
+      {
+        "title": "Elias Frost",
+        "meta": "New adventurer · student of magic",
+        "article": "elias-frost",
+        "summary": "Recently welcomed to Prima himself, Elias listens carefully to strangers and soon becomes a guide for another new arrival."
+      },
+      {
+        "title": "Kaelthir Voranis",
+        "meta": "New adventurer · Shadowfell survivor",
+        "article": "kaelthir-voranis",
+        "summary": "A wary arrival seeking rest and answers, whose threatening first welcome gives way to questions, training and an offer to repair Prima’s defenses."
+      },
+      {
+        "title": "Carmine Calvara",
+        "meta": "New adventurer · Feywild wanderer",
+        "article": "carmine-calvara",
+        "summary": "A wary new arrival whose first path from the Gate is interrupted by a wolf and completed with Elias’s help."
+      },
+      {
+        "title": "Ruben",
+        "meta": "Adventurer · defender of Pristinia",
+        "article": "ruben",
+        "summary": "A practical defender whose attacks bring down the hag and whose attention returns to the danger of the fire after the battle."
+      },
+      {
+        "title": "Olsen",
+        "meta": "Pristinian defender · fallen archer",
+        "article": "olsen",
+        "summary": "A young defender who puts down his notebook to take up a bow against the walking hut, dies in the hag’s cold and is carried away for care."
       }
     ],
     "npcs": [
@@ -16960,7 +17437,10 @@
         ],
         "meta": "Former leader of Voraketh · the Maw",
         "article": "deyara-thorn",
-        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration.",
+        "image": "assets/characters/deraya-thorne-maw.webp",
+        "imageAlt": "Deraya Thorne reaches out in terror from the center of a black, swirling Maw as light and stone spiral around her.",
+        "imageCaption": "Deraya Thorne at the heart of the Maw · quest illustration."
       },
       {
         "title": "Murr the Old Wolf",
@@ -18444,6 +18924,36 @@
         ],
         "meta": "NPC · Verdant Circle representative and gardener",
         "summary": "A steward who offers maps, an apple and quiet company, and says he helped make a room feel sheltered and open to the sky at once."
+      },
+      {
+        "title": "Uriel ben Shimon",
+        "meta": "Whale hunter · stranded sailor",
+        "article": "uriel-ben-shimon",
+        "summary": "A proud whaler stranded in Prima asks for help repairing the ship that could carry him home to people waiting beyond a relentless storm."
+      },
+      {
+        "title": "Talla Briarwing",
+        "meta": "Larkhollow resident · keeper of a guarded welcome",
+        "article": "talla-briarwing",
+        "summary": "A guarded source on Larkhollow’s missing history who shelters the company and its captives after violence interrupts the market."
+      },
+      {
+        "title": "Serethis, the Silent Queen",
+        "meta": "Named authority · Larkhollow investigation",
+        "article": "serethis-silent-queen",
+        "summary": "The authority invoked in a recovered Infernal letter ordering Vaelith Sorn to warn investigators away from protected workings and a passage."
+      },
+      {
+        "title": "Vaelith Sorn",
+        "meta": "Warning-bearer · escaped captive",
+        "article": "vaelith-sorn",
+        "summary": "A captive questioned after the Petal Market violence, linked by an Infernal letter to Serethis’s order to deter an investigation."
+      },
+      {
+        "title": "The Mother of Sorrows",
+        "meta": "Baba Yagá · defeated hag",
+        "article": "mother-of-sorrows",
+        "summary": "The hag who brings her root-legged home against Pristinia and kills Olsen before Ruben’s final blow ends her attack."
       }
     ],
     "islands": [
@@ -25907,7 +26417,7 @@
       "voraketh-campaign",
       [
         "History",
-        "Voraketh · learning without a final answer"
+        "Voraketh · the Maw and what remains"
       ]
     ],
     [
@@ -26686,7 +27196,7 @@
         "summary": "Public memory, mortal limits and the difficult work of judging those who hold power."
       },
       {
-        "label": "Voraketh · learning without a final answer",
+        "label": "Voraketh · the Maw and what remains",
         "article": "voraketh-campaign",
         "summary": "Changing models, dangerous crossings and the record that survives its witnesses."
       },
@@ -28132,7 +28642,7 @@
         "summary": "Browse the island’s NPCs together."
       },
       {
-        "label": "Voraketh · learning without a final answer",
+        "label": "Voraketh · the Maw and what remains",
         "article": "voraketh-campaign",
         "summary": "Changing models, dangerous crossings and the record that survives its witnesses."
       },
@@ -32487,7 +32997,7 @@
         "summary": "Public memory, mortal limits and the difficult work of judging those who hold power."
       },
       {
-        "label": "Voraketh · learning without a final answer",
+        "label": "Voraketh · the Maw and what remains",
         "article": "voraketh-campaign",
         "summary": "Changing models, dangerous crossings and the record that survives its witnesses."
       },
@@ -42560,6 +43070,10 @@
     [
       "deyara-thorne",
       "deyara-thorn"
+    ],
+    [
+      "tyson",
+      "empty"
     ]
   ],
   "windowData": {
@@ -53940,7 +54454,19 @@
     "serath-vareth",
     "sanctum-of-saturnia",
     "last-flower-before-winter",
-    "end-of-the-maw"
+    "end-of-the-maw",
+    "uriel-ben-shimon",
+    "zera",
+    "elias-frost",
+    "kaelthir-voranis",
+    "carmine-calvara",
+    "talla-briarwing",
+    "ruben",
+    "serethis-silent-queen",
+    "olsen",
+    "vaelith-sorn",
+    "mother-of-sorrows",
+    "siege-of-the-walking-hut"
   ],
   "timelineRegions": [
     {

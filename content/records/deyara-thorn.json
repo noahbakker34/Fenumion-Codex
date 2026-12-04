@@ -356,5 +356,9 @@
     "personality": "Deraya’s final appearances preserve intense remorse, an awareness of responsibility and a wish for her land to be repaired. Her aspiration to create perfection through borrowed knowledge precedes a discovery that power did not make her its owner. The kindly voice that recognizes an attempt at rescue coexists with the devouring force she can no longer contain.",
     "achievements": "Physisia remembers her as a former leader. Her transformation into the Maw defines Voraketh’s central catastrophe; the final expedition exposes her bargain with Death and ends the devouring force at the cost of her life. The extent and dates of her earlier works remain unrecovered.",
     "relationships": "Death grants knowledge and authority but retains ownership. Physisia’s search preserves the earlier leader; Pappy offers repair, Coralyn friendship and Ithilrûnë substitution before the company turns to ending the Maw. Murr’s maternal recollection remains an unresolved connection."
-  }
+  },
+  "image": "assets/characters/deraya-thorne-maw.webp",
+  "imageLayout": "landscape-hero maw-illustration",
+  "imageAlt": "Deraya Thorne reaches out in terror from the center of a black, swirling Maw as light and stone spiral around her.",
+  "imageCaption": "Deraya Thorne at the heart of the Maw · quest illustration."
 }

@@ -1832,6 +1832,13 @@
       "height": 512,
       "sourceSha256": "36cb9584067ef00045500b22ae42e4539ce6cfafd0edd15c71d0d050c72938bd",
       "sha256": "463fd0fe80551e85217b257f374e23c524c167b8bf3547a4881bc51a4de1fa91"
+    },
+    "assets/characters/deraya-thorne-maw.webp": {
+      "src": "assets/browse/16c6f23bdb0a34e32d2d.webp",
+      "width": 512,
+      "height": 384,
+      "sourceSha256": "b193289ac57b7825d25a7ef47ccf2f73b6987e76c2072938cd1ebd5728db2414",
+      "sha256": "16c6f23bdb0a34e32d2d02b775afc0d31a8861ca9bf9231a134c879dc2bc8fb3"
     }
   }
 }

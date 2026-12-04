@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "mother-of-sorrows",
+  "title": "The Mother of Sorrows",
+  "category": "People",
+  "type": "Baba Yagá · defeated hag",
+  "dek": "The hag who brings her root-legged home against Pristinia and kills Olsen before Ruben’s final blow ends her attack.",
+  "tags": [
+    "The Mother of Sorrows"
+  ],
+  "facts": {
+    "Region": "Prima · Pristinia",
+    "Status": "Defeated and killed in the walking-hut battle"
+  },
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033136595308548",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033593145172022",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576036090983354550",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576045148280987679",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576081911128793100",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576090248369143931",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092962524233848",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576095211589992528",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1576100887225434353"
+  ],
+  "body": "\n<h2 id=\"mother-of-sorrows-hut-history\">The defense and its cost</h2><p>Called Baba Yagá in the encounter, the Mother of Sorrows brings a gargantuan hut toward Pristinia. Her home moves on roots, breaks the walls and supports a coven’s assault. She claims hatred for the town and returns to the battle in cold, weeping rage.</p><p>Her cone of cold kills Olsen. Ruben’s final blow kills her; Bohlale’s later radiance brings down the hut. Camilla removes the hag’s head after the battle. The record establishes this attack and defeat, without importing other legends about a similarly named hag or proving that all abducted children have been found.</p>",
+  "protected": false,
+  "sections": [
+    {
+      "id": "mother-of-sorrows-hut-history",
+      "title": "The defense and its cost",
+      "chapter": "The defense and its cost",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct scenes and attributed accounts support this sequence. Claims, plans and incomplete outcomes retain their limits; quest outcomes govern conflicting recollections.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033136595308548",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576033593145172022",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576036090983354550",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576045148280987679",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576081911128793100",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576090248369143931",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576092962524233848",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576095211589992528",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1576100887225434353"
+        ]
+      }
+    }
+  ],
+  "brief": {
+    "identity": "Baba Yagá · defeated hag",
+    "significance": "The hag who brings her root-legged home against Pristinia and kills Olsen before Ruben’s final blow ends her attack.",
+    "status": "Defeated and killed in the walking-hut battle",
+    "actions": [],
+    "relationships": [],
+    "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  }
+}

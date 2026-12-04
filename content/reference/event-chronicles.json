@@ -549,9 +549,10 @@
         "A Babel hunt ends with healing and a coastal pause",
         "A metal search meets thorns and giant spiders"
       ],
-      "chapters": 7,
-      "words": 966,
-      "existingFocusedHistory": true
+      "chapters": 8,
+      "words": 1133,
+      "existingFocusedHistory": true,
+      "sourceReceipts": 104
     },
     {
       "article": "recovery-of-thalanbors-craftlore",
@@ -611,9 +612,9 @@
         "The Maw-bound company camps without enough food or rest",
         "The Maw-bound company loses the traveler it rescued"
       ],
-      "chapters": 13,
-      "words": 2093,
-      "sourceReceipts": 341,
+      "chapters": 14,
+      "words": 2185,
+      "sourceReceipts": 351,
       "existingPublicAccounts": [
         "voraketh",
         "ithilrune",
@@ -783,16 +784,37 @@
     {
       "article": "last-flower-before-winter",
       "events": [
-        "Screams interrupt the search for Larkhollow’s missing history"
+        "Screams interrupt the search for Larkhollow’s missing history",
+        "Larkhollow’s captives leave a letter and an escape"
       ],
       "existingPublicAccounts": [
         "song-the-wind-cannot-finish",
         "verdelune",
         "larkhollow"
       ],
-      "chapters": 3,
-      "words": 539,
-      "sourceReceipts": 70
+      "chapters": 6,
+      "words": 894,
+      "sourceReceipts": 90
+    },
+    {
+      "article": "end-of-the-maw",
+      "existingPublicAccounts": [],
+      "events": [
+        "Deraya Thorne falls and the Maw ends"
+      ],
+      "chapters": 7,
+      "words": 992,
+      "sourceReceipts": 59
+    },
+    {
+      "article": "siege-of-the-walking-hut",
+      "existingPublicAccounts": [],
+      "events": [
+        "Pristinia stops the walking hut and loses Olsen"
+      ],
+      "chapters": 5,
+      "words": 610,
+      "sourceReceipts": 47
     }
   ],
   "calendarCorrection": {

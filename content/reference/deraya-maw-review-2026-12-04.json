@@ -1,0 +1,535 @@
+{
+  "reviewed": "2026-12-04",
+  "scope": "Deraya Thorne and the final Maw encounter only. Earlier public Grove, memory-book and October observations were compared; this is not a review of the whole December handoff.",
+  "authority": "Explicit canon clarification identifies Deraya as the Maw and her surrender to Death. Direct quest narration establishes identity, defeat, remains and observed aftermath. Character judgments remain attributed.",
+  "sourceFile": {
+    "name": "Fenumion-04.md",
+    "bytes": 1189953,
+    "sha256": "223fbee6928766e77e3a8ddd004448c89056afd7ba4eddbff90230f3144f99a9"
+  },
+  "references": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243552276652175",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243807286399018",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578245731326623947",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250636573675562",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250855390380243",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578251336221204594",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578263990713192499",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578265631466463244",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578267213209673749",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269886608576655",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271491164995657",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578276879540944979",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277740443074571",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283770610585612",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286400313233511",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289605969575937",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290357077151825",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290515453935687",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291031193952269",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578292033037279335"
+  ],
+  "canonClarification": "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender.",
+  "limits": [
+    "No original bargain scene or terms recovered.",
+    "No independent identification of the separate watcher, Destroyer or Alfred’s restoring voice.",
+    "Murr absent; no confirmed death or literal parentage.",
+    "No completed island restoration, Chain removal or arrival of the walking returnees.",
+    "Private archived-thread discovery is incomplete in the source refresh; older edits/deletions not exhaustively audited."
+  ],
+  "newArticles": [
+    "end-of-the-maw"
+  ],
+  "canonicalIdentity": {
+    "article": "deyara-thorn",
+    "title": "Deraya Thorne",
+    "preservedAliases": [
+      "Deyara Thorn",
+      "Deyara Thorne",
+      "Derya Thorne",
+      "Dreya"
+    ]
+  },
+  "calendar": {
+    "kind": "recorded",
+    "note": "The final encounter continues the expedition’s established second day. The source posts span midnight without another narrated rest.",
+    "postingWindow": {
+      "start": "2026-12-03",
+      "end": "2026-12-04",
+      "precision": "range",
+      "qualifier": "on"
+    },
+    "finalWar": {
+      "start": 971,
+      "end": 971,
+      "precision": "day",
+      "qualifier": "on"
+    },
+    "calendarAdjustment": {
+      "date": "2026-10-30",
+      "reason": "The previously established second-day Wasteland march ends with the revenant swept toward the Maw. The new narration resumes that same fall and approach, then the uninterrupted confrontation. No new rest or intervening day is narrated.",
+      "sources": [
+        "https://discord.com/channels/1177270231513694249/1199083630354501673/1570625235022258177",
+        "https://discord.com/channels/1177270231513694249/1199083630354501673/1573190711992647834",
+        "https://discord.com/channels/1177270231513694249/1199083630354501673/1578238813262708761",
+        "https://discord.com/channels/1177270231513694249/1199083630354501673/1578240079338414140",
+        "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314"
+      ]
+    }
+  },
+  "messageReceipts": [
+    {
+      "id": "1578243552276652175",
+      "timestamp": "2026-12-04T02:56:25.210000+00:00",
+      "author": "The Writer",
+      "contentSha256": "fa12d4899adc7998d3cf54bf4f7a006ede6464bc33d05ab9336eae846bc2278e",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243552276652175"
+    },
+    {
+      "id": "1578243807286399018",
+      "timestamp": "2026-12-04T02:57:26.009000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "e8c3631740f6d1105e3a4a558df3f05ddcab317c5433291bad24f71ba08c947a",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243807286399018"
+    },
+    {
+      "id": "1578245731326623947",
+      "timestamp": "2026-12-04T03:05:04.736000+00:00",
+      "author": "The Writer",
+      "contentSha256": "28f7373f88a4aaf7ecb1c2bfcb58adc2f3b43290ed60e9bc28ef7f0cc8d76376",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578245731326623947"
+    },
+    {
+      "id": "1578246143761191144",
+      "timestamp": "2026-12-04T03:06:43.068000+00:00",
+      "author": "The Writer",
+      "contentSha256": "d49aec976ab64535019e4a83dcd2b0e9edf5e8260c9fb7e10823c1996083afe8",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144"
+    },
+    {
+      "id": "1578247797583642766",
+      "timestamp": "2026-12-04T03:13:17.370000+00:00",
+      "author": "The Writer",
+      "contentSha256": "392f258b637d10da4bcb41d03f3df5ca93269a68f3baf1ebf33aba3bdb22dec0",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766"
+    },
+    {
+      "id": "1578248643046281271",
+      "timestamp": "2026-12-04T03:16:38.944000+00:00",
+      "author": "The Writer",
+      "contentSha256": "ccdee453a5b47cba68a3235d0b4b29d334a4b97856170ab4a30e7d48cae51ba0",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271"
+    },
+    {
+      "id": "1578249709397610581",
+      "timestamp": "2026-12-04T03:20:53.182000+00:00",
+      "author": "The Writer",
+      "contentSha256": "7da544b618a17e865e31c3920e49905c7712df8b1980639d93e7fea3915cae27",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581"
+    },
+    {
+      "id": "1578250636573675562",
+      "timestamp": "2026-12-04T03:24:34.238000+00:00",
+      "author": "The Writer",
+      "contentSha256": "8b0c66be23d83a6ff78a3fae57eb490318a2300a4bf85092f7e5543f7d7c4676",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250636573675562"
+    },
+    {
+      "id": "1578250855390380243",
+      "timestamp": "2026-12-04T03:25:26.408000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "9a4177454e3b2336db940092d9168ac6b390b13fa2a4f68696ae163922b8e137",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250855390380243"
+    },
+    {
+      "id": "1578251336221204594",
+      "timestamp": "2026-12-04T03:27:21.047000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "c47f476c4c46c091c5b932d848c923ef93fdf67de752d333de5e96956644f021",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578251336221204594"
+    },
+    {
+      "id": "1578253556245331968",
+      "timestamp": "2026-12-04T03:36:10.342000+00:00",
+      "author": "The Writer",
+      "contentSha256": "27bfcd35f9c1cc59eb160ce0e6275de74d7f4c62b9b03542c4a4384cfdd39cfd",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968"
+    },
+    {
+      "id": "1578257520865185895",
+      "timestamp": "2026-12-04T03:51:55.581000+00:00",
+      "author": "The Writer",
+      "contentSha256": "ce4339f8a9c51792c88499708f9a36fef04d519704e88937eb3781b2bfb73390",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895"
+    },
+    {
+      "id": "1578259480527904960",
+      "timestamp": "2026-12-04T03:59:42.801000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "6a2f586afe6838ba01e405cce50661d9b14ed8a48bc6dfa2b6d0c16e5cb34696",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960"
+    },
+    {
+      "id": "1578260395603267635",
+      "timestamp": "2026-12-04T04:03:20.972000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "b3df28e3c6a2d8c7f767188e647f698ed518ba65b4c09276f9d366117650491d",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635"
+    },
+    {
+      "id": "1578260745764995253",
+      "timestamp": "2026-12-04T04:04:44.457000+00:00",
+      "author": "The Writer",
+      "contentSha256": "aec2a328708ac43ac81b07eaa3eddbad29752d2cdbf9440477127a3362e35ee3",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253"
+    },
+    {
+      "id": "1578262051816607987",
+      "timestamp": "2026-12-04T04:09:55.844000+00:00",
+      "author": "The Writer",
+      "contentSha256": "7383b6d709e51022fb50c6825ce0c5d0466791d2d34621297b7241a5a6e54a97",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987"
+    },
+    {
+      "id": "1578263990713192499",
+      "timestamp": "2026-12-04T04:17:38.113000+00:00",
+      "author": "Coralyn",
+      "contentSha256": "a2937f70e85677938836fab20c305b457512cea83f0e3cad49725f2079087b41",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578263990713192499"
+    },
+    {
+      "id": "1578264527781367850",
+      "timestamp": "2026-12-04T04:19:46.160000+00:00",
+      "author": "The Writer",
+      "contentSha256": "3756ecfe833bf576c1215c05a4ccffc75a8b135df5c7565d308c66152aec20a2",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850"
+    },
+    {
+      "id": "1578265631466463244",
+      "timestamp": "2026-12-04T04:24:09.299000+00:00",
+      "author": "Pappy",
+      "contentSha256": "2e8742ee781a8c62403dec060a1f69617deb0dcc8ebf276aa8411069cd943243",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578265631466463244"
+    },
+    {
+      "id": "1578266340785922069",
+      "timestamp": "2026-12-04T04:26:58.414000+00:00",
+      "author": "The Writer",
+      "contentSha256": "f7017bad46755ce3b5c8362f64bd2e8b3a68fd69683b3fe925e6816baf3dd93c",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069"
+    },
+    {
+      "id": "1578266810246234113",
+      "timestamp": "2026-12-04T04:28:50.342000+00:00",
+      "author": "The Writer",
+      "contentSha256": "21cd0bc7db1a6f4f0758521d0fa12904a9825f1ff0a4d2d33caec86f292754b6",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113"
+    },
+    {
+      "id": "1578267213209673749",
+      "timestamp": "2026-12-04T04:30:26.416000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "aeb3512e4711c612fef36fba0e12df43ad6ed6606e989792bbd16d0189331e11",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578267213209673749"
+    },
+    {
+      "id": "1578268265938030703",
+      "timestamp": "2026-12-04T04:34:37.406000+00:00",
+      "author": "The Writer",
+      "contentSha256": "03c2ff39ee0b78af078c78f229500128c9a060200b8bc532f063ab25f14164b9",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703"
+    },
+    {
+      "id": "1578268423778074698",
+      "timestamp": "2026-12-04T04:35:15.038000+00:00",
+      "author": "The Writer",
+      "contentSha256": "a605c6d57c8be11287aa4826942a7baa73db917bc29bf1b25de7c2f372813d90",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698"
+    },
+    {
+      "id": "1578269417794437172",
+      "timestamp": "2026-12-04T04:39:12.030000+00:00",
+      "author": "The Writer",
+      "contentSha256": "62626ac987483c3d9dee8b922c03134a45ac5fa37a3dfe3372c4fb030dcf1076",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172"
+    },
+    {
+      "id": "1578269886608576655",
+      "timestamp": "2026-12-04T04:41:03.804000+00:00",
+      "author": "Carmen",
+      "contentSha256": "59b28479585c0815782616b4d8289ec1ba9fc124c6e2f25981a9cc1952987317",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269886608576655"
+    },
+    {
+      "id": "1578271069335191656",
+      "timestamp": "2026-12-04T04:45:45.788000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "ba1bae0359d6fe8cc6df16cfef428d06e965f444548abdc1cf8cfb14bf9bdeec",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656"
+    },
+    {
+      "id": "1578271441453981767",
+      "timestamp": "2026-12-04T04:47:14.508000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "7867d888657bd200a3a7989f96f881f9254fe1dbe30ae590f288714d30bfeeb6",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767"
+    },
+    {
+      "id": "1578271491164995657",
+      "timestamp": "2026-12-04T04:47:26.360000+00:00",
+      "author": "Pappy",
+      "contentSha256": "aaf837a5a1d209d2e30a25a514c1eb37bb4110e0bba6f0628bcbd197506b959a",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271491164995657"
+    },
+    {
+      "id": "1578273116042563626",
+      "timestamp": "2026-12-04T04:53:53.761000+00:00",
+      "author": "The Writer",
+      "contentSha256": "f2cbcd4259e38febd388356a80c5db8edc09e756cc49e85a8a211910bde4cdcb",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626"
+    },
+    {
+      "id": "1578273354136162345",
+      "timestamp": "2026-12-04T04:54:50.527000+00:00",
+      "author": "The Writer឵",
+      "contentSha256": "1bb8a1e656a001e9ffd63c63a4908078b016220bc51c73de1a182d11e51e3292",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345"
+    },
+    {
+      "id": "1578274332235399239",
+      "timestamp": "2026-12-04T04:58:43.724000+00:00",
+      "author": "The Writer",
+      "contentSha256": "5740d720449b01fa0c3847de27b6c93669b637e4b371c81d907c363626449e9f",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239"
+    },
+    {
+      "id": "1578276879540944979",
+      "timestamp": "2026-12-04T05:08:51.049000+00:00",
+      "author": "Carmen",
+      "contentSha256": "e660aed4fa2b36bd56e8baa2b0484b92a3c45b00360a12ff606d36b57d1d01e5",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578276879540944979"
+    },
+    {
+      "id": "1578277093396054027",
+      "timestamp": "2026-12-04T05:09:42.036000+00:00",
+      "author": "The Writer",
+      "contentSha256": "44a42586ec80101071895884cb066598dd9ff6701103f79d708998f93fb5d347",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027"
+    },
+    {
+      "id": "1578277740443074571",
+      "timestamp": "2026-12-04T05:12:16.304000+00:00",
+      "author": "Carmen",
+      "contentSha256": "8a179f9d374dd39691eda61b7569ae0d5ca0069e903a8d53683c9ef8dc78dc40",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277740443074571"
+    },
+    {
+      "id": "1578277872823439462",
+      "timestamp": "2026-12-04T05:12:47.866000+00:00",
+      "author": "The Writer",
+      "contentSha256": "9e0c13e9053d907ca2d55b05a5cbd9d0add5ce0c4a8c6114e3ef002e9ce7c315",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462"
+    },
+    {
+      "id": "1578279704295907379",
+      "timestamp": "2026-12-04T05:20:04.523000+00:00",
+      "author": "The Writer",
+      "contentSha256": "71f3840e9e2e78688c7e4511171684986c6fbb3c96011d3fdf02152e3158e7b8",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379"
+    },
+    {
+      "id": "1578281940170178744",
+      "timestamp": "2026-12-04T05:28:57.597000+00:00",
+      "author": "The Writer",
+      "contentSha256": "b631ca595238b402e2776e816db40f9dd344b2907e31aa3512c556a96772d372",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744"
+    },
+    {
+      "id": "1578283137044062290",
+      "timestamp": "2026-12-04T05:33:42.954000+00:00",
+      "author": "The Writer",
+      "contentSha256": "ad5dc735a1de07bc4224739f9d67e94d36032be2f5313c9bb0f46a76d02e86e3",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290"
+    },
+    {
+      "id": "1578283770610585612",
+      "timestamp": "2026-12-04T05:36:14.008000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "abed508e4994d22f2ea1b6792d439c26904fdeb95b27694d9ac34a3f86058321",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283770610585612"
+    },
+    {
+      "id": "1578285962725687409",
+      "timestamp": "2026-12-04T05:44:56.649000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "af7b132a85ada34bcb1761020f232bb32a0193068c5b7b88e8c09e9ad7654b78",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409"
+    },
+    {
+      "id": "1578286400313233511",
+      "timestamp": "2026-12-04T05:46:40.978000+00:00",
+      "author": "Coralyn",
+      "contentSha256": "7fed3997f3de38c1d2722d4736c554afee34bc7be000c940b8d034dd4b1bf6c0",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286400313233511"
+    },
+    {
+      "id": "1578286904426762314",
+      "timestamp": "2026-12-04T05:48:41.168000+00:00",
+      "author": "The Writer",
+      "contentSha256": "dcf6eec5f9099d39e8b33423b7ffbbbbbaea331f7ef7be9c4e40b65847e07b3d",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314"
+    },
+    {
+      "id": "1578286969446727721",
+      "timestamp": "2026-12-04T05:48:56.670000+00:00",
+      "author": "The Writer",
+      "contentSha256": "20e27ac10f29be3b58d1aaa32f35299744f4f6a39b6c1b0c3bde80460eb1fb23",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721"
+    },
+    {
+      "id": "1578287666720415765",
+      "timestamp": "2026-12-04T05:51:42.913000+00:00",
+      "author": "The Writer",
+      "contentSha256": "eedbc3e5f6c257c729e07b042ef852d0b3da155e90c8d3368c1d130e4262bc25",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765"
+    },
+    {
+      "id": "1578287902516056139",
+      "timestamp": "2026-12-04T05:52:39.131000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "ed6531bed5e4704fdfba7024d4b0d0759542a30e5eae7552fef5496cd9949fc1",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139"
+    },
+    {
+      "id": "1578288640092799099",
+      "timestamp": "2026-12-04T05:55:34.983000+00:00",
+      "author": "Pappy",
+      "contentSha256": "d6e73d551ae49f52a2b4d9cdbae09f96137fd37ee4b5b738bb0f40090e5e0e99",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099"
+    },
+    {
+      "id": "1578288814940622919",
+      "timestamp": "2026-12-04T05:56:16.670000+00:00",
+      "author": "The Writer",
+      "contentSha256": "44da06aa4b80f7f776f63b8217fcdf64684ad916a1b27997323ce1b669e7e830",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919"
+    },
+    {
+      "id": "1578289127953145988",
+      "timestamp": "2026-12-04T05:57:31.298000+00:00",
+      "author": "The Writer",
+      "contentSha256": "12c27cb379a95d3c307ce314c4c3358d5e22ab8e0455ffdd8d4b32e73aa654a8",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988"
+    },
+    {
+      "id": "1578289605969575937",
+      "timestamp": "2026-12-04T05:59:25.266000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "dc3846aec9bf6a7e2328eef60c5f4d09833e1eafc3b6f059be53184c02ed7b4c",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289605969575937"
+    },
+    {
+      "id": "1578289740489433130",
+      "timestamp": "2026-12-04T05:59:57.338000+00:00",
+      "author": "The Writer",
+      "contentSha256": "d9c0ec69629b355f47369919789140f8d79431c190ab620d5fbcf7e69306c9e2",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130"
+    },
+    {
+      "id": "1578289747489722559",
+      "timestamp": "2026-12-04T05:59:59.007000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "a8d2ef76f2736e74077ea1726bb905e3a544bbba7ac2655d9a855016d43b2150",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559"
+    },
+    {
+      "id": "1578290061986893856",
+      "timestamp": "2026-12-04T06:01:13.989000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "f6cd4a4e2deaf4890c72890f96a963184c8f43d34af1247e151f7dddd42e7f2a",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856"
+    },
+    {
+      "id": "1578290357077151825",
+      "timestamp": "2026-12-04T06:02:24.344000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "31a10748dc5de44671e780971ccdc8933fc23321c1257694a68b7f46e65bc3e5",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290357077151825"
+    },
+    {
+      "id": "1578290515453935687",
+      "timestamp": "2026-12-04T06:03:02.104000+00:00",
+      "author": "Ithilrûnë Ailinor",
+      "contentSha256": "c2b65bf91fb7da13226d2e6008bff0354d325ee422538df5e9bc3a128bdfada4",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290515453935687"
+    },
+    {
+      "id": "1578291031193952269",
+      "timestamp": "2026-12-04T06:05:05.066000+00:00",
+      "author": "Coralyn",
+      "contentSha256": "8996027d15c16267f7ae910f8e96d143d6a643982d9f362a018f971c1dda6988",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291031193952269"
+    },
+    {
+      "id": "1578291078271074375",
+      "timestamp": "2026-12-04T06:05:16.290000+00:00",
+      "author": "Sildithas (Autumn)",
+      "contentSha256": "4794e7bbea57e555b34eb4f823d4927de7b402fc78161bb4294ececc07135742",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375"
+    },
+    {
+      "id": "1578291830515302461",
+      "timestamp": "2026-12-04T06:08:15.639000+00:00",
+      "author": "Pappy",
+      "contentSha256": "0615c31a8e7fca497049a5a6c74d53c6a4169e9790d9dcb473e4a7741c4fa55d",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461"
+    },
+    {
+      "id": "1578292033037279335",
+      "timestamp": "2026-12-04T06:09:03.924000+00:00",
+      "author": "Pappy",
+      "contentSha256": "41c7550c604b41ebc1f8cb62ba4ef12cd03fbb9d369d3baba10786f97520e42f",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578292033037279335"
+    }
+  ],
+  "verifiedVersions": 59
+}

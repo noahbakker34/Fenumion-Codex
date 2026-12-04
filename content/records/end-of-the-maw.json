@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "end-of-the-maw",
+  "title": "The End of the Maw",
+  "category": "History",
+  "type": "Major quest chronicle · Voraketh",
+  "dek": "At the heart of Voraketh, the company discovers that the woman they hoped to rescue is the Maw itself. A brief reprieve reveals Deraya Thorne’s bargain with Death; ending the devouring leaves the survivors with ashes and a damaged land.",
+  "tags": [
+    "Voraketh",
+    "Deraya Thorne",
+    "Deyara Thorn",
+    "Maw",
+    "Death",
+    "Ithilrûnë",
+    "Sildithas",
+    "Coralyn",
+    "Pappy",
+    "Carmen"
+  ],
+  "facts": {
+    "Setting": "The Maw, within Voraketh’s Wasteland",
+    "Participants": "Ithilrûnë Ailinor; Sildithas; Coralyn; Pappy; Carmen; Deraya Thorne",
+    "Outcome": "The Maw ends; light returns and Deraya is reduced to ash",
+    "Discovery": "Deraya is the Maw; her authority came through Death",
+    "Recorded date": "3–4 December 2026 · source posts",
+    "Chronology": "The expedition’s second day, continuing the established 30 October sequence",
+    "Aftermath": "Four motes and Knights components remain; restoration and the Chains are unfinished"
+  },
+  "protected": false,
+  "sources": [
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461",
+    "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender.",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243552276652175",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243807286399018",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578245731326623947",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250636573675562",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250855390380243",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578251336221204594",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578263990713192499",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578265631466463244",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578267213209673749",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269886608576655",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271491164995657",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578276879540944979",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277740443074571",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283770610585612",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286400313233511",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289605969575937",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290357077151825",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291031193952269",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578292033037279335"
+  ],
+  "readingLayout": "chronicle",
+  "eventChronicle": {
+    "events": [
+      "Deraya Thorne falls and the Maw ends"
+    ]
+  },
+  "body": "<p>By the time the company reached the Maw, the journey had already taken food, strength, reliable magic and pieces of memory. Ithilrûnë was far ahead. Sildithas, Coralyn, Pappy and Carmen struggled to catch her before the darkness took what remained.</p><p>The encounter ended a long search for a missing leader. It also destroyed the hope that they could simply free the woman and leave the danger behind her.</p>\n<h2 id=\"maw-arrival\">Where even the light stops</h2><p>Ithilrûnë’s broom lost altitude and failed where light itself stopped. Alone in the darkness, she regretted having gone ahead without her friends. Behind her, Carmen’s unusual sight could not penetrate the same blackness, and the torrent carried away the companions’ voices.</p><p>A twisted voice reached Ithilrûnë’s mind. It began by naming her knowledge, corrected itself to pride, and answered her offer of judgment or forgiveness with hunger. The force wanted what she held in her mind. The company continued toward it while their senses, magic and understanding became less reliable.</p>\n<h2 id=\"maw-person\">The discovery Sildithas carries forward</h2><p>Sildithas stopped to reach through their connection with nature. The response described a boundary between planes tearing rather than a portal, with destructive power granted from another plane. Their next inquiry supplied the fact that changed the expedition: the person at the center and the Maw were the same.</p><p>They crawled toward Ithilrûnë to tell her. When she called Deraya’s name and appealed to her love for the land, a woman briefly reached out from the darkness. Her message was that she was lost. Another flicker brought recognition of Ithilrûnë’s kindness, followed by the admission that her soul was no longer her own.</p>\n<h2 id=\"maw-reprieve\">An offer to take her place</h2><p>Ithilrûnë offered herself in Deraya’s place, invoked her name and poured the magic she could still feel into the attempt. Sildithas’s discovery had reached her; the attempt was made with the knowledge that freeing the woman meant confronting the Maw itself.</p><p>The world shook, then seemed to freeze. Blackness gave way to a middle-aged woman kneeling in tears. The narration made the emotion more specific than suffering alone: she bore responsibility for destroying what she loved.</p><p>Coralyn offered friendship. Pappy offered to help heal what had been destroyed. Deraya warned that she could not contain it, urged them to save their friend, and asked Pappy to repair her mistakes.</p>\n<h2 id=\"maw-authority\">The authority that was never hers</h2><p>Carmen asked what had contained the force before Deraya. Her answer described the knowledge she had been given, the authority it brought over her surroundings, and the prospect of making perfection. When she refused Him, she discovered the authority had never been her own. Death was the power to whom she had given herself.</p><p>The reprieve did not transfer the Maw into Ithilrûnë. The narrator explicitly corrected that interpretation: the woman was consumed again. Light, magic, thought and air were drawn inward as the darkness returned.</p><p>Sildithas had first seen a noncombatant in the kneeling woman. Now her responsibility for the devastation complicated their pity. Carmen considered whether a quick death was the remaining mercy. Ithilrûnë gave up the belief that she could save her by substitution. Pappy still refused to give up on the land.</p>\n<h2 id=\"maw-openings\">Fighting for an opening</h2><p>A Dark Star opposed the Maw’s devouring with another devouring force. The two spheres exploded outward and the woman was visible again. Sildithas’s Moonbeam had already been swallowed; direct spellcasting was no guarantee that a spell would reach its intended target.</p><p>Coralyn struck at the exposed woman’s mind and Deraya apologized. Carmen fired beams and considered sending her to another realm. The Maw then disappeared, releasing its pull so suddenly that a distant mountain broke. The disappearance was temporary. Darkness returned before the company could treat the reprieve as victory.</p><p>Pappy’s hammer vanished into the sphere and pulled him toward it. Coralyn’s water nearly took her into the same darkness. Sildithas abandoned a prepared strike after the water disrupted it. The company had found ways to interrupt the Maw, but no safe, repeatable rescue.</p>\n<h2 id=\"maw-final-name\">The name and the final shockwave</h2><p>Ithilrûnë called out to Deraya once more, insisting that if she must go, she must go fully. The narrator distinguished the effect of her name from the magic intended to locate her: the name had the greater impact.</p><p>A loud snap deafened the company. A shockwave passed outward, then light returned. Before them lay ash and surviving components. The narrator declared that it was done.</p><p>Deraya’s defeat and the end of the Maw are established. The account does not isolate every mechanical contribution to the last moment, or turn a completed battle into proof that every surrounding danger has also ended.</p>\n<h2 id=\"maw-aftermath\">What victory leaves to the living</h2><p>Ithilrûnë apologized. The narrator established her certainty that Deraya wanted the land restored above everything else. She gathered ash in a bottle. Pappy knelt, wept and placed a seed in the wet ashes, asking that death nourish new life. The requested growth had not yet occurred.</p><p>The remains included Knights components and four motes. Sildithas wanted to bring the motes to Physisia and later determine what to do about the Chains. Those were next steps, rather than completed restoration.</p><p>The survivors disagreed about celebration. Sildithas saw the end of a long struggle against Death’s influence. Ithilrûnë called the day a tragedy and mourned a mother of the land. Coralyn wished they could have saved her. Their disagreement preserves different responses to the same outcome: the danger ended, and a person was lost.</p><p>Murr had not accompanied the final expedition. Ithilrûnë feared a linked death; the narrator did not confirm it. Coralyn teleported back with willing companions, including Sildithas. Pappy chose to walk with Ithilrûnë and began an old funeral hymn.</p><p><a href=\"#deyara-thorn\">Deraya’s full dossier</a> places the encounter beside Physisia’s earlier search, the name’s recording anomaly and the unresolved history of her bargain. <a href=\"#attack-on-the-chains\">The attack on the Chains</a> records the expedition that led here. <a href=\"#voraketh\">Voraketh’s history</a> continues with the work still required after the Maw.</p>",
+  "sections": [
+    {
+      "id": "maw-arrival",
+      "title": "Where even the light stops",
+      "chapter": "Where even the light stops",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243552276652175",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578243807286399018",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578245731326623947",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250636573675562"
+        ]
+      }
+    },
+    {
+      "id": "maw-person",
+      "title": "The discovery Sildithas carries forward",
+      "chapter": "The discovery Sildithas carries forward",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578250855390380243",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578251336221204594",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895"
+        ]
+      }
+    },
+    {
+      "id": "maw-reprieve",
+      "title": "An offer to take her place",
+      "chapter": "An offer to take her place",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578263990713192499",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578265631466463244"
+        ]
+      }
+    },
+    {
+      "id": "maw-authority",
+      "title": "The authority that was never hers",
+      "chapter": "The authority that was never hers",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578267213209673749",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269886608576655",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271491164995657",
+          "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender."
+        ]
+      }
+    },
+    {
+      "id": "maw-openings",
+      "title": "Fighting for an opening",
+      "chapter": "Fighting for an opening",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578276879540944979",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277740443074571",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283770610585612"
+        ]
+      }
+    },
+    {
+      "id": "maw-final-name",
+      "title": "The name and the final shockwave",
+      "chapter": "The name and the final shockwave",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286400313233511",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721"
+        ]
+      }
+    },
+    {
+      "id": "maw-aftermath",
+      "title": "What victory leaves to the living",
+      "chapter": "What victory leaves to the living",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct quest narration and participants’ words establish the sequence. Personal beliefs, proposed actions and limits remain attributed.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289605969575937",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290357077151825",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291031193952269",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578292033037279335"
+        ]
+      }
+    }
+  ]
+}

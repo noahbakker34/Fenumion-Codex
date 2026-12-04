@@ -329,17 +329,20 @@
     "region": "Voraketh",
     "kind": "Identity",
     "question": "Which observed figures can actually be identified?",
-    "known": "Murr recalls a maternal figure but loses the words; Ithilrûnë changes her explanation after studying the Chains. Pappy recalls a rumor with a fuzzy name. No figure’s identity is established by that convergence.",
-    "missing": "A direct identification or independently established continuity between the remembered name and any observed figure.",
-    "nextSource": "A direct encounter or explicit identification, preserving narrator observations separately from the companions’ hypotheses.",
-    "article": "voraketh",
-    "status": "open",
-    "reviewedOn": "2026-10-23",
+    "known": "The final encounter identifies Deraya Thorne as the Maw. Her surrender to Death and later refusal are established; the defeat leaves ash and the return of light.",
+    "missing": "The separate watcher, the Destroyer, Alfred’s restoring voice and Murr’s exact relationship to Deraya remain unidentified. The cause of the name’s recording anomaly is not recovered.",
+    "nextSource": "Follow the post-Maw return, Physisia’s response and an actual encounter with Murr; do not treat fear or metaphor as proof of death or literal parentage.",
+    "article": "deyara-thorn",
+    "status": "narrowed",
+    "reviewedOn": "2026-12-04",
     "references": [
-      "https://discord.com/channels/1177270231513694249/1199083630354501673/1560485863731765279",
-      "https://discord.com/channels/1177270231513694249/1199083630354501673/1560487249060040827",
-      "https://discord.com/channels/1177270231513694249/1199083630354501673/1563041338323107963",
-      "https://discord.com/channels/1177270231513694249/1199083630354501673/1563043439921074290"
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+      "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765"
     ]
   },
   {

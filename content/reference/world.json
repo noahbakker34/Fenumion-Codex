@@ -15360,6 +15360,99 @@
           "https://discord.com/channels/1177270231513694249/1219690120811384922/1573190343115935745",
           "https://discord.com/channels/1177270231513694249/1219690120811384922/1573191728465313924"
         ]
+      },
+      {
+        "title": "Deraya Thorne falls and the Maw ends",
+        "meta": "3–4 December 2026 · source posts",
+        "sort": "2026-10-30-end-of-the-maw",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Defeat and revelation",
+        "article": "deyara-thorn",
+        "story": "end-of-the-maw",
+        "section": "deraya-defeat",
+        "location": "The Maw; Voraketh’s Wasteland",
+        "people": "Deraya Thorne; Ithilrûnë Ailinor; Sildithas; Coralyn; Pappy; Carmen",
+        "tags": [
+          "Maw",
+          "Death",
+          "Voraketh",
+          "Deraya Thorne",
+          "Restoration"
+        ],
+        "summary": "The company discovers that Deraya is the Maw and hears her account of authority received through Death. Rescue fails; her defeat ends the darkness, leaving ash, four motes and unfinished restoration.",
+        "importance": 4,
+        "importanceReason": "Ends Voraketh’s central devouring threat and reveals a former leader’s surrender to Death, changing the island’s history and the wider record of Death’s bargains. Restoration and the Chains remain unresolved.",
+        "regions": [
+          "voraketh"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "The final encounter continues the expedition’s established second day. The source posts span midnight without another narrated rest.",
+          "postingWindow": {
+            "start": "2026-12-03",
+            "end": "2026-12-04",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 971,
+            "end": 971,
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "calendarAdjustment": {
+            "date": "2026-10-30",
+            "reason": "The previously established second-day Wasteland march ends with the revenant swept toward the Maw. The new narration resumes that same fall and approach, then the uninterrupted confrontation. No new rest or intervening day is narrated.",
+            "sources": [
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1570625235022258177",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1573190711992647834",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1578238813262708761",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1578240079338414140",
+              "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314"
+            ]
+          }
+        }
       }
     ],
     "characters": [
@@ -16853,16 +16946,21 @@
         "imageCaption": "Captain Hildethrax"
       },
       {
-        "title": "Deyara Thorn",
+        "title": "Deraya Thorne",
         "aliases": [
           "Derya Thorne",
           "Deyara",
           "Derya",
-          "Deyara Thorne"
+          "Deyara Thorne",
+          "Deraya",
+          "Deraya Thorne",
+          "Dreya",
+          "Deyara Thorn",
+          "The Maw"
         ],
-        "meta": "Lost leader · Voraketh mystery",
+        "meta": "Former leader of Voraketh · the Maw",
         "article": "deyara-thorn",
-        "summary": "Physisia names Deyara Thorne as a former leader and asks Pappy to find her. Her whereabouts and the anomaly surrounding her name remain unresolved."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
       },
       {
         "title": "Murr the Old Wolf",
@@ -20532,7 +20630,7 @@
               "article": "dale"
             },
             {
-              "label": "Deyara Thorn",
+              "label": "Deraya Thorne",
               "article": "deyara-thorn"
             },
             {
@@ -22172,7 +22270,7 @@
       "deyara-thorn",
       [
         "Characters",
-        "Deyara Thorn"
+        "Deraya Thorne"
       ]
     ],
     [
@@ -27985,6 +28083,10 @@
     ],
     "voraketh": [
       {
+        "label": "The End of the Maw",
+        "article": "end-of-the-maw"
+      },
+      {
         "label": "St. Anky",
         "article": "st-anky",
         "summary": "The chronicler whose Temple, map, and shared records let knowledge outlive him."
@@ -28010,9 +28112,9 @@
         "summary": "Physical resilience becomes unusually valuable while the Chains suppress magic."
       },
       {
-        "label": "Deyara Thorn",
+        "label": "Deraya Thorne",
         "article": "deyara-thorn",
-        "summary": "A recovered name and recording anomaly; its identity remains unresolved."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
       },
       {
         "label": "Murr the Old Wolf",
@@ -28680,21 +28782,43 @@
     ],
     "deyara-thorn": [
       {
+        "label": "The End of the Maw",
+        "article": "end-of-the-maw"
+      },
+      {
         "label": "Voraketh",
-        "article": "voraketh",
-        "summary": "Regional context; the name’s connection to other mysteries remains unknown."
+        "article": "voraketh"
+      },
+      {
+        "label": "The Last Grove",
+        "article": "last-grove"
+      },
+      {
+        "label": "Ithilrûnë",
+        "article": "ithilrune"
+      },
+      {
+        "label": "Pappy",
+        "article": "pappy"
+      },
+      {
+        "label": "Sildithas",
+        "article": "sildithas"
       },
       {
         "label": "Coralyn",
-        "article": "coralyn",
-        "summary": "The investigator reporting the name’s recording anomaly."
+        "article": "coralyn"
+      },
+      {
+        "label": "Carmen",
+        "article": "carmen"
       }
     ],
     "coralyn": [
       {
-        "label": "Deyara Thorn",
+        "label": "Deraya Thorne",
         "article": "deyara-thorn",
-        "summary": "A recovered name and recording anomaly; its identity remains unresolved."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
       },
       {
         "label": "Murr the Old Wolf",
@@ -28738,9 +28862,9 @@
     ],
     "ithilrune": [
       {
-        "label": "Deyara Thorn",
+        "label": "Deraya Thorne",
         "article": "deyara-thorn",
-        "summary": "A recovered name and recording anomaly; its identity remains unresolved."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
       },
       {
         "label": "Murr the Old Wolf",
@@ -29911,9 +30035,9 @@
         "summary": "The Chains, wasteland and devouring beyond the refuge."
       },
       {
-        "label": "Deyara Thorn",
+        "label": "Deraya Thorne",
         "article": "deyara-thorn",
-        "summary": "The leader Physisia asks Pappy to find."
+        "summary": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration."
       },
       {
         "label": "Pappy",
@@ -33567,6 +33691,10 @@
     ],
     "event-chronicles": [
       {
+        "label": "The End of the Maw",
+        "article": "end-of-the-maw"
+      },
+      {
         "label": "Narrative timeline",
         "article": "living-timeline"
       },
@@ -33823,6 +33951,20 @@
       {
         "label": "Adelia & Hope",
         "article": "adelia-hope"
+      }
+    ],
+    "end-of-the-maw": [
+      {
+        "label": "Deraya Thorne",
+        "article": "deyara-thorn"
+      },
+      {
+        "label": "Voraketh",
+        "article": "voraketh"
+      },
+      {
+        "label": "Attack on the Chains",
+        "article": "attack-on-the-chains"
       }
     ]
   },
@@ -35759,8 +35901,8 @@
           "basis": "Home in Voraketh’s woods"
         },
         {
-          "name": "Deyara Thorn",
-          "basis": "Former local leader, according to Physisia; whereabouts unknown"
+          "name": "Deraya Thorne",
+          "basis": "Former leader revealed as the Maw; defeated after her bargain with Death is exposed"
         }
       ]
     },
@@ -42010,6 +42152,26 @@
       "quoteId": "memorable-quote-50",
       "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1233970180233887874",
       "date": "2024-04-28"
+    },
+    {
+      "title": "“My soul however, is no longer my own.”",
+      "speaker": "Deraya Thorne · final Maw encounter",
+      "group": "Power and its price",
+      "groupId": "quotes-power",
+      "article": "deyara-thorn",
+      "quoteId": "deraya-quote-1578257520865185895",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "“Fix my mistakes. There will be no more chances. It comes.”",
+      "speaker": "Deraya Thorne · final Maw encounter",
+      "group": "Power and its price",
+      "groupId": "quotes-power",
+      "article": "deyara-thorn",
+      "quoteId": "deraya-quote-1578266340785922069",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+      "date": "2026-12-03"
     }
   ],
   "restrictedArticleIds": [
@@ -42382,6 +42544,22 @@
     [
       "serath",
       "serath-vareth"
+    ],
+    [
+      "deraya-thorne",
+      "deyara-thorn"
+    ],
+    [
+      "deraya",
+      "deyara-thorn"
+    ],
+    [
+      "dreya",
+      "deyara-thorn"
+    ],
+    [
+      "deyara-thorne",
+      "deyara-thorn"
     ]
   ],
   "windowData": {
@@ -53761,7 +53939,8 @@
     "seraths-sacrifice",
     "serath-vareth",
     "sanctum-of-saturnia",
-    "last-flower-before-winter"
+    "last-flower-before-winter",
+    "end-of-the-maw"
   ],
   "timelineRegions": [
     {

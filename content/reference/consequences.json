@@ -245,5 +245,24 @@
         "connection": "The compromise requires Elenia’s departure, permits companions to join, and offers support against the enemy in Babel without granting general return permission."
       }
     ]
+  },
+  {
+    "id": "deraya-maw",
+    "title": "The missing leader becomes the Maw’s final answer",
+    "summary": "A search preserved through names and lost memory ends in identification, defeat and an obligation to repair.",
+    "steps": [
+      {
+        "event": "Pappy communes with Physisia at the Last Grove",
+        "connection": "Physisia asks him to find the former leader without knowing her present fate."
+      },
+      {
+        "event": "Coralyn reports the Deyara recording anomaly",
+        "connection": "The name survives as evidence before its identity is resolved."
+      },
+      {
+        "event": "Deraya Thorne falls and the Maw ends",
+        "connection": "The woman is identified as the Maw and defeated; light returns while restoration remains unfinished."
+      }
+    ]
   }
 ]

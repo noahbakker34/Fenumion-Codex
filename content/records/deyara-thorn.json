@@ -1,13 +1,21 @@
 {
   "id": "deyara-thorn",
-  "title": "Deyara Thorn",
+  "title": "Deraya Thorne",
   "category": "People",
-  "type": "Lost leader · Voraketh mystery",
-  "dek": "Physisia names Deyara Thorne as a former leader and asks Pappy to find her. Her whereabouts and the anomaly surrounding her name remain unresolved.",
+  "type": "Former leader of Voraketh · the Maw",
+  "dek": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration.",
   "tags": [
+    "Deraya Thorne",
+    "Deraya",
+    "Dreya",
+    "The Maw",
+    "Death",
+    "Dumuzi",
+    "Perfection",
+    "Remorse",
+    "Voraketh",
     "Deyara Thorn",
     "Derya Thorne",
-    "Voraketh",
     "Mystery",
     "Coralyn",
     "Memory",
@@ -17,16 +25,17 @@
     "Last Grove"
   ],
   "facts": {
-    "Record status": "Former leadership named by Physisia; whereabouts unresolved",
-    "Recent spelling": "Deyara Thorn",
-    "Older archive spelling": "Derya Thorne · relationship unresolved",
-    "Region of investigation": "Voraketh",
-    "Reported anomaly": "Coralyn · September 2026",
-    "Recording system": "Nuru’s memory book at the Veiled Watch",
-    "Historic connection": "Physisia calls Deyara Thorne a former leader of the people",
-    "Grove spelling": "Deyara Thorne",
-    "Present whereabouts": "Unknown",
-    "Region": "Voraketh"
+    "Status": "Defeated; reduced to ash when the Maw ends. Voraketh’s restoration remains unfinished.",
+    "Identity": "The Maw; the woman at its center and the devouring force are one being",
+    "Region": "Voraketh",
+    "Earlier role": "Former leader of the people, according to Physisia",
+    "Allegiance": "Gave herself to Death; later refused Him, according to her testimony",
+    "Power": "Knowledge and authority to create perfection; ultimately not her own",
+    "Appearance during the encounter": "A middle-aged woman, worn-faced and weeping",
+    "Remains": "Ash gathered by Ithilrûnë; exceptional components and four motes remain",
+    "Historic spellings": "Deyara Thorn · Deyara Thorne · Derya Thorne · Dreya",
+    "Recording anomaly": "Coralyn’s earlier report concerns Nuru’s memory book at the Veiled Watch",
+    "Final encounter": "Continuation of the expedition’s second day; recorded across 3–4 December 2026"
   },
   "sources": [
     "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history",
@@ -37,76 +46,92 @@
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1563031539078668338",
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1563036181963350017",
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1563041338323107963",
-    "https://discord.com/channels/1177270231513694249/1199083630354501673/1563043439921074290"
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1563043439921074290",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461",
+    "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender."
   ],
-  "body": "<p>Physisia asks Pappy to find <strong>Deyara Thorne</strong>, whom she calls a former leader of the people. Elsewhere in Voraketh, the name is recorded as <strong>Deyara Thorn</strong>, with <strong>Derya Thorne</strong> in older accounts. The connection between those spellings and Deyara’s present circumstances remains unresolved.</p><h2 id=\"deyara-grove\">Physisia’s instruction at the Last Grove</h2><p>During Pappy’s communion at <a href=\"#last-grove\">the Last Grove</a> on 20 October 2025, Physisia names Deyara and warns that Talan’s creatures hold back what was lost. She has not seen Deyara or those associated with her for a very long time and hopes they are safe. Pappy may tell her that Physisia sent him.</p><p>Physisia’s testimony establishes a historic leadership connection, without revealing a current location, ancestry, allegiance or fate.</p><h2 id=\"deyara-recording\">The name that resists preservation</h2><p><a href=\"#coralyn\">Coralyn</a> later reports that the name becomes strange or hushed and cannot be properly written in Nuru’s memory book at the Veiled Watch. The cause is unknown. That particular book remains distinct from the Temple of Secrets, and the same failure has not been established in both places.</p><h2 id=\"deyara-unknown-links\">Voraketh’s other mysteries</h2><p>The Maw’s associated figure, the separate blurred watcher, the Destroyer and the voice that restored Alfred remain unidentified. Physisia’s instruction does not establish any of them as Deyara. Nor does it show that Deyara made the Chains or caused the devouring.</p><h2 id=\"deyara-open-questions\">The search still ahead</h2><p>Where is Deyara now? What happened to the people she once led? Why does her name resist preservation? Do all the recorded spellings refer to the same person? Physisia gives the search a direction, without supplying its answers.</p>\n<h2 id=\"deyara-october-hypotheses\">A name, a response and revised theories</h2>\n<p>When the name is spoken during the blight expedition, waves shake the company and disturb memory. Murr recalls someone like a mother, then struggles for words. Later, whispering a variant close to the Chains precedes small visible movements.</p><p>Ithilrûnë first argues for a simple imprisonment and later changes her interpretation of the Chains. Pappy’s recalled rumor supplies no secure name. None of these observations identifies the figure at the Maw’s center, proves who made the Chains or resolves the relation among the recorded spellings.</p><p class=\"source-note\">Scene references: <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1560485150134116483\" target=\"_blank\" rel=\"noopener noreferrer\">1</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1560485863731765279\" target=\"_blank\" rel=\"noopener noreferrer\">2</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1560487249060040827\" target=\"_blank\" rel=\"noopener noreferrer\">3</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1563031539078668338\" target=\"_blank\" rel=\"noopener noreferrer\">4</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1563036181963350017\" target=\"_blank\" rel=\"noopener noreferrer\">5</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1563041338323107963\" target=\"_blank\" rel=\"noopener noreferrer\">6</a>, <a href=\"https://discord.com/channels/1177270231513694249/1199083630354501673/1563043439921074290\" target=\"_blank\" rel=\"noopener noreferrer\">7</a>.</p>",
+  "body": "<p><strong>Deraya Thorne was the Maw.</strong> The former leader whom <a href=\"#last-grove\">Physisia</a> asked Pappy to find had become the force consuming <a href=\"#voraketh\">Voraketh</a>. At the end of the expedition, the company learned that the woman and the devouring darkness were one being, rather than a captive and a separate prison.</p><p>She had given herself to Death. In her own account, the knowledge she received gave her authority over the world and the means to create perfection. When she later refused Him, she discovered that this authority had never belonged to her. Her last appearances join responsibility for devastation with horror at what she can no longer contain.</p><p>The company ended the Maw. Deraya was reduced to ash, light returned, and the survivors were left to decide how to mourn the person whose destruction had become necessary. The <a href=\"#end-of-the-maw\">full account of the final encounter</a> follows their attempts at rescue, the fight and its aftermath.</p>\n<h2 id=\"deyara-grove\">The leader Physisia asked them to find</h2><p>During Pappy’s communion at the Last Grove on 20 October 2025, Physisia named Deyara Thorne as a former leader of the people. She had not seen her or those associated with her for a very long time and hoped they were safe. Pappy could say that Physisia had sent him.</p><p>That instruction made the missing woman part of the island’s history before the explorers understood her present condition. Pappy would later speak to her as a fellow survivor of a ruined world and mourn her as a great druid. His description preserves his regard for her; it supplies neither an exact druidic rank nor a complete history of her leadership.</p>\n<h2 id=\"deyara-recording\">The name that resisted preservation</h2><p>Earlier records called her Deyara Thorn, Deyara Thorne or Derya Thorne. Coralyn reported difficulty properly writing the name in Nuru’s memory book at the Veiled Watch. The final encounter uses Deraya Thorne, with Dreya also appearing in the narration. These spellings are retained as references to the recovered history.</p><p>The encounter resolves the identity at the Maw. It does not explain why the earlier recording failed, or establish that every spelling variation was caused by magic. Nor does it show that the same failure occurred in every book or repository on the island.</p>\n<h2 id=\"deyara-october-hypotheses\">Before the answer: names, memory and theories</h2><p>During the blight expedition, speaking a version of the name preceded waves that shook the company and disturbed memory. Murr struggled to recall someone like a mother. Later, whispering a variant near the Chains preceded small movements.</p><p>Ithilrûnë changed her interpretation of the Chains as evidence accumulated. Those earlier encounters did not yet establish the Maw’s identity. The final revelation gives them a later meaning without making the company’s earlier theories proven knowledge at the time.</p>\n<h2 id=\"deraya-death\">Knowledge, perfection and borrowed authority</h2><p>Deraya gave herself to <a href=\"#death-dumuzi\">Death</a>. She later described receiving great knowledge, which led to authority over the world around her and the capacity to create perfection. Her account contains a later refusal as well as the original surrender: when she refused Him, she learned that the authority was never her own.</p><p>The scene exposes the dependence beneath her apparent mastery. It does not recover the original bargain word for word, its date, what Death later demanded, or the precise sequence by which the woman became the Maw. Her statement that her soul was no longer her own places the loss of authority beside the loss of self.</p><div class=\"quote\">My soul however, is no longer my own.<cite>Deraya Thorne, speaking to Ithilrûnë</cite></div>\n<h2 id=\"deraya-person-and-maw\">The person and the Maw</h2><p>As the company approached, the Maw drew in magic, light and thought. A twisted voice addressed Ithilrûnë first through knowledge, then through pride, and insisted that there was nothing to rescue, only to feed. Deraya’s fleeting personal voice sounded kinder and recognized the love and kindness in the attempt to reach her.</p><p>Sildithas’s connection with nature supplied the decisive finding: the Maw was the person at its center. They carried that knowledge forward to Ithilrûnë. The revelation changed the task. Ending a force and rescuing a captive could no longer be treated as two independent actions.</p><p>The encounter distinguishes changes in her voice and behavior, but does not establish a separate possessing speaker with a recovered identity. Her visible remorse and the continuing danger belong to the same final history.</p>\n<h2 id=\"deraya-reprieve\">A few moments as herself</h2><p>Ithilrûnë offered to take Deraya’s place and poured her remaining magic into an appeal to heal the land. The world shook and seemed to stop. In place of the blackness, the company saw a middle-aged woman on her knees, weeping with responsibility for the destruction of what she loved.</p><p>Coralyn offered friendship rather than claiming to understand her past. Deraya warned that she could not contain the force and told them to save their friend. Pappy offered help repairing the land. Deraya asked him to fix her mistakes and warned that no more chances remained.</p><p>Her testimony about borrowed authority came during this reprieve. It did not last. The narrator explicitly corrected the idea that Ithilrûnë had successfully taken her place: Deraya was consumed again. The darkness returned around her, drawing in light, magic, breath and thought.</p>\n<h2 id=\"deraya-defeat\">The end of the Maw</h2><p>The party’s disagreement moved from whether to save her to whether continuing to fight was mercy, punishment or the only way to halt the devastation. Sildithas’s first response to the weeping woman was that she looked like a noncombatant; the revelation of her bargain sharpened their judgment of her responsibility. Ithilrûnë abandoned her hope of replacing her, while Pappy still searched for a means to heal the island.</p><p>A Dark Star disrupted the Maw and exposed the woman again. Ordinary spellcasting remained dangerous or ineffective: Sildithas’s Moonbeam was swallowed, Pappy lost a hammer to the sphere, and Coralyn’s water nearly pulled her into it. Deraya apologized. A disappearance briefly released the pull so suddenly that a distant mountain broke, but the darkness returned.</p><p>At the final confrontation Ithilrûnë called her name. The narrator singled out the name’s effect as greater than the name-seeking magic. A snap and shockwave followed; light returned, leaving ash and components. The narrator declared the struggle finished. This is an observed defeat, without a recovered explanation for every spell, roll or metaphysical step that produced it.</p>\n<h2 id=\"deraya-legacy\">Ashes and the land she wanted restored</h2><p>The narrator established that Ithilrûnë knew Deraya would want the land restored above all else. She gathered ash in a bottle. Pappy mourned in Druidic and placed a seed in the wet ashes, asking that new life grow from her death. His actions expressed a hope for restoration; no new growth was yet narrated.</p><p>Four motes and exceptional components remained. The narrator identified the components as Knights components. That finding does not supply a numbered place in Death’s order or an otherwise unspoken epithet for Deraya.</p><p>The companions did not agree on the emotional meaning of victory. Sildithas saw an achievement against Death’s influence; Ithilrûnë called it a tragedy. Coralyn mourned the failure to save her and teleported back with willing companions, including Sildithas. Pappy chose to walk with Ithilrûnë and began a funeral hymn.</p><p>Deraya’s remorse does not undo the harm. Her death does not by itself restore the people, memories or landscape the Maw consumed. It leaves the living with her last request and the responsibility to decide what repair can still mean.</p>\n<h2 id=\"deyara-unknown-links\">What the revelation does not identify</h2><p>The Maw’s identity is resolved. The separate blurred watcher, the Destroyer and the voice that restored Alfred have not thereby been independently identified. The final encounter does not prove that Deraya made the Chains, that the Chains have now vanished, or that all their guardians have ceased to act.</p><p>Murr was not with the final expedition. Ithilrûnë feared that her death might be connected with Deraya’s, but the narrator established only Murr’s absence. A literal parent-child relationship and Murr’s death remain unconfirmed in this encounter.</p>\n<h2 id=\"deyara-open-questions\">The work and questions that remain</h2><p>The main unknown is no longer where Deraya is or whether she is the Maw. It is what can be recovered after her defeat. The record leaves the original bargain’s date and terms, her earlier life, the detailed cause of her transformation, the final disposition of her soul and the cause of the name’s recording anomaly unresolved.</p><p>Returning the motes to Physisia, dealing with the Chains and restoring the island are proposed next tasks. The company’s wishes and plans are not evidence that those tasks are already complete.</p>",
   "schemaVersion": 1,
   "protected": false,
   "sections": [
     {
       "id": "deyara-grove",
-      "title": "Physisia’s instruction at the Last Grove",
-      "chapter": "History & consequences",
+      "title": "The leader Physisia asked them to find",
+      "chapter": "The leader Physisia asked them to find",
       "evidence": {
         "kind": "mixed",
-        "label": "Accounts & interpretation",
-        "summary": "Read observations, attributed statements and interpretation with the qualifications preserved in this section. The listed references support the article as a whole; individual claims have not all received a separate evidence review.",
-        "scope": "article",
+        "label": "Quest, testimony & canon",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
         "sources": [
-          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history"
+          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578265631466463244",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099"
         ]
       }
     },
     {
       "id": "deyara-recording",
-      "title": "The name that resists preservation",
-      "chapter": "History & consequences",
+      "title": "The name that resisted preservation",
+      "chapter": "The name that resisted preservation",
       "evidence": {
         "kind": "mixed",
-        "label": "Accounts & interpretation",
-        "summary": "Read observations, attributed statements and interpretation with the qualifications preserved in this section. The listed references support the article as a whole; individual claims have not all received a separate evidence review.",
-        "scope": "article",
+        "label": "Quest, testimony & canon",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
         "sources": [
-          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history"
-        ]
-      }
-    },
-    {
-      "id": "deyara-unknown-links",
-      "title": "Voraketh’s other mysteries",
-      "chapter": "History & consequences",
-      "evidence": {
-        "kind": "mixed",
-        "label": "Accounts & interpretation",
-        "summary": "Read observations, attributed statements and interpretation with the qualifications preserved in this section. The listed references support the article as a whole; individual claims have not all received a separate evidence review.",
-        "scope": "article",
-        "sources": [
-          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history"
-        ]
-      }
-    },
-    {
-      "id": "deyara-open-questions",
-      "title": "The search still ahead",
-      "chapter": "History & consequences",
-      "evidence": {
-        "kind": "mixed",
-        "label": "Accounts & interpretation",
-        "summary": "Read observations, attributed statements and interpretation with the qualifications preserved in this section. The listed references support the article as a whole; individual claims have not all received a separate evidence review.",
-        "scope": "article",
-        "sources": [
-          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history"
+          "Deyara_Thorn_Derya_Thorne_Mystery_Dossier.md — supplied 5 October 2026; Voraketh full Codex 25 September 2026 and older location history",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578251336221204594",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027"
         ]
       }
     },
     {
       "id": "deyara-october-hypotheses",
-      "title": "A name, a response and revised theories",
-      "chapter": "History & consequences",
+      "title": "Before the answer: names, memory and theories",
+      "chapter": "Before the answer: names, memory and theories",
       "evidence": {
         "kind": "quest",
         "label": "Quest evidence",
-        "summary": "Direct scene narration and participants’ words support this passage. Claims, proposed actions and unresolved outcomes retain their qualifications.",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
         "scope": "section",
         "sources": [
           "https://discord.com/channels/1177270231513694249/1199083630354501673/1560485150134116483",
@@ -118,26 +143,218 @@
           "https://discord.com/channels/1177270231513694249/1199083630354501673/1563043439921074290"
         ]
       }
+    },
+    {
+      "id": "deraya-death",
+      "title": "Knowledge, perfection and borrowed authority",
+      "chapter": "Knowledge, perfection and borrowed authority",
+      "evidence": {
+        "kind": "mixed",
+        "label": "Quest, testimony & canon",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+          "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender."
+        ]
+      }
+    },
+    {
+      "id": "deraya-person-and-maw",
+      "title": "The person and the Maw",
+      "chapter": "The person and the Maw",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578246143761191144",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578247797583642766",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578253556245331968",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895"
+        ]
+      }
+    },
+    {
+      "id": "deraya-reprieve",
+      "title": "A few moments as herself",
+      "chapter": "A few moments as herself",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260395603267635",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578260745764995253",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578262051816607987",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578264527781367850",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266810246234113",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268265938030703",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578268423778074698",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578269417794437172"
+        ]
+      }
+    },
+    {
+      "id": "deraya-defeat",
+      "title": "The end of the Maw",
+      "chapter": "The end of the Maw",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271069335191656",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578271441453981767",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273116042563626",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578273354136162345",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578274332235399239",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277093396054027",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578277872823439462",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578279704295907379",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578281940170178744",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578283137044062290",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721"
+        ]
+      }
+    },
+    {
+      "id": "deraya-legacy",
+      "title": "Ashes and the land she wanted restored",
+      "chapter": "Ashes and the land she wanted restored",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461"
+        ]
+      }
+    },
+    {
+      "id": "deyara-unknown-links",
+      "title": "What the revelation does not identify",
+      "chapter": "What the revelation does not identify",
+      "evidence": {
+        "kind": "unresolved",
+        "label": "Unresolved record",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578248643046281271",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578249709397610581",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578259480527904960",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290515453935687"
+        ]
+      }
+    },
+    {
+      "id": "deyara-open-questions",
+      "title": "The work and questions that remain",
+      "chapter": "The work and questions that remain",
+      "evidence": {
+        "kind": "unresolved",
+        "label": "Unresolved record",
+        "summary": "Direct narration and attributed testimony support this section; the chronology of discovery is preserved.",
+        "scope": "section",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578285962725687409",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286904426762314",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578286969446727721",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287666720415765",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578287902516056139",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288640092799099",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578288814940622919",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289127953145988",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289740489433130",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578289747489722559",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578290061986893856",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291078271074375",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1578291830515302461",
+          "Canon clarification · 4 December 2026: Deraya Thorne was the Maw and gave herself to Him, Death. Her later refusal does not erase the earlier surrender."
+        ]
+      }
     }
   ],
   "brief": {
-    "identity": "Lost leader · Voraketh mystery",
-    "significance": "Physisia names Deyara Thorne as a former leader and asks Pappy to find her. Her whereabouts and the anomaly surrounding her name remain unresolved.",
+    "identity": "Former leader of Voraketh · the Maw",
+    "significance": "A former leader remembered by Physisia, Deraya gave herself to Death for knowledge and the authority to create perfection. She became the Maw that consumed her own land; her defeat leaves grief and the work of restoration.",
+    "status": "Defeated; reduced to ash when the Maw ends. Voraketh’s restoration remains unfinished.",
     "actions": [
       {
-        "title": "Coralyn preserves Voraketh’s unanswered connections",
-        "event": "Coralyn preserves Voraketh’s unanswered connections",
-        "date": "22 Sep 2026"
+        "title": "The leader Physisia remembered",
+        "section": "deyara-grove"
+      },
+      {
+        "title": "The bargain and the loss of authority",
+        "section": "deraya-death"
+      },
+      {
+        "title": "Her defeat and legacy",
+        "section": "deraya-defeat"
       }
     ],
-    "status": "Last dated entry in this selection: 22 Sep 2026. Later status is not established here.",
     "relationships": [
+      {
+        "id": "voraketh",
+        "label": "Voraketh",
+        "relation": "The land she led and devastated as the Maw"
+      },
+      {
+        "id": "pappy",
+        "label": "Pappy",
+        "relation": "Sent to find her; mourns her and offers repair"
+      },
+      {
+        "id": "ithilrune",
+        "label": "Ithilrûnë",
+        "relation": "Tries to replace her; calls her name at the end"
+      },
+      {
+        "id": "sildithas",
+        "label": "Sildithas",
+        "relation": "Learns that the woman and Maw are one"
+      },
       {
         "id": "coralyn",
         "label": "Coralyn",
-        "relation": "Connected in this history"
+        "relation": "Offers friendship during her reprieve"
+      },
+      {
+        "id": "carmen",
+        "label": "Carmen",
+        "relation": "Questions the source of her authority and fights the Maw"
       }
     ],
-    "basis": "Existing public dossier, explicit status facts and named timeline participants. Selected events are a reading guide, not a complete list or a ranking of importance."
+    "basis": "Earlier public history, the final quest encounter, and the established identity and allegiance. Remorse, participant judgments and unresolved aftermath remain distinct."
+  },
+  "profile": {
+    "personality": "Deraya’s final appearances preserve intense remorse, an awareness of responsibility and a wish for her land to be repaired. Her aspiration to create perfection through borrowed knowledge precedes a discovery that power did not make her its owner. The kindly voice that recognizes an attempt at rescue coexists with the devouring force she can no longer contain.",
+    "achievements": "Physisia remembers her as a former leader. Her transformation into the Maw defines Voraketh’s central catastrophe; the final expedition exposes her bargain with Death and ends the devouring force at the cost of her life. The extent and dates of her earlier works remain unrecovered.",
+    "relationships": "Death grants knowledge and authority but retains ownership. Physisia’s search preserves the earlier leader; Pappy offers repair, Coralyn friendship and Ithilrûnë substitution before the company turns to ending the Maw. Murr’s maternal recollection remains an unresolved connection."
   }
 }

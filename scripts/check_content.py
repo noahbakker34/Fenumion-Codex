@@ -122,6 +122,7 @@ def audit():
   if event.get('veiled') or event.get('vaultOnly') or event.get('article') in world['restrictedArticleIds']:
    require(not any(key in event for key in ['importance','importanceReason','regions','dating','reviewSources','aliases','story']), 'Protected timeline metadata leaked into public index')
   else:
+   require(all(event.get(field) for field in ['title','meta','era','kind','location','people']), 'Public timeline event missing display metadata: '+str(event.get('title')))
    require(type(event.get('importance')) is int and 1 <= event['importance'] <= 5, 'Missing/invalid timeline importance: '+str(event.get('title')))
    if event.get('story') or event.get('importance',0)>=4:
     story=recordById.get(event.get('story'),{})

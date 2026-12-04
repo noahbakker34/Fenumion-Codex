@@ -221,7 +221,7 @@ const base = process.env.CODEX_BASE_URL || 'http://127.0.0.1:8880/';
       assert.equal(await page.locator('.event-card').count(), 1);
       assert.equal(await page.locator('.event-card [data-date-kind]').getAttribute('data-date-kind'), kind);
     }
-    await go('history-in-consequences'); assert.equal(await page.locator('.article-body .consequence-chain').count(), 9);
+    await go('history-in-consequences'); assert.equal(await page.locator('.article-body .consequence-chain').count(), expected.consequences);
     for (const id of ['rahu-war-peace','nienna-loss-return-sacrifice','zarathis-judgment']) {
       await page.locator('#sequence-'+id+' [data-timeline-title]').last().click();
       assert(await page.locator('#record-dialog .current-step').count() >= 1);

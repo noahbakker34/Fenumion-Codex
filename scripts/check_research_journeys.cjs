@@ -25,8 +25,10 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
  await page.waitForFunction(()=>{const heading=document.querySelector('#aerrow-february-loss');if(!byId.get('aerrow')?.bodyLoaded||!heading?.closest('.biography-section')||document.activeElement!==heading)return false;for(let parent=heading.parentElement;parent;parent=parent.parentElement)if(parent.matches('details')&&!parent.open)return false;return heading.getClientRects().length>0;});
  assert(await page.locator('#aerrow-february-loss').evaluate(el=>el.nextElementSibling?.textContent.includes('Revivify')||el.closest('.biography-section').textContent.includes('Revivify')));
  for(const id of ['pristinia-campaign','gael-campaign','zarathis-campaign','voraketh-campaign']){
-  await go(id);assert.equal(await page.locator('.record-chapter').count(),4,id+' chapters');
-  assert.equal(await page.locator('.section-evidence').count(),4,id+' evidence');
+  const source=require('../content/records/'+id+'.json');
+  await go(id);assert.equal(await page.locator('.record-chapter').count(),source.sections.length,id+' chapters');
+  assert.equal(await page.locator('.section-evidence').count(),source.sections.length,id+' evidence');
+  for(const section of source.sections)assert.equal(await page.locator('#'+section.id).count(),1,id+' retains '+section.id);
  }
  await go('connected-histories');
  await page.locator('a.history-path[href="#babel-survival"]').click();

@@ -1,3 +1,4 @@
+const expected=require('./public_expectations.cjs');
 // Local integration checks. Requires Playwright; set CHROME_PATH and CODEX_BASE_URL as needed.
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
@@ -42,7 +43,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/';
  await page.reload();await page.locator('#gael-fenwick-coast').waitFor({state:'visible'});
  assert(await page.locator('#gael-fenwick-coast').evaluate(el=>el.closest('details').open));
  await page.screenshot({path:'/tmp/codex-evidence-desktop.png'});
- await go('history-in-consequences');assert.equal(await page.locator('.consequence-chain').count(),9);
+ await go('history-in-consequences');assert.equal(await page.locator('.consequence-chain').count(), expected.consequences);
  await page.locator('[data-consequence-browser] [data-timeline-title]').first().click();await page.locator('#record-dialog[open]').waitFor();
  assert(await page.locator('#record-dialog .current-step').count());await page.locator('#record-dialog-close').click();
  await go('visual-archive?map=pristinia&place=Pristinia');await page.locator('.map-detail .place-history-context').waitFor();

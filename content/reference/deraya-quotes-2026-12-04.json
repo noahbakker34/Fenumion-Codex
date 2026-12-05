@@ -1,0 +1,28 @@
+{
+  "reviewed": "2026-12-05",
+  "method": "Two December quest lines checked against native message content. Adds to the older quote review without rewriting its legacy cohort.",
+  "selected": [
+    {
+      "quoteId": "deraya-quote-1578257520865185895",
+      "article": "deyara-thorn",
+      "speaker": "Deraya Thorne",
+      "groupId": "quotes-power",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578257520865185895",
+      "date": "2026-12-03",
+      "textHash": "fc8b3edeb4c5470c947a0255138e2fb0968d1f42bfbe3e1bf75d619b56ec808f",
+      "excerpt": true,
+      "judgment": "Deraya briefly answers Ithilrûnë’s attempt to reach her. This is her account of a lost soul, not a completed rescue."
+    },
+    {
+      "quoteId": "deraya-quote-1578266340785922069",
+      "article": "deyara-thorn",
+      "speaker": "Deraya Thorne",
+      "groupId": "quotes-power",
+      "source": "https://discord.com/channels/1177270231513694249/1199083630354501673/1578266340785922069",
+      "date": "2026-12-03",
+      "textHash": "577ac59d514676fd68f438388a11186cf4ee963b949f3e57229d2777c3cceccc",
+      "excerpt": false,
+      "judgment": "During the reprieve, Deraya asks Pappy to repair what she has destroyed, then warns that the Maw is returning. The request does not itself restore Voraketh."
+    }
+  ]
+}

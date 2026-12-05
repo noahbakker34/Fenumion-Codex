@@ -1,6 +1,7 @@
 // Preserve existing lines/anchors and browse the source-checked wider selection and public voices.
 const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
 const crypto=require('node:crypto'),review=require('../content/reference/quote-review-2026-10-23.json'),world=require('../content/reference/world.json');
+const additions=require('../content/reference/deraya-quotes-2026-12-04.json').selected;
 const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.env.CODEX_SCREENSHOTS||'/tmp/fenumion-quotes';
 (async()=>{
  fs.mkdirSync(output,{recursive:true});const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
@@ -26,10 +27,10 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
   await checkHeader();
   const records=await page.evaluate(()=>memorableQuoteRecords()),expected=records.map(record=>({id:record.quoteId,text:record.title,speaker:record.speaker}));
   assert.deepEqual(records,world.quotes,'loaded selection and deferred-search catalog agree');
-  assert.equal(expected.length,review.legacy.length+review.selected.length);assert.equal(review.selected.length,15);
+  assert.equal(expected.length,review.legacy.length+review.selected.length+additions.length);assert.equal(review.selected.length,15);
   const byId=new Map(records.map(record=>[record.quoteId,record]));assert.equal(byId.size,records.length,'quote destinations are unique');
   for(const prior of review.legacy){const record=byId.get(prior.quoteId),fingerprint=['quoteId','title','speaker','group','groupId','article'].map(key=>record[key]).join('\x1f');assert.equal(crypto.createHash('sha256').update(fingerprint).digest('hex'),prior.hash,'original wording/speaker/theme/route/anchor: '+prior.quoteId);}
-  for(const selected of review.selected){const record=byId.get(selected.quoteId);assert.equal(record.source,selected.source);assert.equal(record.date,selected.date);assert.equal(crypto.createHash('sha256').update(record.title.slice(1,-1)).digest('hex'),selected.textHash,'source-checked wording: '+selected.quoteId);}
+  for(const selected of [...review.selected,...additions]){const record=byId.get(selected.quoteId);assert.equal(record.source,selected.source);assert.equal(record.date,selected.date);assert.equal(crypto.createHash('sha256').update(record.title.slice(1,-1)).digest('hex'),selected.textHash,'source-checked wording: '+selected.quoteId);}
   assert.deepEqual(await page.locator('.quote-browser-card').evaluateAll(cards=>cards.map(card=>({id:card.id,text:card.querySelector('blockquote').textContent}))),expected.map(record=>({id:record.id,text:record.text})),'all selected wording and existing anchors preserved');
   assert.equal(await page.locator('.quote-result-group').count(),8);assert.equal(await page.locator('.quote-speaker img').count()>0,true);
   assert.equal(voiceRequests.length,0,'opening the collection does not fetch recordings');
@@ -43,7 +44,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
   await page.reload();await query.waitFor();assert.equal(await query.inputValue(),'victory');assert.equal(await speaker.inputValue(),'Aria / Pride');assert.equal(await voice.inputValue(),'recorded');assert.equal(await page.locator('.quote-browser-card').count(),1);
   await page.locator('[data-quote-reset]').click();await query.fill('no quotation 829381');assert.equal(await page.locator('.quote-browser-card').count(),0);await page.locator('[data-quote-reset]').click();
   await page.locator('[data-quote-theme="quotes-choice"]').click();assert.equal(await page.locator('.quote-browser-card').count(),records.filter(record=>record.groupId==='quotes-choice').length);await page.locator('[data-quote-reset]').click();
-  await order.selectOption('newest');assert((await page.locator('.quote-browser-card').first().innerText()).includes('Saray'));
+  await order.selectOption('newest');const newestDate=records.reduce((latest,record)=>record.date&&record.date>latest?record.date:latest,'');const newestId=await page.locator('.quote-browser-card').first().getAttribute('id');assert.equal(byId.get(newestId).date,newestDate,'newest shows the latest dated source');
   const last=await page.locator('.quote-browser-card').last().getAttribute('id');assert(!expected.find(record=>record.id===last).speaker.match(/20\d{2}/),'undated lines remain undated and follow dated ones');await page.locator('[data-quote-reset]').click();
   await page.locator('#memorable-quote-26 .quote-open').click();await page.locator('#quote-dialog[open]').waitFor();
   assert((await page.locator('.quote-detail-facts').innerText()).includes('29, Month of Namo\'o · Year 3'));assert((await page.locator('.quote-detail-facts').innerText()).includes('posting date'));
@@ -59,6 +60,13 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
    assert((await page.locator('.quote-detail-context').innerText()).length>50,'context accompanies the selected line');
    if(selected.speaker==='Gregory Greenleaf')assert((await page.locator('.quote-detail-links').innerText()).includes('Read The Ale-Chemy Knights'),'a shared history is not mislabeled as Gregory’s own profile');
    await page.keyboard.press('Escape');assert(await page.locator('#'+selected.quoteId+' .quote-open').evaluate(el=>el===document.activeElement));
+  }
+  await page.locator('[data-quote-reset]').click();
+  for(const selected of additions){
+   await speaker.selectOption(selected.speaker);assert.equal(await page.locator('.quote-browser-card').count(),additions.filter(item=>item.speaker===selected.speaker).length);
+   await page.locator('#'+selected.quoteId+' .quote-open').click();
+   assert.equal(await page.locator('.quote-source-detail a').getAttribute('href'),selected.source);
+   assert((await page.locator('.quote-detail-context').innerText()).length>50);await page.keyboard.press('Escape');
   }
   await page.locator('[data-quote-reset]').click();
   for(const id of ['memorable-quote-26','memorable-quote-38']){
@@ -109,6 +117,6 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
   assert.equal(await legacy.locator('.quote-browser-card').getAttribute('id'),'memorable-quote-0');
   await legacy.locator('.quote-open').click();assert.equal(await legacy.locator('.quote-detail-context').innerText(),'Synthetic legacy context remains attached to its own quotation.');await legacy.keyboard.press('Escape');
   await legacy.evaluate(()=>lockVault());assert.equal(await legacy.locator('.quote-browser-card').count(),records.length);assert(!(await legacy.locator('#quote-browser').innerText()).includes('Synthetic legacy'));await legacy.close();
-  assert.deepEqual(errors,[]);console.log('PASS 53 quotes/eight themes, all original words/speakers/anchors and new sourced voices; legacy ID-free contexts, single navigator and locked restoration; header paint order and desktop/mobile search/menu, filters, date order, source limits, recording controls and mobile layout; Hellknights art and dates');
+  assert.deepEqual(errors,[]);console.log('PASS 55 quotes/eight themes, all original words/speakers/anchors and new sourced voices; legacy ID-free contexts, single navigator and locked restoration; header paint order and desktop/mobile search/menu, filters, date order, source limits, recording controls and mobile layout; Hellknights art and dates');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exit(1)});

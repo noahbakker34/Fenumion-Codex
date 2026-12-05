@@ -47,7 +47,7 @@
 .biography-layout .record-summary .fact dt{font:600 .72rem/1.5 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--region-accent)}
 .biography-layout .record-summary .fact dd{margin:.3rem 0 0;font:500 1rem/1.6 var(--text)}
 .biography-navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:0 0 1.6rem}
-.biography-navigation button{display:flex;align-items:center;gap:.6rem;min-width:0;min-height:58px;padding:.7rem .85rem;border:1px solid #53616b;border-radius:6px;background:#101c22f5;color:#e9e3d4;text-align:left;font:500 .82rem/1.4 var(--sans);cursor:pointer}
+.biography-navigation button{display:flex;overflow-wrap:anywhere;align-items:center;gap:.6rem;min-width:0;min-height:58px;padding:.7rem .85rem;border:1px solid #53616b;border-radius:6px;background:#101c22f5;color:#e9e3d4;text-align:left;font:500 .82rem/1.4 var(--sans);cursor:pointer}
 .biography-navigation button>span{color:var(--region-accent);font-size:.7rem}
 .biography-navigation button:hover{border-color:var(--region-accent);background:#1e303a}
 .fenumion-world .biography-section{padding:1.4rem clamp(1rem,3vw,2.25rem);margin:0 0 1.3rem;border:1px solid #46545d;border-radius:8px;background:#141b20f7}
@@ -150,4 +150,8 @@
  .fenumion-world .biography-layout .article-header.faction-heading{grid-template-columns:minmax(0,1fr);row-gap:1rem}
  .faction-heading>:not(.faction-emblem){grid-column:1}
  .faction-heading>.faction-emblem{grid-column:1;grid-row:auto;width:min(220px,100%);justify-self:center}
+}
+
+@media (max-width:360px){
+ .biography-navigation{grid-template-columns:minmax(0,1fr)}
 }

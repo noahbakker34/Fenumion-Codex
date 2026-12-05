@@ -83,7 +83,7 @@ const originals=id=>JSON.parse(fs.readFileSync(__dirname+'/../content/records/'+
    }
    for(const width of [1440,1280,1100,1024,900,768,600,390,320]){
     await page.setViewportSize({width,height:844});await fits(width);
-    assert(await page.locator('.biography-navigation button').evaluateAll(nodes=>nodes.every(el=>el.scrollWidth<=el.clientWidth&&el.getBoundingClientRect().height>=44)),'biography controls fit '+width);
+    assert(await page.locator('.biography-navigation button').evaluateAll(nodes=>nodes.every(el=>el.scrollWidth<=el.clientWidth&&el.getBoundingClientRect().height>=44)),id+' biography controls fit '+width);
     if(id==='elenia')assert(await page.locator('.record-rail-art img[src="elenia-chibi.png"]').evaluate(img=>{
      const box=img.getBoundingClientRect(),card=img.closest('figure').getBoundingClientRect();
      return box.width>0&&box.height>0&&box.width<=img.naturalWidth+1&&box.height<=img.naturalHeight+1&&card.width<=281&&Math.abs(box.width/box.height-img.naturalWidth/img.naturalHeight)<.02;

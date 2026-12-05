@@ -1,0 +1,84 @@
+{
+  "release": "d31c38fd9b42508aad95b454ad35cb46c7ae7993",
+  "matchedFiles": [
+    {
+      "path": "index.html",
+      "bytes": 11520,
+      "sha256": "a6ca89e2052770d14967638892ba75ccd2e8e1c10b2131882479c6da39b184c9"
+    },
+    {
+      "path": "codex-reader.css",
+      "bytes": 20300,
+      "sha256": "4fca15531803192c6f3a57d0d3e57f45a1b965a21e2f30b68518be4e32c869d6"
+    },
+    {
+      "path": "codex-visual.css",
+      "bytes": 32782,
+      "sha256": "616e2d0cc165f1be4149d7b489f91938975ab0efba57cb9036d052053a566bf1"
+    },
+    {
+      "path": "data/catalog.js",
+      "bytes": 1590121,
+      "sha256": "7958f6a0f51797de01e700ba542cd1815f7507f35c79906d3857b7fb47ff3bc8"
+    },
+    {
+      "path": "gedankin/data.js",
+      "bytes": 420383,
+      "sha256": "15fa5d42baaedf002356342c72be975789d9685be0bdfef75dfa885c90476195"
+    },
+    {
+      "path": "assets/characters/deraya-thorne-maw.webp",
+      "bytes": 374796,
+      "sha256": "b193289ac57b7825d25a7ef47ccf2f73b6987e76c2072938cd1ebd5728db2414"
+    },
+    {
+      "path": "data/records/memorable-quotes.2f559d6c772eb3e1.json",
+      "bytes": 32632,
+      "sha256": "332b2213cb8ed30f728a0827e31a760e854b9dc53574c1b0db1680d5b5a8c890"
+    },
+    {
+      "path": "data/records/deyara-thorn.e7f29239f9fbecd9.json",
+      "bytes": 20199,
+      "sha256": "8fbc62d680698d228fb1904f1ff88c0faf438f320b230be743a81c54d2d4c510"
+    },
+    {
+      "path": "data/records/empty.b1e88b805a77ea80.json",
+      "bytes": 22793,
+      "sha256": "8099a12f670060d4c4b2b971f941409e6c6a59fa273b18afef18ed7025ed1593"
+    },
+    {
+      "path": "data/records/last-flower-before-winter.397ab92bf43673e9.json",
+      "bytes": 16737,
+      "sha256": "12460239cae537453f2626019241998e00c835defcf795060802a1bd2e69d7bf"
+    },
+    {
+      "path": "data/records/end-of-the-maw.ef32849f92edf7ba.json",
+      "bytes": 14731,
+      "sha256": "e5b3a4087aeb9c50e857ce30c825b7d6232f6f04680ecf2ffd2a0a1dcf2bd1a7"
+    },
+    {
+      "path": "data/records/uriel-ben-shimon.c5a562d6c0e9a925.json",
+      "bytes": 5938,
+      "sha256": "e48169c035c2eeb8bde5966e8ed7b1ee1e7c6be7247eed5d3b57b85434645490"
+    },
+    {
+      "path": "data/records/siege-of-the-walking-hut.fcbc78ce71323c21.json",
+      "bytes": 10275,
+      "sha256": "0f0e91b353bbe068ef93de6b6192e0c4f280b0e2b7f9296af7f4cbb04decc166"
+    },
+    {
+      "path": "assets/browse/16c6f23bdb0a34e32d2d.webp",
+      "bytes": 41218,
+      "sha256": "16c6f23bdb0a34e32d2d02b775afc0d31a8861ca9bf9231a134c879dc2bc8fb3"
+    }
+  ],
+  "verifiedOn": "2026-12-05",
+  "deploymentRun": "https://github.com/noahbakker34/Fenumion-Codex/actions/runs/47535718447",
+  "deploymentStatus": "success",
+  "browserChecks": [
+    "Live Deraya dossier and original image (1448×1086, contained without cropping)",
+    "Live End of the Maw, seven narrative chapters and source illustration",
+    "Live 320-pixel biography navigation, all touch targets fit, no horizontal overflow",
+    "Separate live Gedankin Kishi record"
+  ]
+}

@@ -7,27 +7,35 @@
   "imageLayout": "landscape-hero",
   "imageAlt": "An armored Knight of Death seated above a blasted landscape",
   "imageCaption": "The Knights of Death — an order understood through the choices of its members.",
-  "dek": "Wrath, Pride and Abyss serve Death through different forms of coercion: making others bear grief, submit to promised safety or become possessions.",
+  "dek": "Death’s Knights turn pain, promised safety, possession and abundance into claims over other lives. Anshar’s audience adds Excess to the recovered histories of Wrath, Pride, Abyss and Vain.",
   "tags": [
     "Knights of Death",
     "Wrath",
     "Pride",
     "Abyss",
     "Vain",
-    "Choice"
+    "Choice",
+    "Anshar",
+    "Excess"
   ],
   "facts": {
     "First recovered arcs": "Wrath · Pride · Abyss",
     "Later known Knight": "Vain",
     "Shared pattern": "Pain, protection, or power becomes claimed ownership",
     "Adventurers’ answer": "Sacrifice must remain chosen",
-    "Evidence status": "Order-level interpretation grounded in dated scenes"
+    "Evidence status": "Order-level interpretation grounded in dated scenes",
+    "Later known Knights": "Vain · Anshar / Excess"
   },
   "sources": [
     "Fenumion_Codex_Knights_of_Death_Deep_Dossier.md — comparative thesis, dated arcs, source map, and canon guardrails",
-    "Complete quest-rp export — Wrath’s final assault, Pride’s public and private confrontations, and the Abyss cavern campaign"
+    "Complete quest-rp export — Wrath’s final assault, Pride’s public and private confrontations, and the Abyss cavern campaign",
+    "https://discord.com/channels/1177270231513694249/1566621850140807188/1578583511156400291",
+    "https://discord.com/channels/1177270231513694249/1566621850140807188/1578585265679630377",
+    "https://discord.com/channels/1177270231513694249/1566621850140807188/1578590414527529101",
+    "https://discord.com/channels/1177270231513694249/1566621850140807188/1578612790485319832",
+    "https://discord.com/channels/1177270231513694249/1566621850140807188/1578613007955791924"
   ],
-  "body": "<p>The first three recovered Knights have different histories and methods. Roderick / Wrath begins with love and grief, then decides his suffering permits him to make the world suffer. Aria / Pride begins with failed protection, then decides that knowing what safety requires permits her to assign what others must endure. Kurayami / Abyss appears through strength made possessive: people become statues, trophies, pets, and toys.</p>\n    <div class=\"callout gold\"><p><strong>The shared danger:</strong> a real wound or capability becomes a claim of jurisdiction over somebody else.</p></div>\n    <h2 id=\"knights-wrath\">Wrath · pain as entitlement</h2>\n    <p><a href=\"#roderick-wrath\">Roderick</a> loved Endora, but refused to accept her separateness. Influence replaced consent; corrupted resurrection replaced mourning; private grief became a program imposed on strangers. His defeat does not erase the person beneath the armor, and understanding that person does not make Wrath harmless.</p>\n    <h2 id=\"knights-pride\">Pride · protection as jurisdiction</h2>\n    <p><a href=\"#aria-pride\">Aria</a> learned that institutions and prayers could fail the people who trusted them. She sought greater strength and claimed the authority to decide what pain everyone else should bear. Olokun’s boundary—“My pain. Not everyone’s.”—names the argument the order repeatedly forces into the open.</p>\n    <h2 id=\"knights-abyss\">Abyss · strength as possession</h2>\n    <p><a href=\"#kurayami\">Kurayami</a> is first recovered through a cavern kingdom of mechanical petrification and collected people. The party’s answer is imperfect but important: triage, a freely given scepter, resurrection, retreat, and a later rescue preserve relationship without pretending every loss was reversed.</p>\n    <h2 id=\"knights-vain\">Vain and the unfinished order</h2>\n    <p><a href=\"#vain\">Vain</a> is a later proven threat whose Shard-hunting campaign expands the order beyond these first three moral studies. His complete place in the succession remains unfinished, so the Codex does not force him into a symmetry the record has not established.</p>\n    <h2 id=\"knights-interpretation\">Interpretation, not a secret title</h2>\n    <p>The dossier’s “anti-Genesis” reading is useful analysis: each Knight offers a false creation in which another person is remade as sufferer, subject, trophy, or resource. It is not an in-world name for the order. The historical record keeps interpretation, attributed belief, observed action, and unresolved origin distinct.</p>\n    <h2 id=\"knights-answer\">Whose sacrifice?</h2>\n    <p>The adventurers do not answer the Knights by becoming painless or perfectly consistent. They answer by contesting ownership: Arjahn may choose his own cost, Olokun may offer his own pain, and gifts may return through another person’s judgment. Victory is continuation with consequences, not domination disguised as protection.</p>",
+  "body": "<p>The first three recovered Knights have different histories and methods. Roderick / Wrath begins with love and grief, then decides his suffering permits him to make the world suffer. Aria / Pride begins with failed protection, then decides that knowing what safety requires permits her to assign what others must endure. Kurayami / Abyss appears through strength made possessive: people become statues, trophies, pets, and toys.</p>\n    <div class=\"callout gold\"><p><strong>The shared danger:</strong> a real wound or capability becomes a claim of jurisdiction over somebody else.</p></div>\n    <h2 id=\"knights-wrath\">Wrath · pain as entitlement</h2>\n    <p><a href=\"#roderick-wrath\">Roderick</a> loved Endora, but refused to accept her separateness. Influence replaced consent; corrupted resurrection replaced mourning; private grief became a program imposed on strangers. His defeat does not erase the person beneath the armor, and understanding that person does not make Wrath harmless.</p>\n    <h2 id=\"knights-pride\">Pride · protection as jurisdiction</h2>\n    <p><a href=\"#aria-pride\">Aria</a> learned that institutions and prayers could fail the people who trusted them. She sought greater strength and claimed the authority to decide what pain everyone else should bear. Olokun’s boundary—“My pain. Not everyone’s.”—names the argument the order repeatedly forces into the open.</p>\n    <h2 id=\"knights-abyss\">Abyss · strength as possession</h2>\n    <p><a href=\"#kurayami\">Kurayami</a> is first recovered through a cavern kingdom of mechanical petrification and collected people. The party’s answer is imperfect but important: triage, a freely given scepter, resurrection, retreat, and a later rescue preserve relationship without pretending every loss was reversed.</p>\n    <h2 id=\"knights-vain\">Vain and the unfinished order</h2>\n    <p><a href=\"#vain\">Vain</a> is a later proven threat whose Shard-hunting campaign expands the order beyond these first three moral studies. His complete place in the succession remains unfinished, so the Codex does not force him into a symmetry the record has not established.</p>\n    <h2 id=\"knights-interpretation\">Interpretation, not a secret title</h2>\n    <p>The dossier’s “anti-Genesis” reading is useful analysis: each Knight offers a false creation in which another person is remade as sufferer, subject, trophy, or resource. It is not an in-world name for the order. The historical record keeps interpretation, attributed belief, observed action, and unresolved origin distinct.</p>\n    <h2 id=\"knights-answer\">Whose sacrifice?</h2>\n    <p>The adventurers do not answer the Knights by becoming painless or perfectly consistent. They answer by contesting ownership: Arjahn may choose his own cost, Olokun may offer his own pain, and gifts may return through another person’s judgment. Victory is continuation with consequences, not domination disguised as protection.</p>\n<h2 id=\"knights-excess\">Excess · giving without safety</h2><p><a href=\"#anshar\">Anshar, Excess</a>, broadens the recovered order’s history. His fortress offers extraordinary comforts, while his audience with Magnus turns generosity into an assertion of superiority. He gives four magical items and deliberately crushes the recipient’s arm. A gift creates neither equality nor safety.</p><p>He describes Ruin, Vain and himself as Dumuzi’s old guard and tells Magnus a history of Saturnia, Kurayami, Dante and Isaac. His claim that he killed Isaac on Dumuzi’s orders remains attributed testimony. His contempt for other Knights also means that Magnus’s proposed unity cannot be treated as an established alliance. <a href=\"#magnus-and-excess\">Read the audience →</a></p>",
   "schemaVersion": 1,
   "protected": false,
   "sections": [
@@ -120,6 +128,28 @@
           "Complete quest-rp export — Wrath’s final assault, Pride’s public and private confrontations, and the Abyss cavern campaign"
         ]
       }
+    },
+    {
+      "id": "knights-excess",
+      "title": "Excess · giving without safety",
+      "chapter": "Excess · giving without safety",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest record & attributed testimony",
+        "scope": "section",
+        "summary": "Narrated outcomes, participant statements and uncompleted plans remain distinct. Historical claims retain their speakers; source-posting dates do not establish ancient dates.",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578583511156400291",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578585265679630377",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578590414527529101",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578612790485319832",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578613007955791924"
+        ]
+      }
     }
-  ]
+  ],
+  "sourceReview": {
+    "latestReview": "2026-12-05",
+    "scope": "December 5 selected Babel refresh and complete cached Maggy thread. New sections checked against primary records; this does not certify the complete earlier biography or unseen attachments."
+  }
 }

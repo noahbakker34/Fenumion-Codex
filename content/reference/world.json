@@ -15892,6 +15892,90 @@
           "https://discord.com/channels/1177270231513694249/1556023556348059739/1576127770277191711",
           "https://discord.com/channels/1177270231513694249/1556023556348059739/1576128270288691393"
         ]
+      },
+      {
+        "title": "Magnus receives Anshar’s gifts and suffers a crushed arm",
+        "meta": "4 Dec 2026 · source posts",
+        "sort": "2026-12-04-magnus-and-excess",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "magnus-and-excess",
+        "story": "magnus-and-excess",
+        "location": "Anshar’s floating fortress, Babel-Ashur",
+        "people": "Magnus Niriin; Anshar",
+        "summary": "Anshar gives Magnus four named items and deliberately crushes his arm. No shard, knighthood or completed dragon transfer is shown.",
+        "tags": [
+          "Babel-Ashur",
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "Changes a participant’s circumstances or relationships; no island-wide victory or completed recovery is established.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578612790485319832",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1578613007955791924"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting date; exact in-world day not independently established.",
+          "postingWindow": {
+            "start": "2026-12-04",
+            "end": "2026-12-04",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1006,
+            "end": 1006,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Babel’s company confronts ascension and plans another mist approach",
+        "meta": "4 Dec 2026 · source posts",
+        "sort": "2026-12-04-babel-council-of-ascension",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest council",
+        "article": "babel-council-of-ascension",
+        "story": "babel-council-of-ascension",
+        "location": "Skylight Refuge, Babel-Ashur",
+        "people": "Scribonia; Arjahn; Olokun; Nymera",
+        "summary": "Scribonia admits his desire to ascend; his friends disagree and return to planning protection against the mist. Ryvyt remains unrecovered.",
+        "tags": [
+          "Babel-Ashur",
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "Changes a participant’s circumstances or relationships; no island-wide victory or completed recovery is established.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1578585673978355936",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1578587520936054887",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1578596039441514580",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1578617214787920015"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting date; exact in-world day not independently established.",
+          "postingWindow": {
+            "start": "2026-12-04",
+            "end": "2026-12-04",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1006,
+            "end": 1006,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
       }
     ],
     "characters": [
@@ -18954,6 +19038,12 @@
         "meta": "Baba Yagá · defeated hag",
         "article": "mother-of-sorrows",
         "summary": "The hag who brings her root-legged home against Pristinia and kills Olsen before Ruben’s final blow ends her attack."
+      },
+      {
+        "title": "Anshar · Excess",
+        "meta": "Knight of Death · the Ascended One",
+        "article": "anshar",
+        "summary": "The lord of an icebound city in the sky, Anshar makes abundance an expression of power: lavish hospitality, creatures bred through patient experimentation, theatrical gifts and violence against a guest who thinks himself safe."
       }
     ],
     "islands": [
@@ -21096,12 +21186,32 @@
               "article": "aerrow"
             },
             {
+              "label": "Aionia",
+              "article": "aionia"
+            },
+            {
               "label": "Akarian Irenhour",
               "article": "akarian"
             },
             {
+              "label": "Alesteir",
+              "article": "alesteir"
+            },
+            {
+              "label": "Alioth",
+              "article": "alioth"
+            },
+            {
+              "label": "Alyhotep bin Baladin",
+              "article": "alyhotep-bin-baladin"
+            },
+            {
               "label": "Ambassador Sophina",
               "article": "sophina"
+            },
+            {
+              "label": "Anshar · Excess",
+              "article": "anshar"
             },
             {
               "label": "Arandiel of the Radiant Flame",
@@ -21116,6 +21226,22 @@
               "article": "arjahn"
             },
             {
+              "label": "Battlemaiden Idril",
+              "article": "battlemaiden-idril"
+            },
+            {
+              "label": "Bitoshi Nakamoto",
+              "article": "bitoshi-nakamoto"
+            },
+            {
+              "label": "Brianna",
+              "article": "brianna"
+            },
+            {
+              "label": "Camilla Blackwood",
+              "article": "camilla"
+            },
+            {
               "label": "Captain Hildethrax",
               "article": "captain-hildethrax"
             },
@@ -21128,8 +21254,16 @@
               "article": "carmen"
             },
             {
+              "label": "Casimir",
+              "article": "casimir"
+            },
+            {
               "label": "Casimir & Alioth",
               "article": "casimir-alioth"
+            },
+            {
+              "label": "Clive L. Dragoon",
+              "article": "clive-dragoon"
             },
             {
               "label": "Coralyn",
@@ -21144,12 +21278,28 @@
               "article": "deyara-thorn"
             },
             {
+              "label": "Di’Trillio",
+              "article": "ditrillio"
+            },
+            {
+              "label": "Djöhandrai",
+              "article": "djohandrai"
+            },
+            {
+              "label": "Dorian Ashwood",
+              "article": "dorian-ashwood"
+            },
+            {
               "label": "Draygar WarSmash",
               "article": "draygar-warsmash"
             },
             {
               "label": "Elenia",
               "article": "elenia"
+            },
+            {
+              "label": "Empty",
+              "article": "empty"
             },
             {
               "label": "Eugene",
@@ -21160,8 +21310,16 @@
               "article": "farkur"
             },
             {
+              "label": "Felicity",
+              "article": "felicity"
+            },
+            {
               "label": "Fenwae, Silver Star Stone Mason",
               "article": "discovery-260"
+            },
+            {
+              "label": "Fredrick",
+              "article": "fredrick"
             },
             {
               "label": "Gartina",
@@ -21172,8 +21330,24 @@
               "article": "ghilsen"
             },
             {
+              "label": "Guardian Commander Yvette",
+              "article": "guardian-commander-yvette"
+            },
+            {
+              "label": "Gudlaug",
+              "article": "gudlaug"
+            },
+            {
+              "label": "Hana",
+              "article": "hana"
+            },
+            {
               "label": "Herb",
               "article": "herb"
+            },
+            {
+              "label": "High Lord Bowene",
+              "article": "bowene"
             },
             {
               "label": "Huoth, Emissary of Nuru",
@@ -21184,92 +21358,12 @@
               "article": "ithilrune"
             },
             {
-              "label": "Jéane Rose",
-              "article": "jeane-rose"
-            },
-            {
               "label": "Jiangshi",
               "article": "jiangshi"
             },
             {
-              "label": "High Lord Bowene",
-              "article": "bowene"
-            },
-            {
-              "label": "Hana",
-              "article": "hana"
-            },
-            {
-              "label": "Camilla Blackwood",
-              "article": "camilla"
-            },
-            {
-              "label": "Djöhandrai",
-              "article": "djohandrai"
-            },
-            {
-              "label": "Bitoshi Nakamoto",
-              "article": "bitoshi-nakamoto"
-            },
-            {
-              "label": "Brianna",
-              "article": "brianna"
-            },
-            {
-              "label": "Aionia",
-              "article": "aionia"
-            },
-            {
-              "label": "Battlemaiden Idril",
-              "article": "battlemaiden-idril"
-            },
-            {
-              "label": "Guardian Commander Yvette",
-              "article": "guardian-commander-yvette"
-            },
-            {
-              "label": "Dorian Ashwood",
-              "article": "dorian-ashwood"
-            },
-            {
-              "label": "Fredrick",
-              "article": "fredrick"
-            },
-            {
-              "label": "Casimir",
-              "article": "casimir"
-            },
-            {
-              "label": "Alioth",
-              "article": "alioth"
-            },
-            {
-              "label": "Di’Trillio",
-              "article": "ditrillio"
-            },
-            {
-              "label": "Felicity",
-              "article": "felicity"
-            },
-            {
-              "label": "Alesteir",
-              "article": "alesteir"
-            },
-            {
-              "label": "Clive L. Dragoon",
-              "article": "clive-dragoon"
-            },
-            {
-              "label": "Gudlaug",
-              "article": "gudlaug"
-            },
-            {
-              "label": "Empty",
-              "article": "empty"
-            },
-            {
-              "label": "Alyhotep bin Baladin",
-              "article": "alyhotep-bin-baladin"
+              "label": "Jéane Rose",
+              "article": "jeane-rose"
             }
           ]
         },
@@ -27037,6 +27131,27 @@
         "People of Fenumion",
         "Characters K–Z",
         "Serath Vareth"
+      ]
+    ],
+    [
+      "anshar",
+      [
+        "Characters",
+        "Anshar · Excess"
+      ]
+    ],
+    [
+      "magnus-and-excess",
+      [
+        "History",
+        "The Audience with Excess"
+      ]
+    ],
+    [
+      "babel-council-of-ascension",
+      [
+        "History",
+        "The Council · Mortality and the Mist"
       ]
     ]
   ],
@@ -34655,7 +34770,9 @@
     "Selwyn’s body is released as Minerva stays behind": "Minerva negotiates after the fighting and chooses to accompany the figures. They release the roots from Selwyn’s body, leaving a branch. Her unseen ritual and his eventual condition remain unresolved.",
     "A Chain inspection leads to revised theories of the Maw": "After fighting an altered guardian, the party observes rotting alloy, surviving Delerium, local Chain movement and continued antimagic. Ithilrûnë revises her model; the party returns to safety without releasing anyone or solving the Maw.",
     "Scribonia finds a limited trace of Saturnia at the library": "The collection offers mentions linking Saturnia and Mage’s Ruin, but the narrator says its ancient primary records are absent. The search gains direction without recovering her full history.",
-    "Fenwick is welcomed into the Veilguard": "Severina formally welcomes Fenwick after accepting his continuing Ale-Chemy Knights affiliation. He agrees to mutual help; future relic work and campaigns remain plans."
+    "Fenwick is welcomed into the Veilguard": "Severina formally welcomes Fenwick after accepting his continuing Ale-Chemy Knights affiliation. He agrees to mutual help; future relic work and campaigns remain plans.",
+    "Magnus receives Anshar’s gifts and suffers a crushed arm": "Anshar gives Magnus four named items and deliberately crushes his arm. No shard, knighthood or completed dragon transfer is shown.",
+    "Babel’s company confronts ascension and plans another mist approach": "Scribonia admits his desire to ascend; his friends disagree and return to planning protection against the mist. Ryvyt remains unrecovered."
   },
   "questTimelineAdditions": [
     {
@@ -36398,6 +36515,10 @@
         {
           "name": "Rhea",
           "basis": "Survivor in the Skylight Refuge community"
+        },
+        {
+          "name": "Anshar · Excess",
+          "basis": "Knight of Death in the floating fortress above the caldera"
         }
       ]
     },
@@ -43074,6 +43195,14 @@
     [
       "tyson",
       "empty"
+    ],
+    [
+      "excess",
+      "anshar"
+    ],
+    [
+      "the-ascended-one",
+      "anshar"
     ]
   ],
   "windowData": {
@@ -54466,7 +54595,10 @@
     "olsen",
     "vaelith-sorn",
     "mother-of-sorrows",
-    "siege-of-the-walking-hut"
+    "siege-of-the-walking-hut",
+    "anshar",
+    "magnus-and-excess",
+    "babel-council-of-ascension"
   ],
   "timelineRegions": [
     {

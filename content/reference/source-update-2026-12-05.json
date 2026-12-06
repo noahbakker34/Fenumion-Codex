@@ -1,0 +1,863 @@
+{
+  "review": "Babel and Anshar selected refresh",
+  "date": "2026-12-05",
+  "sourceSnapshot": "2026-12-05T23:29:25.802668+00:00",
+  "counts": {
+    "uniqueIndexedMessages": 425,
+    "newBabelPacketMessages": 288,
+    "completeCachedMaggyMessages": 193,
+    "overlap": 56
+  },
+  "coverage": {
+    "read": "Complete indexed text of the selected 425 unique messages, including screening OOC, commands and empty text. Primary narration and speech support published additions.",
+    "gaps": [
+      "Eleven selected sources only; not a complete server/archive reread.",
+      "Private archived-thread discovery returned 403 in two parent channels; discovery is not exhaustive.",
+      "Mark of the Wild: recent 100 checked by the supplied audit, no new messages; older history not reread for this update.",
+      "Older edits and deletions are not exhaustively recovered.",
+      "Attachments, voice dialogue and linked external text not independently inspected; no visual claims added.",
+      "First-captured shore and mineral threads include older postings; capture date is not event date."
+    ],
+    "boundaries": "Existing vault bodies unchanged. Protected laboratory creation procedures and sealed cosmological identities are not copied. New ancient-history claims remain attributed to Anshar or Scribonia; no identity merge of Saturnia and Saturnalia."
+  },
+  "records": [
+    "anshar",
+    "aravil",
+    "arjahn",
+    "babel-ashur",
+    "babel-council-of-ascension",
+    "breaking-babels-mountain",
+    "gartina",
+    "grayward-littoral",
+    "knights-of-death",
+    "luminar-spires",
+    "magnus",
+    "magnus-and-excess",
+    "nymera",
+    "olokun",
+    "saturnia",
+    "scribonia",
+    "skylight-refuge",
+    "vain"
+  ],
+  "citationAudit": [
+    {
+      "id": "1452862158248607754",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1452862158248607754",
+      "hashKind": "packet Markdown block",
+      "sha256": "bd3aad67db8676925c0ba49de3c6fcb0e4d77e7b68807b734ffde00d7aec8c93"
+    },
+    {
+      "id": "1452862528555188297",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1452862528555188297",
+      "hashKind": "packet Markdown block",
+      "sha256": "96d1ac5682f8432953d08ecbade5f286129677ba9f6d0e3589ec49efafe942c1"
+    },
+    {
+      "id": "1452863675445809367",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1452863675445809367",
+      "hashKind": "packet Markdown block",
+      "sha256": "9c1e5c20f3c535714ee3daf6e93e30acee46ead62f15111fc2232ce700b19450"
+    },
+    {
+      "id": "1526036810260807770",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526036810260807770",
+      "hashKind": "packet Markdown block",
+      "sha256": "6035e042bd08e332993320162f7d0e442076db378e3eb42eb75c08da0ce39532"
+    },
+    {
+      "id": "1526037964369563785",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526037964369563785",
+      "hashKind": "packet Markdown block",
+      "sha256": "7d7946d22473bfa987c0dd288db2ee228d494805d4b34b79bd6610c0e5cc08d6"
+    },
+    {
+      "id": "1526047186138435826",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526047186138435826",
+      "hashKind": "packet Markdown block",
+      "sha256": "a4d786bda2626d68fd5228d812e9956335f4edfb8b98f4ddd5e913639e40d68a"
+    },
+    {
+      "id": "1526049562098405510",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526049562098405510",
+      "hashKind": "packet Markdown block",
+      "sha256": "ff7d3f7684d1a2fee0e1c4604be74fd5125d363ae45a21de8b45869242a3d3cb"
+    },
+    {
+      "id": "1526050596581413055",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526050596581413055",
+      "hashKind": "packet Markdown block",
+      "sha256": "cf4c14027f07a8c2e5bc8b979ecef8cd775fc9f23a2ef91f0fe19ae55dcb885b"
+    },
+    {
+      "id": "1526055730128486430",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526055730128486430",
+      "hashKind": "packet Markdown block",
+      "sha256": "5057e68b215447eee2833138afb242e303d9d9d6f9088528a78b11fe87f0a0aa"
+    },
+    {
+      "id": "1526056322943156336",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526056322943156336",
+      "hashKind": "packet Markdown block",
+      "sha256": "3508f0e7432ca836a0cf646f096a76163b63f355743fb7bb5ba5723fdd6c4faa"
+    },
+    {
+      "id": "1526060276510752808",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526060276510752808",
+      "hashKind": "packet Markdown block",
+      "sha256": "0141cfd67e559b305dca1c51a304cbc974a5f2d15321d220083a17c23865cdac"
+    },
+    {
+      "id": "1526061748820377731",
+      "channel": "1465456484925309171",
+      "source": "https://discord.com/channels/1177270231513694249/1465456484925309171/1526061748820377731",
+      "hashKind": "packet Markdown block",
+      "sha256": "63ebd8be43418cb447dc9d7264cfde79eec1f077d49951da69f814513bf1566a"
+    },
+    {
+      "id": "1528132263378681868",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528132263378681868",
+      "hashKind": "packet Markdown block",
+      "sha256": "d8a1c39227fbc1fed2b56bde351f1c4caab84141ef893314c87bcb5d769964b1"
+    },
+    {
+      "id": "1528136290304786662",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528136290304786662",
+      "hashKind": "packet Markdown block",
+      "sha256": "6947fcb45d0a5c225a95b71b4fad52075ae9dda8de3a93c7f1712ce6b4f4a0af"
+    },
+    {
+      "id": "1528138961145430236",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528138961145430236",
+      "hashKind": "packet Markdown block",
+      "sha256": "17daae7f420bb1ecb376d27a7b621c63346d097c63af0d1e53cf5d3f94935cf8"
+    },
+    {
+      "id": "1528141374703014009",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528141374703014009",
+      "hashKind": "packet Markdown block",
+      "sha256": "f5d05e68ed4f00f45f1a39ca8e26830ed41559b47f25df7e45b9d83464cd4a93"
+    },
+    {
+      "id": "1528143367358386466",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528143367358386466",
+      "hashKind": "packet Markdown block",
+      "sha256": "2f7a29d91ef88550c4175d548721799f3c293f00753ffb4d447301e7d60108e0"
+    },
+    {
+      "id": "1528145525826785360",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528145525826785360",
+      "hashKind": "packet Markdown block",
+      "sha256": "8abab69b9aac58b2771e57f4d3df2fbb8da89c5af603e832344e13c2105e2065"
+    },
+    {
+      "id": "1528146812630995054",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528146812630995054",
+      "hashKind": "packet Markdown block",
+      "sha256": "4446f437d47e3b9234538c5b2a210840c5023fead8f9c139ad9b29a7c087f37e"
+    },
+    {
+      "id": "1528147849211154517",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528147849211154517",
+      "hashKind": "packet Markdown block",
+      "sha256": "2a6b6e1e4c7038876a983d64099a5844ed157f51251ffbfc62a17c3b4c6bdaae"
+    },
+    {
+      "id": "1528149332866502689",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528149332866502689",
+      "hashKind": "packet Markdown block",
+      "sha256": "f30aeecc1b49ff7072daa5f03e5e90814fa3cc935a236cf3d4f391369c77e334"
+    },
+    {
+      "id": "1528150832648945805",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528150832648945805",
+      "hashKind": "packet Markdown block",
+      "sha256": "f07d64956074b8cb55e8cbb8f6a6994fa3aa000976d21055cb86e7c69b46ca9e"
+    },
+    {
+      "id": "1528153036499976307",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528153036499976307",
+      "hashKind": "packet Markdown block",
+      "sha256": "bbe0ef828f0ea2dd65ba3cfc88f07f4ef02178b5bc947d17d41e8207c313db6b"
+    },
+    {
+      "id": "1528155295619092702",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528155295619092702",
+      "hashKind": "packet Markdown block",
+      "sha256": "c562b08d3d8f1e36eb4f4236041e0df6f2b020f81070090cc1bc2297aa43cf7f"
+    },
+    {
+      "id": "1528156823088005260",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528156823088005260",
+      "hashKind": "packet Markdown block",
+      "sha256": "d0d254035be78e720e12ed871cc6242594c35e11b0409032e90032fc78ce438f"
+    },
+    {
+      "id": "1528159590833717379",
+      "channel": "1452701441973162016",
+      "source": "https://discord.com/channels/1177270231513694249/1452701441973162016/1528159590833717379",
+      "hashKind": "packet Markdown block",
+      "sha256": "dc3948d79648411e07a257edde11fec8eca858c03f74a24591683f9b25aea642"
+    },
+    {
+      "id": "1529898937090183359",
+      "channel": "1452703545232068608",
+      "source": "https://discord.com/channels/1177270231513694249/1452703545232068608/1529898937090183359",
+      "hashKind": "packet Markdown block",
+      "sha256": "e50b356ec71e1afe84edc61955f0956b1d87f499438c7ccb8555ec0544cefb95"
+    },
+    {
+      "id": "1529899689464434859",
+      "channel": "1452703545232068608",
+      "source": "https://discord.com/channels/1177270231513694249/1452703545232068608/1529899689464434859",
+      "hashKind": "packet Markdown block",
+      "sha256": "f7942d4a0b6acb18c6709ba75c5bb1444ca5d060c69998a88757613de248fba2"
+    },
+    {
+      "id": "1543316607634378793",
+      "channel": "1460516265960411322",
+      "source": "https://discord.com/channels/1177270231513694249/1460516265960411322/1543316607634378793",
+      "hashKind": "packet Markdown block",
+      "sha256": "a4a7c7181c3788dbad3869ac3892bfa6446fdf13b5a28f552f1e54dba79ed733"
+    },
+    {
+      "id": "1566621942151254058",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566621942151254058",
+      "hashKind": "native message content",
+      "sha256": "d2a716cfb0900f8f6f4e6d53e9da47424fb5838303bbf0c07b7e9263da6b8dd7"
+    },
+    {
+      "id": "1566633026094502082",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566633026094502082",
+      "hashKind": "native message content",
+      "sha256": "632452daab7f6d288393c34ff16baff09bf2ab957ca205fb81fd68e21677e5a8"
+    },
+    {
+      "id": "1566633275227770881",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566633275227770881",
+      "hashKind": "native message content",
+      "sha256": "cae93cdffde86ffab95e60f2d8293e72fb68d1d6ecb4414320c440797c05d2b5"
+    },
+    {
+      "id": "1566648717828952205",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566648717828952205",
+      "hashKind": "native message content",
+      "sha256": "71ee74e65d6ad74b104594962ca269fcab898011df3592babadacf9d9d1a4174"
+    },
+    {
+      "id": "1566652726278889533",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566652726278889533",
+      "hashKind": "native message content",
+      "sha256": "96c25f89a6b332f84b23555dff225d196b3ed54fcbce589bacb12dd61b9ee245"
+    },
+    {
+      "id": "1566675308298510429",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566675308298510429",
+      "hashKind": "native message content",
+      "sha256": "b63b9910fdff2cec820f7c1d1af79228a61ca73a8e46c2b7fcdc3aa31f875c98"
+    },
+    {
+      "id": "1566679962763665502",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566679962763665502",
+      "hashKind": "native message content",
+      "sha256": "3c3368901243d302dae7eea9aeda6bfddf0e062a489d9c1515d3ce4fd6887cf6"
+    },
+    {
+      "id": "1566681263216132180",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1566681263216132180",
+      "hashKind": "native message content",
+      "sha256": "0a4faec4a2f67c6e478f5aa65cbb5e4dd970e0dabaa9286b6d774f930914ba20"
+    },
+    {
+      "id": "1572061455648292976",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572061455648292976",
+      "hashKind": "native message content",
+      "sha256": "7c4b0847594ba1a4fec672827ffc2a502f4e3d4f419bf9071abebb1a16833220"
+    },
+    {
+      "id": "1572062747485536397",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572062747485536397",
+      "hashKind": "native message content",
+      "sha256": "7111e766d8e391539beb08fe80665bd5f913a671caf86161a3c27da2e4814906"
+    },
+    {
+      "id": "1572062984262647850",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572062984262647850",
+      "hashKind": "native message content",
+      "sha256": "2b8c96c0ee93cf0b1e7963e19459043ec71397ef07f70af2e68647109aa5b222"
+    },
+    {
+      "id": "1572069063038079079",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572069063038079079",
+      "hashKind": "native message content",
+      "sha256": "809b4fdb1194e26d71cdc9667b4e27155ed9c66b01e9ef2872cf4af9aad79d52"
+    },
+    {
+      "id": "1572073765024702465",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572073765024702465",
+      "hashKind": "native message content",
+      "sha256": "30cd87de874966f439e94a65684d600add8021c0bebbcbd475b008c75cf5c7ad"
+    },
+    {
+      "id": "1572080366465065045",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572080366465065045",
+      "hashKind": "native message content",
+      "sha256": "ef9094e03002765c9c84c5cda587246baaea3f31e4058b6312e4c0f75db9731a"
+    },
+    {
+      "id": "1572086244450504865",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1572086244450504865",
+      "hashKind": "native message content",
+      "sha256": "431fbe266f204ad3d1177a5e0d7cec05660cf85a80e1118ea3e791e0cffa4ed2"
+    },
+    {
+      "id": "1578574351228207276",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578574351228207276",
+      "hashKind": "packet Markdown block",
+      "sha256": "9a8660baf3790de43e2e7cfaccca80abf9e1812f366d7e5380b58f729370ec06"
+    },
+    {
+      "id": "1578575709306355825",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578575709306355825",
+      "hashKind": "packet Markdown block",
+      "sha256": "6d98ae614dad95ec0c15ce44b416f79ad75485eb32a706b28febbc125802f36f"
+    },
+    {
+      "id": "1578576440545509431",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578576440545509431",
+      "hashKind": "packet Markdown block",
+      "sha256": "42d1ca95f838480727cfbef5a3a6fa9c0b2c5a30876a1517602acb566f4882ea"
+    },
+    {
+      "id": "1578577447320944833",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578577447320944833",
+      "hashKind": "packet Markdown block",
+      "sha256": "5fa4ec8e9f8fb6a0d0e14cd036e3459faec8224f65378a02d8894bec304fcb9b"
+    },
+    {
+      "id": "1578578303038656524",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578578303038656524",
+      "hashKind": "native message content",
+      "sha256": "50862a09498cc802e00a8669b48450830a590e9cb91d6d0148f59a3db50c1dd0"
+    },
+    {
+      "id": "1578578448920743977",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578578448920743977",
+      "hashKind": "packet Markdown block",
+      "sha256": "d5c4c821cd6ee0bfdc558e84d0cea6a715e15a2c8c70bbe2ffdbc895b32d991b"
+    },
+    {
+      "id": "1578578540721479802",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578578540721479802",
+      "hashKind": "packet Markdown block",
+      "sha256": "e1bbeb9c7a11057c65691c1b2098181ffedd4fd1b460062e8ab896688cf6d24f"
+    },
+    {
+      "id": "1578579779161161779",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578579779161161779",
+      "hashKind": "native message content",
+      "sha256": "3265807f96f1731abf1e3b0235cbb94b1e1c602b5f258de5221372bdf81bf58a"
+    },
+    {
+      "id": "1578580610379677857",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578580610379677857",
+      "hashKind": "native message content",
+      "sha256": "366eb71b2ac1addee7fc2adaf86e4df15a125efe67a880309749b5df246bae8e"
+    },
+    {
+      "id": "1578580711261077676",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578580711261077676",
+      "hashKind": "packet Markdown block",
+      "sha256": "45d8862e31b47e9e365f38fe32167e81b016690d564dfef1f08adc64561ba5e9"
+    },
+    {
+      "id": "1578581266247450637",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578581266247450637",
+      "hashKind": "packet Markdown block",
+      "sha256": "391fed9e354f2291b83b314fecdf7c0c0ea3de0a0f1233ca8b8d5045a741b25e"
+    },
+    {
+      "id": "1578581266410766358",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578581266410766358",
+      "hashKind": "native message content",
+      "sha256": "020b513e643f9d7dbfcbd3de1deebb2620f6858bf537463a5960e45bc96a91e4"
+    },
+    {
+      "id": "1578581623484715029",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578581623484715029",
+      "hashKind": "packet Markdown block",
+      "sha256": "543ee739503b91003382428a9078fda9a250670a4fd6b848a935da23ebc9cc4f"
+    },
+    {
+      "id": "1578581866187849852",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578581866187849852",
+      "hashKind": "packet Markdown block",
+      "sha256": "271b3e4cfb83fa9e91ace1dea22598409c2ffacc5c0606191ba89ca8344d6e2d"
+    },
+    {
+      "id": "1578582093800153191",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578582093800153191",
+      "hashKind": "packet Markdown block",
+      "sha256": "1d45ad78f5af05628e87f398f8cf1324e27b20d21aba79aaaab114df67782ef1"
+    },
+    {
+      "id": "1578582505479733296",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578582505479733296",
+      "hashKind": "packet Markdown block",
+      "sha256": "1fcd9316ac33997d438594a06f65a0695937cd715a37a84e204e0f5459d27050"
+    },
+    {
+      "id": "1578583511156400291",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578583511156400291",
+      "hashKind": "native message content",
+      "sha256": "5b632bdda2eb9d97ff5a03809f4dd857177da9e0aa70cc81c7ac36a6568787ff"
+    },
+    {
+      "id": "1578584670965211207",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578584670965211207",
+      "hashKind": "packet Markdown block",
+      "sha256": "4a8f181e667892eb6436f1565aedafc605be979806a7c2a780a0ef620cc1e043"
+    },
+    {
+      "id": "1578585265679630377",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578585265679630377",
+      "hashKind": "native message content",
+      "sha256": "faf6a6f24fa0aacdd168aea965fbf5bf10e6ca806288c081a927cbe566f01327"
+    },
+    {
+      "id": "1578585331203313818",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578585331203313818",
+      "hashKind": "packet Markdown block",
+      "sha256": "3a875ba78935eb2f1818469c11e91d48fe85b63d0e4aa48fc971524c89d82686"
+    },
+    {
+      "id": "1578585673978355936",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578585673978355936",
+      "hashKind": "packet Markdown block",
+      "sha256": "c070de3562b8fe134ba97a2532b22df9090c815291896771d67669f15ac217f0"
+    },
+    {
+      "id": "1578587520936054887",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578587520936054887",
+      "hashKind": "packet Markdown block",
+      "sha256": "55d233916b417eb10a1972f00d490302b0fd879e7c4dde2e27e3eb97278e6a8c"
+    },
+    {
+      "id": "1578587958221738048",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578587958221738048",
+      "hashKind": "packet Markdown block",
+      "sha256": "40a38de0a93b60826a656b090a9b18a77366413ca2a7698536826a4b324b254e"
+    },
+    {
+      "id": "1578588837289009357",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578588837289009357",
+      "hashKind": "native message content",
+      "sha256": "73dca0ad7eae4af2f8540d701ad278a0183de84fcda59c023f831c92f02f85c5"
+    },
+    {
+      "id": "1578590180888150057",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578590180888150057",
+      "hashKind": "packet Markdown block",
+      "sha256": "1a3d7ef4317018f4c54a57b23359ad08276adad75a93e5e39237acb287d52ea3"
+    },
+    {
+      "id": "1578590414527529101",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578590414527529101",
+      "hashKind": "native message content",
+      "sha256": "5883c112cd66123c4992deaaa46e3fa56a0312729f9d30d4dae097deeaccfbec"
+    },
+    {
+      "id": "1578591569395589303",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578591569395589303",
+      "hashKind": "packet Markdown block",
+      "sha256": "08912f3fe42038373d4d7c50b277d341a92cccaa7e8dde994f7bc036cac1f5a1"
+    },
+    {
+      "id": "1578593049695748277",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578593049695748277",
+      "hashKind": "packet Markdown block",
+      "sha256": "ec0f11c1f1f829fff2d398a76e69bd4ff9d105094f527c49428f75d11d90d663"
+    },
+    {
+      "id": "1578593599996567583",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578593599996567583",
+      "hashKind": "packet Markdown block",
+      "sha256": "6c1d7722eda43be1d519dfd92f8bead33249c736a2eb8bd5cfe89e1c7ae50570"
+    },
+    {
+      "id": "1578594621598994586",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578594621598994586",
+      "hashKind": "native message content",
+      "sha256": "5985a46ff47c60df6629a413322761a1e6b716b99e98abf026157a061eba222e"
+    },
+    {
+      "id": "1578594760245903392",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578594760245903392",
+      "hashKind": "packet Markdown block",
+      "sha256": "9003b485e1584063aceb9f644745b558e60b943802502d6f9ca2a4b6ab4a8ebb"
+    },
+    {
+      "id": "1578595201268584600",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578595201268584600",
+      "hashKind": "native message content",
+      "sha256": "bf5e549cc46bb0ddaa00a5080e7180089355d5c23fde7125987568ba24cd0cde"
+    },
+    {
+      "id": "1578595228796063847",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578595228796063847",
+      "hashKind": "packet Markdown block",
+      "sha256": "b2ee89aac4850b951bcf41055c5a33e59cd74fd7e492b9ef7187d537f2bd6d21"
+    },
+    {
+      "id": "1578596039441514580",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578596039441514580",
+      "hashKind": "packet Markdown block",
+      "sha256": "182c570cd51577cf07addd3e7c0b63aff123b3ca18667ef8a8f1ff9513ad791c"
+    },
+    {
+      "id": "1578596430988320952",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578596430988320952",
+      "hashKind": "packet Markdown block",
+      "sha256": "a623b09c43e13857e85e8f638ffeec497eb0b3ba94adcdfa1a4487276e938ff8"
+    },
+    {
+      "id": "1578597296814432430",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578597296814432430",
+      "hashKind": "native message content",
+      "sha256": "da1139ead270bdf7cd51f7c189da4c504d5450c90ebb5a6df93cbd7a463e1e20"
+    },
+    {
+      "id": "1578598524210126939",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578598524210126939",
+      "hashKind": "packet Markdown block",
+      "sha256": "2b90764d42f10280719ce4058f8da257c50fdf8876296d75cca11c737702e64d"
+    },
+    {
+      "id": "1578599089803763745",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578599089803763745",
+      "hashKind": "packet Markdown block",
+      "sha256": "b8eb16b22932d055da9fcb28ac8da8043524613735aca2b3e69d1b4bfe7613e9"
+    },
+    {
+      "id": "1578599093435895899",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578599093435895899",
+      "hashKind": "native message content",
+      "sha256": "509c61c7971b34a02590d3137009c140dfe585bb79117e60980903ab012164f7"
+    },
+    {
+      "id": "1578599130308157536",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578599130308157536",
+      "hashKind": "packet Markdown block",
+      "sha256": "72f750383aa718ab781e95c09b4c57053ed2bc307b9fcac01023b89063a6b262"
+    },
+    {
+      "id": "1578600009161515119",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578600009161515119",
+      "hashKind": "packet Markdown block",
+      "sha256": "a18a8837bbabfa8c7ddd04ba1f37d76370eb714f47543d1f0aacdb5cfb45e137"
+    },
+    {
+      "id": "1578600059388301523",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578600059388301523",
+      "hashKind": "native message content",
+      "sha256": "22a3a48476d210b3b7f402d5492519b2707699a1e2e6dce1048010f174f9a109"
+    },
+    {
+      "id": "1578600390273011733",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578600390273011733",
+      "hashKind": "packet Markdown block",
+      "sha256": "1d4117eed2d4015cb90ebe5891b305fe697e9ee0dbd45f4554a8de551c080764"
+    },
+    {
+      "id": "1578600716392726560",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578600716392726560",
+      "hashKind": "packet Markdown block",
+      "sha256": "cca85c8c9571e57b267fe2fbded32bba02af727a22ddde5ab17eb8b2e662bf6e"
+    },
+    {
+      "id": "1578601031267524731",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578601031267524731",
+      "hashKind": "packet Markdown block",
+      "sha256": "2e1e6288a0a7c1ad9f2f0a11621a977978fe86637bc2157fd93941ebdfe9903d"
+    },
+    {
+      "id": "1578601162972856321",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578601162972856321",
+      "hashKind": "packet Markdown block",
+      "sha256": "c8f876062daba91f84abaf3045e8304a62c085d8e69c6333a773940a823dc8f6"
+    },
+    {
+      "id": "1578601429999026357",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578601429999026357",
+      "hashKind": "native message content",
+      "sha256": "574a7513bf3b372e1e4ad9e4c22ef4ed3bf414fd762cca42384bb8b532d4c439"
+    },
+    {
+      "id": "1578603270279143468",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578603270279143468",
+      "hashKind": "packet Markdown block",
+      "sha256": "174f9898713c5d26751a2010b2b908b76a99b7ee05c48fcc252b60810168a5fd"
+    },
+    {
+      "id": "1578604125573349501",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578604125573349501",
+      "hashKind": "native message content",
+      "sha256": "ad9f79dd77be8960e9520832f9ceb65b3458042775ef6106d36619345822e363"
+    },
+    {
+      "id": "1578606342413750384",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578606342413750384",
+      "hashKind": "native message content",
+      "sha256": "2b78c2ba370cb3d74fd1b31b0921203ae5f2110151ee2c4aa65445d6a6715c50"
+    },
+    {
+      "id": "1578608265951051848",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578608265951051848",
+      "hashKind": "native message content",
+      "sha256": "2b65aaae8e21dc5c64cda757a0ae3153d017e99f407c20a5ed56df036637ac19"
+    },
+    {
+      "id": "1578608562232627292",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578608562232627292",
+      "hashKind": "native message content",
+      "sha256": "4ff7022d8ab5a97936248de8e34cdf9d95f7961ddb39043036a3e96c112f3035"
+    },
+    {
+      "id": "1578610290700849323",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578610290700849323",
+      "hashKind": "native message content",
+      "sha256": "d0653a9521acfad24369255accd7e99a2017bb359a9cf0c30a07643d51b18a1a"
+    },
+    {
+      "id": "1578610534952083607",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578610534952083607",
+      "hashKind": "native message content",
+      "sha256": "9aea174510130626ce3146a6d745a221caf604786f4851dda88da3c996f95e75"
+    },
+    {
+      "id": "1578610563942973491",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578610563942973491",
+      "hashKind": "packet Markdown block",
+      "sha256": "3eb78b1a69cbaa8264b9721577b2d5fc1b9a3514174b54fb62601e72a4e823d4"
+    },
+    {
+      "id": "1578610890041729045",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578610890041729045",
+      "hashKind": "native message content",
+      "sha256": "ce8b627806f9aabfa44e5fa570bc05438fda2f78b967176cd9d03af31b99dfac"
+    },
+    {
+      "id": "1578611185131978910",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578611185131978910",
+      "hashKind": "native message content",
+      "sha256": "b24852039c338771cc2485255fe6e7a8ee471f53f4f959ac497d3cfa8f433a5f"
+    },
+    {
+      "id": "1578611884066869312",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578611884066869312",
+      "hashKind": "packet Markdown block",
+      "sha256": "42a0343b3ef1ea79e701da736e6627e53bb43da88a1db38f8228b3ad7c314b86"
+    },
+    {
+      "id": "1578611947245666417",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578611947245666417",
+      "hashKind": "native message content",
+      "sha256": "4334e97e95c5c2334d072fa1b90f6eb78234dab255859d61b28a03b34e95ca6e"
+    },
+    {
+      "id": "1578612672692359220",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578612672692359220",
+      "hashKind": "packet Markdown block",
+      "sha256": "d050fc5e2779c0201be078aaae12c832dc446bd5fb2fb6e5d054a02c16740028"
+    },
+    {
+      "id": "1578612790485319832",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578612790485319832",
+      "hashKind": "native message content",
+      "sha256": "f238962113dc15614e5d7c27f00fd08864911771b741fb94b0ef2e299ca971c8"
+    },
+    {
+      "id": "1578612999545950209",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578612999545950209",
+      "hashKind": "packet Markdown block",
+      "sha256": "67859b8da3f7ee5d733f957bb84c841bbdb0a39bfa70eea062a4dac5eb2b21f7"
+    },
+    {
+      "id": "1578613007955791924",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578613007955791924",
+      "hashKind": "native message content",
+      "sha256": "91cb2aa7253a5929b8253bfb11e9d4676eb32731f1b124cab7d73b8dcc0bbc52"
+    },
+    {
+      "id": "1578613967616745483",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578613967616745483",
+      "hashKind": "packet Markdown block",
+      "sha256": "7744aebafe92e53f7835ee5e13497d3b534f6768df3a77e0ebdd7cb4f2222e7f"
+    },
+    {
+      "id": "1578614107777536113",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578614107777536113",
+      "hashKind": "packet Markdown block",
+      "sha256": "558eef09d0b0179546ef385984666d6be2d51e4efc9bd8d4c7cb98e7b9f2b2a7"
+    },
+    {
+      "id": "1578614170688163934",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578614170688163934",
+      "hashKind": "native message content",
+      "sha256": "470bb2784dee4fdb9fe42d29cbd83f453b7b0df33ce01fa9d0166b75b59de0c7"
+    },
+    {
+      "id": "1578614350036602982",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578614350036602982",
+      "hashKind": "packet Markdown block",
+      "sha256": "0cfd8bb806879b56d7d16ad3fd04f77113a1a92bc19603f82ea25e7337ee2c3e"
+    },
+    {
+      "id": "1578615001021939893",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578615001021939893",
+      "hashKind": "native message content",
+      "sha256": "a539e7369c1c65fc3308c6a37b607fdc214e1d243f8c43061e959ae965afbd0c"
+    },
+    {
+      "id": "1578615485266665504",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578615485266665504",
+      "hashKind": "packet Markdown block",
+      "sha256": "32205729cb758d11f389bcb3b10331f395386ce00cf246044ef8ecc81f3d499a"
+    },
+    {
+      "id": "1578615687499223181",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578615687499223181",
+      "hashKind": "packet Markdown block",
+      "sha256": "5a30cd019536b93174c011cfc5507a7085c8db4e836ce61d578b7b27d7fbf02a"
+    },
+    {
+      "id": "1578616824558387281",
+      "channel": "1566621850140807188",
+      "source": "https://discord.com/channels/1177270231513694249/1566621850140807188/1578616824558387281",
+      "hashKind": "native message content",
+      "sha256": "f5c6cdded4073c4cb4a68da007ed8006bd5583e46cfb7959d20e2589e2acece4"
+    },
+    {
+      "id": "1578617214787920015",
+      "channel": "1294457593296719873",
+      "source": "https://discord.com/channels/1177270231513694249/1294457593296719873/1578617214787920015",
+      "hashKind": "packet Markdown block",
+      "sha256": "a8dbdbac17be9b9b720accfd610e807cabef0898e669291db35b2a7d4d835cee"
+    }
+  ],
+  "sourceFiles": {
+    "Babel-Refresh-Audit.json": "c3d70baaf6e127e203daa7805c2d0f2f30a34fb295fe4ac1bf2becdf976c5cfd",
+    "Checksums.json": "85428a4bc2345e39c815262c8ab6851aa1622e665c86bccc23a334bfbbd2a263",
+    "Maggy-complete-cached.json": "ceba769b20fb138226f8efb2b72120ab44fefc14df6cf3128bc3e5ad09025ff2",
+    "Babel-New-Text-2026-12-05.md": "1fe3535759ec1d366247a238ce174c45f21c472c626800e2c55825c1d3382221"
+  }
+}

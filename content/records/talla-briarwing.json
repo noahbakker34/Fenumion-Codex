@@ -10,7 +10,7 @@
   ],
   "facts": {
     "Region": "Larkhollow / Verdelune",
-    "Status": "See the recorded encounter and its limits."
+    "Status": "Meets the party outside Larkhollow with the undead florist restrained."
   },
   "sources": [
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1574976895521656904",
@@ -19,9 +19,11 @@
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1574989570892628009",
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1574990115355365417",
     "https://discord.com/channels/1177270231513694249/1199083630354501673/1575000437906481163",
-    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245"
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1582237277982031944",
+    "https://discord.com/channels/1177270231513694249/1199083630354501673/1584762127875575808"
   ],
-  "body": "\n<h2 id=\"talla-songs\">Did they keep their songs?</h2><p>Talla’s interrupted conversation about Larkhollow is followed by a battle at the Petal Market. Afterward she asks whether the company kept their songs. She offers her fabric-covered home as a place to carry the restrained Maelys and Vaelith, rest and talk.</p>\n<h2 id=\"talla-captives\">Shelter and an uncertain guard</h2><p>Talla assures the departing Minerva that the captives will be held. She remains at the house overnight and helps handle Vaelith’s restraints in the morning, when he almost strikes her. Lucido’s interrogation ends with his escape. The account shows her hospitality and guarded answers without establishing the hidden source of her knowledge.</p>",
+  "body": "\n<h2 id=\"talla-songs\">Did they keep their songs?</h2><p>Talla’s interrupted conversation about Larkhollow is followed by a battle at the Petal Market. Afterward she asks whether the company kept their songs. She offers her fabric-covered home as a place to carry the restrained Maelys and Vaelith, rest and talk.</p>\n<h2 id=\"talla-captives\">Shelter and an uncertain guard</h2><p>Talla assures the departing Minerva that the captives will be held. She remains at the house overnight and helps handle Vaelith’s restraints in the morning, when he almost strikes her. Lucido’s interrogation ends with his escape. The account shows her hospitality and guarded answers without establishing the hidden source of her knowledge.</p><h2 id=\"talla-florist\">A visitor on a rope</h2><p>The company comes from Emberwillow at Talla’s request. This time she meets them outside the village, holding a zombie on a rope. Saelihn recognizes the florist.</p><p>The travelers decide to follow her. Their <a href=\"#larkhollow?section=larkhollow-florist\">journey to the ruins</a> begins with someone Talla managed to keep in one place.</p>",
   "protected": false,
   "sections": [
     {
@@ -56,14 +58,37 @@
           "https://discord.com/channels/1177270231513694249/1199083630354501673/1575014673072259245"
         ]
       }
+    },
+    {
+      "id": "talla-florist",
+      "title": "A visitor on a rope",
+      "chapter": "A visitor on a rope",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "scope": "section",
+        "summary": "Quest narration and participant actions. Interpretations remain with their speakers.",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1582237277982031944",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584762127875575808"
+        ]
+      }
     }
   ],
   "brief": {
     "identity": "Larkhollow resident · keeper of a guarded welcome",
     "significance": "A guarded source on Larkhollow’s missing history who shelters the company and its captives after violence interrupts the market.",
-    "status": "See the recorded encounter and its limits.",
+    "status": "Meets the party outside Larkhollow with the undead florist restrained.",
     "actions": [],
     "relationships": [],
     "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
+  },
+  "sourceReview": {
+    "december28": {
+      "sections": [
+        "talla-florist"
+      ],
+      "review": "source-update-2026-12-28"
+    }
   }
 }

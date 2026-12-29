@@ -221,6 +221,16 @@ const base = process.env.CODEX_BASE_URL || 'http://127.0.0.1:8880/';
       assert.equal(await page.locator('.event-card').count(), 1);
       assert.equal(await page.locator('.event-card [data-date-kind]').getAttribute('data-date-kind'), kind);
     }
+    // A scene inside a longer dossier should open at the evidence for that event.
+    await go('living-timeline');
+    const scene = events.find(event => event.section === 'melian-road');
+    assert(scene && !scene.story);
+    await page.locator('.event-card[data-timeline-title="' + scene.title + '"]').click();
+    await page.locator('#record-dialog-content [data-record-article]').first().click();
+    await page.waitForFunction(({article, section}) =>
+      location.hash === '#' + article + '?section=' + section &&
+      document.querySelector('#article-content').dataset.route === location.hash &&
+      document.getElementById(section)?.getBoundingClientRect().height > 0, scene);
     await go('history-in-consequences'); assert.equal(await page.locator('.article-body .consequence-chain').count(), expected.consequences);
     for (const id of ['rahu-war-peace','nienna-loss-return-sacrifice','zarathis-judgment']) {
       await page.locator('#sequence-'+id+' [data-timeline-title]').last().click();

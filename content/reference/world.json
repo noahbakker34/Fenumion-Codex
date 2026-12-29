@@ -15976,6 +15976,547 @@
             "qualifier": "on"
           }
         }
+      },
+      {
+        "title": "Magnus tests his new arm and takes an order from Anshar",
+        "meta": "2026-12-20 · source posts",
+        "sort": "2026-12-20-excess-new-arm",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "magnus-and-excess",
+        "section": "excess-new-arm",
+        "location": "Anshar’s floating fortress, Babel-Ashur",
+        "people": "Magnus Niriin; Anshar",
+        "summary": "Magnus can wield his weapon again. He agrees to destroy the Sea of Dreams, but the audience ends before Anshar provides the means.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The injury has a lasting physical consequence and Magnus accepts a new obligation.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584408536371302482",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584413927088066581",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584414189840240784",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584418967148040214",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584420043385606287",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584420196960182302",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584422403830845522",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584422693841932320",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584422958452047954",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584425041825636466",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584425411134099538",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584428920550199448",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584429196069830817",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584430423344291952",
+          "https://discord.com/channels/1177270231513694249/1566621850140807188/1584431001986277387"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-20",
+            "end": "2026-12-20",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1022,
+            "end": 1022,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "story": "magnus-and-excess"
+      },
+      {
+        "title": "Gartina returns to life at the door in Babel’s mist",
+        "meta": "2026-12-20 – 2026-12-21 · source posts",
+        "sort": "2026-12-20-babel-door-in-the-mist",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "babel-ashur",
+        "section": "babel-door-in-the-mist",
+        "location": "Jungle ruins, Babel-Ashur",
+        "people": "Gartina; Arjahn; Nymera; Olokun; Scribonia; Alyhotep; Pappy",
+        "summary": "Arjahn sees through a false offer of Ryvyt and brings Gartina back after the fighting. The party decides to press on.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The expedition reaches the ruins and survives a death without completing the recovery.",
+        "regions": [
+          "babel-ashur"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584380239964934266",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584380875712233543",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584381401690542143",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584383396744929423",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584384034891366433",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584384363309834262",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584385045001404476",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584385890233618593",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584394887929794654",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584396008555806872",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584396170346897530",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584433775545417789",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584435039511253104",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584438252209705021",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584434616788582421",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584435352179966033",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584436059666653215",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584436174036934676",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584436759712763929",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584437077725020282",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584437133232574485",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584437218360033483",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584437765582491659",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584438164049764403",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584438869309526027",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584439894497959948",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584440424305791037",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584441416640372790",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584441583292387381",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584443850787786785",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584407412368998553",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584417829426438175",
+          "https://discord.com/channels/1177270231513694249/1294457593296719873/1584418011660550256"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-20",
+            "end": "2026-12-21",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1022,
+            "end": 1023,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Three defenders hold the Dasa canyon through a Rahu assault",
+        "meta": "2026-12-12 · source posts",
+        "sort": "2026-12-12-dasa-canyon",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "dasa-appeal",
+        "section": "dasa-canyon",
+        "location": "Northern mountain settlement, Prima",
+        "people": "Di’trillio; Empty; Clive Dragoon; Camilla; Kiralyn",
+        "summary": "The Rahu withdraw after an hour of fighting. An avalanche triggered by Clive’s fire buries people on both sides.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The defense prevents the loss of the settlement and leaves heavy casualties and a dispute over responsibility.",
+        "regions": [
+          "prima"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581337709111156799",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581337763855212695",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581337785871376490",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581339143684882565",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581340853677461646",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581341272898146457",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581342689675190393",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581343266220286066",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581343424177512531",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581358847229165599",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581360621021044887",
+          "https://discord.com/channels/1177270231513694249/1579285998406213674/1581362222045855837",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581356417523384411",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581356549069078579",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581356938002825248",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581357487058063483",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581359346871181473",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581359698484138085",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581359911957168189",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581361550395056139",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581361754624237579",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581361892843069632",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581364033997766893",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581365080270970951",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581365342398316646",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581366019941736551",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581368149050265758",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581368664622506247",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581368904721367073",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1581371071192371364"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-12",
+            "end": "2026-12-12",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1014,
+            "end": 1014,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "The search for Melian loses the trail on the Eovar road",
+        "meta": "2026-12-13 · source posts",
+        "sort": "2026-12-13-melian-road",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "melian-starguard",
+        "section": "melian-road",
+        "location": "Pristinia · Eovar Harbor road · Eovar Harbor",
+        "people": "Melian Starguard; Camilla; Saoirse; Aurélia",
+        "summary": "Saoirse detects blood and the party finds a scrap of cloak. The harbor guard has no sighting to report.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The disappearance of a civic leader remains unresolved. No perpetrator is established.",
+        "regions": [
+          "prima"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581825581513707590",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581832449003098235",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581837951250202645",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581838770737512529",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581840744254283850",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581840300895248487",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581840583905910816",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581840840136065056",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581841147993653393",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581842889535922177",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581845787514773505",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581848164397490207",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581851846782222380",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581855936912293929",
+          "https://discord.com/channels/1177270231513694249/1370049582784057528/1581858511820689449"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-13",
+            "end": "2026-12-13",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1015,
+            "end": 1015,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Uriel brings the rebuilt Shover Haga’ot home",
+        "meta": "2026-12-18 – 2026-12-19 · source posts",
+        "sort": "2026-12-18-uriel-homecoming",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "uriel-ben-shimon",
+        "section": "uriel-homecoming",
+        "location": "Eovar Harbor · Crossing to Sela HaNer",
+        "people": "Uriel ben Shimon; Kiralyn; Dorothea; Clive; Ašvà; Shin",
+        "summary": "The rebuilt ship survives the crossing and Uriel drops anchor at Sela HaNer.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "A voyage once known only through Uriel’s appeal is completed in company.",
+        "regions": [
+          "prima"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583509417167687701",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583515840999850075",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583517612418015305",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583517697222639688",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583541192673468436",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583556942687903949",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583556944294182913",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583559525640835123",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583559527301652554",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583861245407264961",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1583883058044735590"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-18",
+            "end": "2026-12-19",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1020,
+            "end": 1021,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "A blue light leads the Ama Ankit to five survivors",
+        "meta": "2026-12-27 · source posts",
+        "sort": "2026-12-27-dorothea-blue-light",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "dorothea-waldner",
+        "section": "dorothea-blue-light",
+        "location": "Storm waters off Sela HaNer",
+        "people": "Dorothea; Kiralyn; Shin; Clive",
+        "summary": "The search party reaches the Chutaken Gli and returns safely with five survivors. The crew reports two lost.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The search accounts for the seven aboard without assuming the identity of the attackers.",
+        "regions": [
+          "unplaced"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586776970073739349",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586780780791865404",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586792348233236642",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586792922605428818",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586794306143002699",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586794569205293170",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586794855944949862",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586796823782363323",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586799893802917930",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586800324554002523",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586809472809181196",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586814948850278544",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586830409164005461",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586832043256320162",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586834381451034799",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586834986701561857",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586837512813281312",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1586838103702773853"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-27",
+            "end": "2026-12-27",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1029,
+            "end": 1029,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Ithilrûnë finds Murr alive and walking near the Chain",
+        "meta": "2026-12-18 · source posts",
+        "sort": "2026-12-18-murr-straighter",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "murr",
+        "section": "murr-straighter",
+        "location": "Woods near the Chain, Voraketh",
+        "people": "Ithilrûnë; Murr",
+        "summary": "Murr walks more easily after healing and points out a dangerous stretch of the Chain. She refuses to approach the metal men.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 2,
+        "importanceReason": "A direct encounter answers the earlier uncertainty over Murr’s survival.",
+        "regions": [
+          "voraketh"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583541999666204775",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583544458522271926",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583544548465049725",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583545193355935815",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583546192539816070",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583556580362817589",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583558645302431855",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583559917833420854",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583561830117417013",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583563009660428291",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583564071041499162",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583564929410269240",
+          "https://discord.com/channels/1177270231513694249/1427735511791042570/1583565255932510244"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-18",
+            "end": "2026-12-18",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1020,
+            "end": 1020,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "The florist’s trail leads from Larkhollow to a ruined temple",
+        "meta": "2026-12-14 – 2026-12-22 · source posts",
+        "sort": "2026-12-14-larkhollow-florist",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "larkhollow",
+        "section": "larkhollow-florist",
+        "location": "Larkhollow · Forest ruins, Verdelune",
+        "people": "Talla Briarwing; Saelihn; Trougar; Lucido; Thorn",
+        "summary": "The company follows the undead florist to ruins where flute music echoes. Saelihn takes up a silent instrument.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 3,
+        "importanceReason": "The journey establishes a new lead without identifying the city as the florist’s destination.",
+        "regions": [
+          "verdelune"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1582237277982031944",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1582254390121865250",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1582260052872396874",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584762127875575808",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584797783833976856",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584798152626536580",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584799367917871147",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584799614824091749",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584799701733998666",
+          "https://discord.com/channels/1177270231513694249/1199083630354501673/1584802530196455599"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-14",
+            "end": "2026-12-22",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1016,
+            "end": 1024,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Kasiri and Severina choose a shared wedding entrance",
+        "meta": "2026-12-06 – 2026-12-07 · source posts",
+        "sort": "2026-12-06-tower-convergence",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "tower-of-gael",
+        "section": "tower-convergence",
+        "location": "Tower of Gael",
+        "people": "Kasiri Ruza; Lady Severina Blackveil",
+        "summary": "They plan to walk in together at the Convergence. The ceremony is still ahead.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 2,
+        "importanceReason": "The couple makes plans after their engagement.",
+        "regions": [
+          "gael"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579359201916883127",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579359669720326186",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579360858763559013",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579362005381415074",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579363514047406251",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579365923901407306",
+          "https://discord.com/channels/1177270231513694249/1250334670957051958/1579366583313375375"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-06",
+            "end": "2026-12-07",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1008,
+            "end": 1009,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        }
+      },
+      {
+        "title": "Lucido answers Scribonia’s call in the dragon fight",
+        "meta": "2026-12-05 – 2026-12-06 · source posts",
+        "sort": "2026-12-05-rift-brass",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "rifts",
+        "section": "rift-brass",
+        "location": "Cavern beyond the rift",
+        "people": "Lucido; Scribonia; Pelagia",
+        "summary": "Lucido rallies Scribonia, who kills the last dragon in brass form.",
+        "tags": [
+          "December source update"
+        ],
+        "importance": 2,
+        "importanceReason": "The company wins the encounter. The scene does not establish a lasting seal.",
+        "regions": [
+          "other-realms"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1578963265923579955",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1578991658132049960",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579012247416610900",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579012948146266156",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579014896060989491",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579015390716104775",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579015392318455981",
+          "https://discord.com/channels/1177270231513694249/1356070501163991211/1579016221326843945"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "Local posting window. The calendar index follows the posts and does not establish an independent in-world date.",
+          "postingWindow": {
+            "start": "2026-12-05",
+            "end": "2026-12-06",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1007,
+            "end": 1008,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        }
       }
     ],
     "characters": [
@@ -19011,9 +19552,9 @@
       },
       {
         "title": "Uriel ben Shimon",
-        "meta": "Whale hunter · stranded sailor",
+        "meta": "Whale hunter · captain of the Shover Haga’ot",
         "article": "uriel-ben-shimon",
-        "summary": "A proud whaler stranded in Prima asks for help repairing the ship that could carry him home to people waiting beyond a relentless storm."
+        "summary": "A whaler stranded in Prima wins help rebuilding his ship and takes his companions through the storm to Sela HaNer."
       },
       {
         "title": "Talla Briarwing",
@@ -34772,7 +35313,17 @@
     "Scribonia finds a limited trace of Saturnia at the library": "The collection offers mentions linking Saturnia and Mage’s Ruin, but the narrator says its ancient primary records are absent. The search gains direction without recovering her full history.",
     "Fenwick is welcomed into the Veilguard": "Severina formally welcomes Fenwick after accepting his continuing Ale-Chemy Knights affiliation. He agrees to mutual help; future relic work and campaigns remain plans.",
     "Magnus receives Anshar’s gifts and suffers a crushed arm": "Anshar gives Magnus four named items and deliberately crushes his arm. No shard, knighthood or completed dragon transfer is shown.",
-    "Babel’s company confronts ascension and plans another mist approach": "Scribonia admits his desire to ascend; his friends disagree and return to planning protection against the mist. Ryvyt remains unrecovered."
+    "Babel’s company confronts ascension and plans another mist approach": "Scribonia admits his desire to ascend; his friends disagree and return to planning protection against the mist. Ryvyt remains unrecovered.",
+    "Magnus tests his new arm and takes an order from Anshar": "A hand that failed him in the fortress now closes around his weapon. Anshar leaves him without an answer about the Mythallar, and the waters he hoped to study are now his target.",
+    "Gartina returns to life at the door in Babel’s mist": "Once Arjahn can speak, the others learn why he could not warn them. Gartina takes responsibility for staying close to the fighting, and Olokun raises the possibility of calling Elenia.",
+    "Three defenders hold the Dasa canyon through a Rahu assault": "As Di’trillio tends the wounded, Clive asks him for help controlling his magic. The doctor refuses. The surviving Dasa still need a safe way out of the mountains.",
+    "The search for Melian loses the trail on the Eovar road": "The party has a place to resume its search, on the side of the road toward the First Forest. Nothing found there connects this disappearance to the earlier abduction by Magnus.",
+    "Uriel brings the rebuilt Shover Haga’ot home": "For the first time the people who answered Uriel’s appeal can see the settlement for themselves. They ascend from the docks by winch and learn they will need to stay for several days.",
+    "A blue light leads the Ama Ankit to five survivors": "Shin helps the survivors home. The reception at the docks is quieter than the one that met Uriel when he announced his return.",
+    "Ithilrûnë finds Murr alive and walking near the Chain": "Ithilrûnë studies the ground from a distance and plans to come back with help. The healing eases Murr’s stiffness without undoing her age.",
+    "The florist’s trail leads from Larkhollow to a ruined temple": "The travelers remember a splash away from the direction of the Black City. Saelihn still wants to go there, guided by her own understanding of a vision.",
+    "Kasiri and Severina choose a shared wedding entrance": "The couple still needs to prepare their promises and choose someone to lead the ceremony. Kasiri hopes the occasion will let more friends attend.",
+    "Lucido answers Scribonia’s call in the dragon fight": "The two companions turn a moment from their shared past into encouragement in battle. The last dragon falls, but the fate of the rift itself remains open."
   },
   "questTimelineAdditions": [
     {

@@ -252,10 +252,11 @@ function openTimelineRecord(item) {
   const nextItem = currentIndex >= 0 && currentIndex < readableTimeline.length - 1 ? readableTimeline[currentIndex + 1] : null;
   const reviewSources = [...new Set([...(item.reviewSources || []), ...(item.dating?.calendarAdjustment?.sources || [])])];
   const story = timelineStory(item);
+  const contextRoute = item.section ? item.article + '?section=' + encodeURIComponent(item.section) : item.article;
   const relatedButton = story
     ? `<a class="record-dialog-link" href="#${escapeHtml(story.id)}" data-event-story="${escapeHtml(story.id)}" data-event-title="${escapeHtml(item.title)}">Read the full story →</a>`
     : item.article && item.article !== "living-timeline"
-      ? `<button class="record-dialog-link" type="button" data-record-article="${escapeHtml(item.article)}">Explore context: ${escapeHtml(byId.get(item.article)?.title || 'related record')} →</button>` : '';
+      ? `<button class="record-dialog-link" type="button" data-record-article="${escapeHtml(contextRoute)}">Explore context: ${escapeHtml(byId.get(item.article)?.title || 'related record')} →</button>` : '';
   const timelineNavigation = previousItem || nextItem ? `
     <nav class="record-dialog-nav" aria-label="Browse timeline records">
       ${previousItem ? `<button type="button" data-timeline-title="${escapeHtml(previousItem.title)}"><small>Previous event</small><strong>← ${escapeHtml(previousItem.title)}</strong></button>` : `<span></span>`}

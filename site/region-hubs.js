@@ -19,7 +19,11 @@
     const settlements=places.filter(place=>place.level==='settlement').sort((a,b)=>a.title.localeCompare(b.title));
     const landmarks=places.filter(place=>place.level!=='settlement').sort((a,b)=>a.title.localeCompare(b.title));
     const people=hub.people.map(id=>byId.get(id)).filter(record=>record&&isPlayerSafeArticle(record.id));
-    const journeys=hub.journeys.map(id=>byId.get(id)).filter(record=>record&&isPlayerSafeArticle(record.id));
+    const journeys=hub.journeys.filter(id=>byId.has(id)&&isPlayerSafeArticle(id)).map(id=>{
+      const section=hub.journeySections?.[id];
+      const event=section&&archiveIndex.timeline.find(item=>item.article===id&&item.section===section&&!item.vaultOnly&&!isRestrictedTimelineEvent(item));
+      return event ? {id:id+'?section='+encodeURIComponent(section),title:event.title,dek:event.summary} : byId.get(id);
+    });
     const events=archiveIndex.timeline.filter(event=>event.regions?.includes(hub.timelineRegion)&&!event.vaultOnly&&!isRestrictedTimelineEvent(event)&&isPlayerSafeArticle(event.article)).filter(event=>{const date=timelineCalendarWindow(event);return date&&date.precision!=='year';}).sort((a,b)=>compareTimelineEvents(a,b,'newest')).slice(0,4);
     const prefix=article.id+'-hub-';
     const placeCard=place=>`<button type="button" class="region-place-card" data-location-title="${esc(place.title)}"><small>${esc(hub.region+(place.parent&&place.parent!==hub.region?' › '+place.parent:''))}</small><strong>${esc(place.title)}</strong><span>${esc(place.summary)}</span><em>${esc(place.type||'Location')} · View place</em></button>`;

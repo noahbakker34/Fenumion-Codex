@@ -15734,14 +15734,15 @@
         "section": "uriel-reported-homeland",
         "location": "Prima; Pristinia and Eovar Harbor",
         "people": "Uriel ben Shimon; Kiralyn Mohrn; Elias Frost",
-        "summary": "A stranger’s arrival creates a possible new inter-island route and a request for practical aid, without a completed voyage.",
+        "summary": "In Prima, Uriel seeks help to repair his whaler and return to Sela HaNer on Aveilut.",
         "tags": [
           "Source update"
         ],
         "importance": 3,
         "importanceReason": "A stranger’s arrival creates a possible new inter-island route and a request for practical aid, without a completed voyage.",
         "regions": [
-          "prima"
+          "prima",
+          "aveilut"
         ],
         "dating": {
           "kind": "recorded",
@@ -16231,16 +16232,17 @@
         "kind": "Quest encounter",
         "article": "uriel-ben-shimon",
         "section": "uriel-homecoming",
-        "location": "Eovar Harbor · Crossing to Sela HaNer",
-        "people": "Uriel ben Shimon; Kiralyn; Dorothea; Clive; Ašvà; Shin",
-        "summary": "The rebuilt ship survives the crossing and Uriel drops anchor at Sela HaNer.",
+        "location": "Eovar Harbor · Sela HaNer · Aveilut",
+        "people": "Uriel ben Shimon; Kiralyn Mohrn; Dorothea Waldner; Clive L. Dragoon; Ašvà; Shin",
+        "summary": "The Shover Haga’ot survives Geot Kimla. Uriel guides her between rocky ledges to the Summer Docks of Sela HaNer on Aveilut.",
         "tags": [
           "December source update"
         ],
         "importance": 3,
         "importanceReason": "A voyage once known only through Uriel’s appeal is completed in company.",
         "regions": [
-          "prima"
+          "prima",
+          "aveilut"
         ],
         "reviewSources": [
           "https://discord.com/channels/1177270231513694249/1199083630354501673/1583509417167687701",
@@ -16280,16 +16282,16 @@
         "kind": "Quest encounter",
         "article": "dorothea-waldner",
         "section": "dorothea-blue-light",
-        "location": "Storm waters off Sela HaNer",
-        "people": "Dorothea; Kiralyn; Shin; Clive",
-        "summary": "The search party reaches the Chutaken Gli and returns safely with five survivors. The crew reports two lost.",
+        "location": "Waters off Sela HaNer · Sela HaNer · Aveilut",
+        "people": "Dorothea Waldner; Kiralyn Mohrn; Shin; Clive L. Dragoon",
+        "summary": "Dorothea spots a light through the storm off Aveilut. The searchers find the Chutaken Gli and return to Sela HaNer with five survivors.",
         "tags": [
           "December source update"
         ],
         "importance": 3,
         "importanceReason": "The search accounts for the seven aboard without assuming the identity of the attackers.",
         "regions": [
-          "unplaced"
+          "aveilut"
         ],
         "reviewSources": [
           "https://discord.com/channels/1177270231513694249/1199083630354501673/1586776970073739349",
@@ -21242,6 +21244,35 @@
         "source": "Narrated location and observed scene",
         "aliases": [],
         "level": "site"
+      },
+      {
+        "title": "Aveilut",
+        "region": "Aveilut",
+        "parent": "World",
+        "type": "Island region",
+        "meta": "Aveilut · Island region",
+        "article": "aveilut",
+        "summary": "Beyond Geot Kimla, the light of HaNer Hischor guides sailors to Aveilut. At Sela HaNer, the sea rises so far in the cold season that the settlement keeps a second set of docks high above the first.",
+        "source": "Creator-confirmed geography and quest records",
+        "aliases": [],
+        "image": "assets/locations/aveilut-passage.svg",
+        "level": "region"
+      },
+      {
+        "title": "Sela HaNer",
+        "region": "Aveilut",
+        "parent": "Aveilut",
+        "type": "Harbor settlement",
+        "meta": "Aveilut · Harbor settlement",
+        "article": "sela-haner",
+        "summary": "A winch lift carries travelers from the Summer Docks to a windy market above the water. When Uriel returned from Prima with strangers aboard, a boy at the landing had one question. What had Uriel done to his boat?",
+        "source": "Creator-confirmed geography and quest records",
+        "aliases": [
+          "Sela Ha Ner",
+          "Sela Haner"
+        ],
+        "image": "assets/locations/aveilut-passage.svg",
+        "level": "settlement"
       }
     ]
   },
@@ -21688,6 +21719,30 @@
       ],
       "parentId": "babel-ashur",
       "level": "area"
+    },
+    {
+      "id": "aveilut",
+      "title": "Aveilut",
+      "shortTitle": "Aveilut",
+      "image": "assets/locations/aveilut-passage.svg",
+      "width": 1200,
+      "height": 840,
+      "alt": "Route from Geot Kimla past the light of HaNer Hischor to the two docks and the lift at Sela HaNer",
+      "description": "The approach to Sela HaNer from open water. The diagram follows the crew’s journey through Geot Kimla and up the winch lift. Distances and bearings are schematic.",
+      "pins": [
+        {
+          "title": "Aveilut",
+          "x": 23,
+          "y": 26
+        },
+        {
+          "title": "Sela HaNer",
+          "x": 76,
+          "y": 39
+        }
+      ],
+      "parentId": "world",
+      "level": "region"
     }
   ],
   "navigationRegions": [
@@ -22766,6 +22821,20 @@
             {
               "label": "Mark of the Wild · hunting",
               "article": "mark-of-the-wild"
+            }
+          ]
+        },
+        {
+          "title": "Aveilut",
+          "items": [
+            {
+              "label": "Aveilut overview",
+              "article": "aveilut",
+              "parent": true
+            },
+            {
+              "label": "Sela HaNer",
+              "article": "sela-haner"
             }
           ]
         }
@@ -27701,6 +27770,21 @@
       [
         "History",
         "The Brass Dragon in the Rift"
+      ]
+    ],
+    [
+      "aveilut",
+      [
+        "Locations",
+        "Aveilut"
+      ]
+    ],
+    [
+      "sela-haner",
+      [
+        "Locations",
+        "Aveilut",
+        "Sela HaNer"
       ]
     ]
   ],
@@ -55158,7 +55242,9 @@
     "anshar",
     "magnus-and-excess",
     "babel-council-of-ascension",
-    "brass-dragon-rift"
+    "brass-dragon-rift",
+    "aveilut",
+    "sela-haner"
   ],
   "timelineRegions": [
     {
@@ -55184,6 +55270,10 @@
     {
       "id": "verdelune",
       "label": "Verdelune / Larkhollow"
+    },
+    {
+      "id": "aveilut",
+      "label": "Aveilut"
     },
     {
       "id": "other-realms",

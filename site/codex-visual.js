@@ -30,6 +30,7 @@
     {id:'fein-uaill', name:'Fein Uaill', article:'fein-uaill', color:'#a3bde4', match:/fein[ -]uaill|zarathis|ciar[aá]nach/i},
     {id:'babel-ashur', name:'Babel-Ashur', article:'babel-ashur', color:'#c2a4dc', match:/babel[ -]ashur|skylight refuge/i},
     {id:'voraketh', name:'Voraketh', article:'voraketh', color:'#9bbec7', match:/voraketh/i},
+    {id:'aveilut', name:'Aveilut', article:'aveilut', color:'#8bd2e1', match:/aveilut|sela ha\s?ner/i},
     {id:'verdelune', name:'Verdelune / Larkhollow', article:'verdelune', color:'#d6b58e', match:/verdelune|larkhollow/i}
   ];
   function sourceRegions(article, context) {

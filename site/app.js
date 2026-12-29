@@ -1268,7 +1268,7 @@ function setupFeaturedContent() {
   const hour = 60 * 60 * 1000;
   const now = Date.now();
   // Two distinct locations advance through the requested order each hour.
-  const locations = ["prima-pristinia", "babel-ashur", "gael", "voraketh", "fein-uaill"]
+  const locations = ["prima-pristinia", "babel-ashur", "gael", "voraketh", "fein-uaill", "aveilut"]
     .map(id => byId.get(id)).filter(Boolean);
   articleContent.querySelectorAll(".gateway-featured .feature-image").forEach((card, index) => {
     const location = locations[(Math.floor(now / hour) + index) % locations.length];
@@ -1541,7 +1541,7 @@ function setupInteractiveAtlas(initialMapId = "", initialDate = "", initialPlace
 function setupLocationExplorer() {
   const explorer = document.querySelector("#location-explorer");
   if (!explorer) return;
-  const regionOrder = ["Prima", "Fein Uaill", "Gael", "Voraketh", "Babel-Ashur", "World", "Other regions"];
+  const regionOrder = ["Prima", "Fein Uaill", "Gael", "Voraketh", "Babel-Ashur", "Aveilut", "World", "Other regions"];
   const regions = [...new Set(archiveIndex.islands.map(item => item.region))].sort((a, b) => regionOrder.indexOf(a) - regionOrder.indexOf(b));
   let activeRegion = "All regions";
   let direction = "asc";

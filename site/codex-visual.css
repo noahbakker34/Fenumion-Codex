@@ -10,6 +10,9 @@ body.fenumion-world {
 .fenumion-world[data-codex-region='fein-uaill'] { --region-accent: #a3bde4; }
 .fenumion-world[data-codex-region='babel-ashur'] { --region-accent: #c2a4dc; }
 .fenumion-world[data-codex-region='voraketh'] { --region-accent: #9bbec7; }
+.fenumion-world[data-codex-region='aveilut'],
+.chronicle-region-badge[data-region='aveilut'],.index-card[data-region='aveilut'] { --region-accent:#8bd2e1; }
+.region-place-grid>.region-place-card:only-child { grid-column:1/-1; }
 .fenumion-world[data-codex-region='verdelune'] { --region-accent: #d6b58e; }
 .fenumion-world :is(button,input,select,textarea,label,summary,kbd) { font-family: var(--sans); letter-spacing: normal; }
 .fenumion-world :is(input,select,textarea) { font-size: 16px; }

@@ -79,6 +79,10 @@ def audit():
  for alias,target in aliases.items():require(target in known,'Unresolved route alias '+alias+' -> '+target)
  recordById={r['id']:r for r in records}
  for record in records:
+  hub=record.get('regionHub') or {}
+  for target,section in hub.get('journeySections',{}).items():
+   require(target in hub['journeys'] and any(s['id']==section for s in recordById.get(target,{}).get('sections',[])),record['id']+': missing regional journey section '+section)
+   require(any(e.get('article')==target and e.get('section')==section and hub['timelineRegion'] in e.get('regions',[]) and not e.get('veiled') and not e.get('vaultOnly') for e in world['archiveIndex']['timeline']),record['id']+': regional journey lacks a public event '+section)
   if record.get('eventChronicle'):
    require(not record['protected'] and record.get('readingLayout')=='chronicle',record['id']+': story must be a public continuous narrative')
    require(len(record.get('sections',[]))>=3 and len(re.sub('<[^>]+>',' ',record.get('body','')).split())>=250,record['id']+': story needs substantive chapters, not a directory or short caption')

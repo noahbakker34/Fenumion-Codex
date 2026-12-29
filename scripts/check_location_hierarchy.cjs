@@ -32,7 +32,7 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
   await page.locator('.map-heading [data-section="place-directory"]').click();assert.equal(await page.evaluate(()=>document.activeElement.id),'place-directory','Find a place jumps to the directory');
   await page.reload();await page.waitForFunction(()=>document.activeElement.id==='place-directory');
   await page.setViewportSize({width:1440,height:1000});await go('world');
-  assert.deepEqual(await page.locator('.map-switcher [role=tab]').evaluateAll(nodes=>nodes.map(el=>el.dataset.mapId)),['world','prima','gael','fein-uaill','voraketh','babel-ashur']);
+  assert.deepEqual(await page.locator('.map-switcher [role=tab]').evaluateAll(nodes=>nodes.map(el=>el.dataset.mapId)),['world','prima','gael','fein-uaill','voraketh','babel-ashur','aveilut']);
   assert.equal(await page.locator('.map-local-navigation').count(),0);
   await region('prima').click();assert.equal(await heading(),'Prima');
   assert.deepEqual(await page.locator('.map-local-switcher button').evaluateAll(nodes=>nodes.map(el=>el.dataset.mapId)),['prima','pristinia','eovar']);
@@ -47,7 +47,12 @@ const base=process.env.CODEX_BASE_URL||'http://127.0.0.1:8880/',output=process.e
   await local('eovar').press('ArrowLeft');assert.equal(await heading(),'Pristinia');
   await local('pristinia').press('Home');assert.equal(await heading(),'Prima');
   await region('prima').press('ArrowRight');assert.equal(await heading(),'Gael','region keyboard navigation stays at the regional level');
-  await region('gael').press('End');assert.equal(await heading(),'Babel-Ashur');
+  await region('gael').press('End');assert.equal(await heading(),'Aveilut');
+  assert.deepEqual(await path(),['World','Aveilut']);
+  await page.locator('.map-canvas img').evaluate(img=>img.decode());
+  await page.locator('.map-pin[data-map-location="Sela HaNer"]').click();
+  assert.equal(await page.locator('.map-detail .map-history-link').getAttribute('data-article'),'sela-haner');
+  await region('aveilut').press('ArrowLeft');assert.equal(await heading(),'Babel-Ashur');
   await local('luminar-spires').click();assert.deepEqual(await path(),['World','Babel-Ashur','Luminar Spires']);
   await local('greyward').click();assert.deepEqual(await path(),['World','Babel-Ashur','Greyward Littoral']);
   await go('eovar','&date=2024-04-30');

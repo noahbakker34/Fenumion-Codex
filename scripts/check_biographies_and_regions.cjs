@@ -107,7 +107,7 @@ const originals=id=>JSON.parse(fs.readFileSync(__dirname+'/../content/records/'+
    await go(id);await page.locator('#article-content > .article-hero [data-open-map]').click();await page.locator('.map-heading h3').waitFor();assert.equal(await page.evaluate(()=>new URLSearchParams(location.hash.split('?')[1]).get('map')),originals(id).mapId,'place map opens at its original level');
    assert.equal(await page.locator('.biography-layout').count(),0,'place reading layout clears on entering atlas');
   }
-  for(const id of ['prima-pristinia','gael','fein-uaill','voraketh','babel-ashur']){
+  for(const id of ['prima-pristinia','gael','fein-uaill','voraketh','babel-ashur','aveilut']){
    const hub=originals(id).regionHub;await go(id);
    assert.equal(await page.locator('.region-hub').count(),1);assert.equal(await page.locator('.region-history').getAttribute('open'),null);
    assert.equal(await page.locator('#contents .toc-link').count(),5+(originals(id).scenes?.length?1:0),'hub contents include the available film collection');
@@ -121,6 +121,16 @@ const originals=id=>JSON.parse(fs.readFileSync(__dirname+'/../content/records/'+
    await page.locator('.region-event-grid>button').first().click();await page.locator('#record-dialog[open]').waitFor();assert((await page.locator('#record-dialog-content').innerText()).includes('Month of'));await page.keyboard.press('Escape');
    for(const width of [1440,1280,1100,1024,900,768,600,390,320]){await page.setViewportSize({width,height:844});await fits(width);assert(await page.locator('.region-hub-navigation button').evaluateAll(nodes=>nodes.every(el=>el.scrollWidth<=el.clientWidth&&el.getBoundingClientRect().height>=44)),'regional controls fit '+width);}
    await page.setViewportSize({width:1440,height:1000});
+   if(id==='aveilut'){
+    assert.equal(await page.locator('.region-event-grid>button').count(),3);
+    assert.deepEqual(await page.locator('.region-journey-grid>a').evaluateAll(links=>links.map(a=>a.hash)),['#uriel-ben-shimon?section=uriel-homecoming','#dorothea-waldner?section=dorothea-blue-light']);
+    await page.locator('.region-place-card[data-location-title="Sela HaNer"]').click();
+    await page.locator('#record-dialog-content [data-record-article="sela-haner"]').click();
+    await page.locator('.article-header h1').filter({hasText:'Sela HaNer'}).waitFor();
+    assert((await page.locator('#breadcrumbs').textContent()).includes('Aveilut'));
+    assert.equal(await page.locator('.location-timeline-list [data-timeline-title]').count(),2);
+    await go(id);
+   }
    if(id==='prima-pristinia'){
     for(const name of ['Pristinia','Eovar Harbor']){const card=page.locator('.region-place-card').filter({has:page.getByText(name,{exact:true})});assert.equal(await card.count(),1);await card.click();assert.equal(await page.locator('#record-dialog-title').innerText(),name);assert((await page.locator('#record-dialog-content').innerText()).includes('Parent · Prima'));await page.keyboard.press('Escape');}
     await page.locator('#prima-pristinia-hub-places').scrollIntoViewIfNeeded();await picture('prima-hub-desktop.png');await page.setViewportSize({width:390,height:844});await page.locator('#prima-pristinia-hub-places').scrollIntoViewIfNeeded();await picture('prima-hub-mobile.png');await page.setViewportSize({width:1440,height:1000});
@@ -158,6 +168,6 @@ const originals=id=>JSON.parse(fs.readFileSync(__dirname+'/../content/records/'+
   await go('fein-uaill');assert.equal(await page.locator('.region-journey-grid a[href="#fein-uaill-factions"]').count(),1,'Fein hub links directly to the guide');
   assert.deepEqual(symbolRequests,[],'full-resolution faction symbols load only on explicit request');
   assert.deepEqual(await page.evaluate(()=>articles.filter(a=>isRestrictedArticle(a.id)&&(a.body||a.brief)).map(a=>a.id)),[]);assert.deepEqual(errors,[]);
-  console.log('PASS continuous biographies and detailed place/faction histories; four faction directory routes, search and regional guide; full facts, source/evidence and legacy destinations; named relationships; five regional hubs; nested places and shared histories; region maps/timelines; dialogs, focus/reload and nine widths; protected boundaries');
+  console.log('PASS continuous biographies and detailed place/faction histories; four faction directory routes, search and regional guide; full facts, source/evidence and legacy destinations; named relationships; six regional hubs; nested places and shared histories; region maps/timelines; dialogs, focus/reload and nine widths; protected boundaries');
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exit(1);});

@@ -827,6 +827,28 @@
       "chapters": 3,
       "words": 427,
       "sourceReceipts": 32
+    },
+    {
+      "article": "aspects-of-the-gods",
+      "existingPublicAccounts": [
+        "felicity",
+        "camilla",
+        "talan",
+        "nymera",
+        "scribonia",
+        "aionia",
+        "elenia",
+        "lady-severina",
+        "selwyn",
+        "tower-of-gael"
+      ],
+      "events": [
+        "Elenia pacifies the last two Aspects of the Gods",
+        "Severina and Selwyn compare what they saw of the battle"
+      ],
+      "chapters": 5,
+      "words": 540,
+      "sourceReceipts": 67
     }
   ],
   "calendarCorrection": {

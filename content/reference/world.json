@@ -16520,6 +16520,156 @@
           }
         },
         "story": "brass-dragon-rift"
+      },
+      {
+        "title": "Elenia pacifies the last two Aspects of the Gods",
+        "meta": "2026-12-21 – 2026-12-24 · source posts",
+        "sort": "2026-12-21-elenia-aspects",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Quest encounter",
+        "article": "elenia",
+        "section": "elenia-aspects",
+        "location": "Fenumion · battlefield unrecorded",
+        "people": "Felicity; Camilla Blackwood; Lady Severina Blackveil; Selwyn; Nymera; Scribonia; Elenia; Talan; Namo’o; Physisia; Aionia; Moirah; Di’Trillio; Karnak von Runcandel; Zera; Sildithas; Olokun; Gartina Battata; Thorn; Leon Zantharis; Eldin Stormheart",
+        "summary": "Felicity and Camilla each bring Physisia down. Nymera fells Talan’s aspect. Elenia pacifies Aionia and Moirah and the company begins tending the wounded.",
+        "tags": [
+          "Aspects of the Gods",
+          "Battle of the Aspects",
+          "War of the Aspects"
+        ],
+        "importance": 3,
+        "importanceReason": "The company withstands five divine aspects. The outcome is limited to the encounter.",
+        "regions": [
+          "world"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1177354723112800276/1585838432750411980",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584623688362500117",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584623826552225976",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584623906579288147",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584637367724023841",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584661273059266761",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584683071318532249",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1584683734387662890",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585012695877550243",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585040130945712231",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585043211494232267",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585048563149176833",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585049563671044238",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585050678668034179",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585050718413520979",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585097054571601961",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585097487943733360",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585097680445513779",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585097791607148616",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585100548598923406",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585100625547624450",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585100935846437057",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585101707640311961",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585101853593444445",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585101966261100635",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585361932612010135",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585362058239545445",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585362304860430417",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585364209326362788",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585367039931973753",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585376640857538571",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585380372852772977",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585380475780735038",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585387791510937712",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585367039931973753",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585401487268257803",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585402015582781585",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585404514201247836",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585406779766866023",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585408096895901878",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585408326114480152",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585408788918173891",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585410084828225640",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585413604985934065",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585435026244378897",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585442496014581771",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585443067006165125",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585664530959040646",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585671255342972992",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585679838315028592",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585711991069352109",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585719775504502906",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585721267418308609",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585724354858066021",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585728609153196104",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585730726471540830",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585731430896377897",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585731478371962912",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585731499846803518",
+          "https://discord.com/channels/1177270231513694249/1584567984599335053/1585731532318969927"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "The calendar follows the posting window. The precise in-world date is unknown.",
+          "postingWindow": {
+            "start": "2026-12-21",
+            "end": "2026-12-24",
+            "precision": "range",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1023,
+            "end": 1026,
+            "precision": "range",
+            "qualifier": "on"
+          }
+        },
+        "story": "aspects-of-the-gods"
+      },
+      {
+        "title": "Severina and Selwyn compare what they saw of the battle",
+        "meta": "2026-12-28 · source posts",
+        "sort": "2026-12-28-tower-aspects",
+        "era": "2026 · Consequence and stewardship",
+        "kind": "Recorded scene",
+        "article": "tower-of-gael",
+        "section": "tower-aspects",
+        "location": "Sanctum of the Wise · Tower of Gael",
+        "people": "Lady Severina Blackveil; Selwyn",
+        "summary": "Selwyn asks what followed his fall. Severina recalls Physisia falling twice and wonders who fought Talan seemingly unharmed.",
+        "tags": [
+          "Aspects of the Gods",
+          "Battle of the Aspects",
+          "War of the Aspects"
+        ],
+        "importance": 2,
+        "importanceReason": "The Veilguard companions share what each remembers and discuss preparation for Babel.",
+        "regions": [
+          "gael"
+        ],
+        "reviewSources": [
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587176576758448199",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587176782556041219",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587177561597677670",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587178530700271820",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587179034150961253",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587179364942876774",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587179952074137711",
+          "https://discord.com/channels/1177270231513694249/1250444114387013673/1587191330868691026"
+        ],
+        "dating": {
+          "kind": "recorded",
+          "note": "The calendar follows the posting window. The precise in-world date is unknown.",
+          "postingWindow": {
+            "start": "2026-12-28",
+            "end": "2026-12-28",
+            "precision": "day",
+            "qualifier": "on"
+          },
+          "finalWar": {
+            "start": 1030,
+            "end": 1030,
+            "precision": "day",
+            "qualifier": "on"
+          }
+        },
+        "story": "aspects-of-the-gods"
       }
     ],
     "characters": [
@@ -27785,6 +27935,13 @@
         "Locations",
         "Aveilut",
         "Sela HaNer"
+      ]
+    ],
+    [
+      "aspects-of-the-gods",
+      [
+        "History",
+        "Aspects of the Gods"
       ]
     ]
   ],
@@ -55244,7 +55401,8 @@
     "babel-council-of-ascension",
     "brass-dragon-rift",
     "aveilut",
-    "sela-haner"
+    "sela-haner",
+    "aspects-of-the-gods"
   ],
   "timelineRegions": [
     {

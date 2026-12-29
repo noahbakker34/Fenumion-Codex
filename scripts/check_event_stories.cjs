@@ -30,6 +30,19 @@ const output=process.env.CODEX_SCREENSHOTS||'/tmp/fenumion-event-stories';
    assert.equal(await page.locator('#contents .toc-link').count(),record.sections.length,'all story chapters in contents');
    assert(await page.locator('.chronicle-chapter').evaluateAll(nodes=>nodes.every(el=>el.getBoundingClientRect().height>0&&!el.closest('details'))),'no story chapter hidden behind a disclosure');
    for(const section of record.sections)assert.equal(await page.locator('#'+section.id).count(),1,item.article+' unique chapter anchor');
+   if(item.article==='aspects-of-the-gods'){
+    assert.equal(record.facts.Importance,'World Changing');
+    assert.equal(record.facts['Who heard the answers'],'Elenia, Nymera, Gartina, Olokun and Zera');
+    const story=await page.locator('.article-body').innerText();
+    for(const detail of ['Felicia who cut Physisia down','I would call this a victory','he stayed down. So did Camilla','Clive had already fallen','Ruinstone'])assert(story.includes(detail),detail);
+    assert(!story.includes('||'));
+    for(const id of ['physisia','talan','aionia'])assert(await page.locator('.article-body a[href="#'+id+'"]').count(),id);
+    for(const id of item.existingPublicAccounts){
+     const account=require('../content/records/'+id+'.json');
+     const chapter=account.body.match(/href="#aspects-of-the-gods\?section=([a-z-]+)"/)?.[1];
+     assert(!account.protected&&record.sections.some(s=>s.id===chapter),id+' has a public chapter link');
+    }
+   }
    assert(!/New York|\bUTC\b|\b20\d{2}\b/.test(await page.locator('.article-body').innerText()),'story uses the Fenumion calendar');
    await fits();if(['azarian-peaks-expedition','fall-of-wrath','arias-last-battle','war-council-death','abyssal-rift-cthulhu'].includes(item.article))await picture(item.article+'-desktop');
    await page.setViewportSize({width:390,height:844});await fits();

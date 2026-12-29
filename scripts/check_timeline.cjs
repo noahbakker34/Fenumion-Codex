@@ -33,10 +33,14 @@ const base = process.env.CODEX_BASE_URL || 'http://127.0.0.1:8880/';
       assert.equal(await page.locator('.event-card').count(), counts.slice(level).reduce((a, b) => a + b, 0));
       assert((await ranks()).every(rank => rank >= level));
     }
-    for (const title of ['Talan kills Aria','The assault on Wrath ends with Saray’s blow','Wrath is defeated, but Gael remains dangerous','Death invokes ownership of Magnus','Death makes an offer after the mist clearing']) {
+    for (const title of ['Talan kills Aria','The assault on Wrath ends with Saray’s blow','Wrath is defeated, but Gael remains dangerous','Death invokes ownership of Magnus','Death makes an offer after the mist clearing','Elenia pacifies the last two Aspects of the Gods']) {
       assert((await titles()).includes(title), 'owner-designated turning point survives the World Changing filter: '+title);
       assert.equal(byTitle.get(title).importance,5);
     }
+    assert.equal(byTitle.get('Severina and Selwyn compare what they saw of the battle').importance,2,'the later Gael account remains Local');
+    await page.locator('#timeline-explorer input').fill('Aspects of the Gods');
+    assert.deepEqual(await titles(),['Elenia pacifies the last two Aspects of the Gods']);
+    assert.equal(await page.locator('.event-card').getAttribute('href'),'#aspects-of-the-gods');
     await page.locator('#timeline-explorer input').fill('Cthulhu');
     assert.equal((await titles())[0], 'Cthulhu comes through a rift into Fenumion');
     await page.locator('.event-card').click();

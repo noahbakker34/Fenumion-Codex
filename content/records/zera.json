@@ -28,9 +28,21 @@
     "https://discord.com/channels/1177270231513694249/1370049582784057528/1576431880507494524",
     "https://discord.com/channels/1177270231513694249/1198722893337608402/1577063839927894107",
     "https://discord.com/channels/1177270231513694249/1198722893337608402/1577110201209716898",
-    "https://discord.com/channels/1177270231513694249/1198722893337608402/1577111235462168630"
+    "https://discord.com/channels/1177270231513694249/1198722893337608402/1577111235462168630",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585016057888899154",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585018697217609742",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585383082897317970",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585383390780199085",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585388240339206268",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585414082398257298",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585687434887168184",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585726788263481407",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585727630781456426",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585732652097601547",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585733047825731771",
+    "https://discord.com/channels/1177270231513694249/1584567913577320642/1585733091895283864"
   ],
-  "body": "\n<h2 id=\"zera-home-and-divine-distrust\">The history she brings to her distrust</h2><p>Zera describes a home world called Conflux, a lost mother and a father who died before she was born. In her account, the gods abandoned the world, magic faded and a devastating war followed. These are her memories and conclusions, not an independent history of another realm.</p><p>At Herb’s Greenhouses and the Hearth she questions the gods of Fenumion and rejects the idea that she must fight for them. Samgori shows her a copied account associated with Magnus; she treats it as a revelation about Nuru and Grace. Those readings deepen her distrust without establishing their cosmological conclusions.</p>\n<h2 id=\"zera-protection-and-friendship\">Protection without divine obedience</h2><p>Zera tells Pell she wants peace for the people of this world even if the gods demand otherwise. After hearing about Olsen’s death and judging Magnus’s conduct in the arena, her distrust grows. Thorn answers that repairing the broken world is itself a way of helping people, while Zera insists she will aid those affected rather than work for the gods.</p><p>Her response is not only argument. In the First Forest she offers Djö patient company, hears his fear that he belongs nowhere and invites him to share a home if she ever has one. Anger at grand powers sits beside a concrete attempt to make another person feel less alone.</p>",
+  "body": "\n<h2 id=\"zera-home-and-divine-distrust\">The history she brings to her distrust</h2><p>Zera describes a home world called Conflux, a lost mother and a father who died before she was born. In her account, the gods abandoned the world, magic faded and a devastating war followed. These are her memories and conclusions, not an independent history of another realm.</p><p>At Herb’s Greenhouses and the Hearth she questions the gods of Fenumion and rejects the idea that she must fight for them. Samgori shows her a copied account associated with Magnus; she treats it as a revelation about Nuru and Grace. Those readings deepen her distrust without establishing their cosmological conclusions.</p>\n<h2 id=\"zera-protection-and-friendship\">Protection without divine obedience</h2><p>Zera tells Pell she wants peace for the people of this world even if the gods demand otherwise. After hearing about Olsen’s death and judging Magnus’s conduct in the arena, her distrust grows. Thorn answers that repairing the broken world is itself a way of helping people, while Zera insists she will aid those affected rather than work for the gods.</p><p>Her response is not only argument. In the First Forest she offers Djö patient company, hears his fear that he belongs nowhere and invites him to share a home if she ever has one. Anger at grand powers sits beside a concrete attempt to make another person feel less alone.</p><h2 id=\"zera-aspects\">A scratch on the scales</h2><p>Zera wanted to know why Grace had died. Namo’o directed her to Nuru, whom she never reached in the arena. When Camilla urged her forward, she charged Talan with claws of blue light and barely scratched his armor. She spent much of the remaining fight stunned. When Moirah released her, Zera stood up bleeding to apologize for how little she thought she had done. Aionia told her the future was hers to claim. <a href=\"#aspects-of-the-gods?section=the-hearing\">Aspects of the Gods · The people who could hear the answer</a></p>",
   "protected": false,
   "sections": [
     {
@@ -73,13 +85,44 @@
           "https://discord.com/channels/1177270231513694249/1198722893337608402/1577111235462168630"
         ]
       }
+    },
+    {
+      "id": "zera-aspects",
+      "chapter": "A scratch on the scales",
+      "title": "A scratch on the scales",
+      "evidence": {
+        "kind": "quest",
+        "label": "Quest evidence",
+        "scope": "section",
+        "summary": "The gods gave Zera encouragement. Her question about Grace’s death remained open.",
+        "sources": [
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585016057888899154",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585018697217609742",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585383082897317970",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585383390780199085",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585388240339206268",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585414082398257298",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585687434887168184",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585726788263481407",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585727630781456426",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585732652097601547",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585733047825731771",
+          "https://discord.com/channels/1177270231513694249/1584567913577320642/1585733091895283864"
+        ]
+      }
     }
   ],
   "brief": {
     "identity": "New adventurer · defender by choice",
     "significance": "A newcomer whose anger at gods and experience of loss lead her toward protecting ordinary people on her own terms.",
     "status": "Continues training in Prima and commits herself to defending ordinary people; her future house and larger plans remain unrealized.",
-    "actions": [],
+    "actions": [
+      {
+        "title": "A scratch on the scales",
+        "date": "Aspects of the Gods",
+        "section": "zera-aspects"
+      }
+    ],
     "relationships": [],
     "basis": "Selected original scenes; personal histories and unfinished plans remain attributed."
   }

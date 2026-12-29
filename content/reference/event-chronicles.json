@@ -1,6 +1,6 @@
 {
   "reviewed": "2026-11-22",
-  "scope": "All 39 public Interregional/World Changing milestones plus selected regional and focused histories. Event context links remain distinct from story destinations.",
+  "scope": "All public Interregional and World Changing milestones plus selected regional and focused histories. Event context links remain distinct from story destinations.",
   "stories": [
     {
       "article": "first-called-arrival",
@@ -840,15 +840,28 @@
         "elenia",
         "lady-severina",
         "selwyn",
-        "tower-of-gael"
+        "tower-of-gael",
+        "ditrillio",
+        "gartina",
+        "olokun",
+        "zera",
+        "anshar",
+        "babel-ashur",
+        "lucido",
+        "saelihn",
+        "sildithas",
+        "clive-dragoon",
+        "trougar",
+        "st-anky",
+        "physisia"
       ],
       "events": [
         "Elenia pacifies the last two Aspects of the Gods",
         "Severina and Selwyn compare what they saw of the battle"
       ],
-      "chapters": 5,
-      "words": 540,
-      "sourceReceipts": 67
+      "chapters": 8,
+      "words": 1786,
+      "sourceReceipts": 263
     }
   ],
   "calendarCorrection": {

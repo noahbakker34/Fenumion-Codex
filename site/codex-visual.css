@@ -195,6 +195,7 @@ body.fenumion-world.atlas-workspace-view .atlas-banner { padding:.8rem;margin-bo
 .chronicle-home-stories { display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:1rem;margin:2rem 0; }
 .chronicle-turning-point { display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,.6fr);gap:1rem;padding:1.5rem;text-align:left;border:1px solid #aa8d50;border-radius:8px;background:linear-gradient(120deg,#30291b,#14241d);color:var(--ink);cursor:pointer; }
 .chronicle-feature-copy { display:flex;flex-direction:column;gap:1rem;min-width:0; }
+.chronicle-feature-copy:only-child { grid-column:1/-1; }
 .chronicle-feature-copy>strong { font:400 clamp(1.4rem,2.5vw,2rem)/1.4 var(--serif);color:#f2dfaf; }
 .chronicle-feature-copy>span:not(.chronicle-kicker,.chronicle-feature-action,.chronicle-feature-date) { font:500 1.1rem/1.6 var(--text); }
 .chronicle-feature-date .timeline-calendar-date { font-size:.8rem; }

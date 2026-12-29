@@ -16481,8 +16481,8 @@
         "article": "rifts",
         "section": "rift-brass",
         "location": "Cavern beyond the rift",
-        "people": "Lucido; Scribonia; Pelagia",
-        "summary": "Lucido rallies Scribonia, who kills the last dragon in brass form.",
+        "people": "Lucido; Scribonia; Zera; Pappy; Pelegia / Pin",
+        "summary": "Scribonia takes the shape of a brass dragon. With encouragement from Lucido, he brings down the last dragon in the cavern.",
         "tags": [
           "December source update"
         ],
@@ -16516,7 +16516,8 @@
             "precision": "range",
             "qualifier": "on"
           }
-        }
+        },
+        "story": "brass-dragon-rift"
       }
     ],
     "characters": [
@@ -27693,6 +27694,13 @@
       [
         "History",
         "The Council · Mortality and the Mist"
+      ]
+    ],
+    [
+      "brass-dragon-rift",
+      [
+        "History",
+        "The Brass Dragon in the Rift"
       ]
     ]
   ],
@@ -55149,7 +55157,8 @@
     "siege-of-the-walking-hut",
     "anshar",
     "magnus-and-excess",
-    "babel-council-of-ascension"
+    "babel-council-of-ascension",
+    "brass-dragon-rift"
   ],
   "timelineRegions": [
     {

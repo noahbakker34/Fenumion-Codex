@@ -815,6 +815,18 @@
       "chapters": 5,
       "words": 610,
       "sourceReceipts": 47
+    },
+    {
+      "article": "brass-dragon-rift",
+      "existingPublicAccounts": [
+        "rifts"
+      ],
+      "events": [
+        "Lucido answers Scribonia’s call in the dragon fight"
+      ],
+      "chapters": 3,
+      "words": 427,
+      "sourceReceipts": 32
     }
   ],
   "calendarCorrection": {

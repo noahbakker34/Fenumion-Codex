@@ -1,6 +1,6 @@
 # December 28 Discord handoff
 
-The update adds 38 sections to 37 existing records, including 27 character profiles and seven places. Ten timeline entries link the scenes to their accounts. No place, identity, protected record or media asset was created.
+The update adds 38 sections to 37 existing records, including 27 character profiles and seven places. A further three chapters form the new chronicle The Brass Dragon in the Rift. Ten timeline entries link the scenes to their accounts. No place, identity, protected record or media asset was created.
 
 ## What changed
 
@@ -14,7 +14,7 @@ The update adds 38 sections to 37 existing records, including 27 character profi
 
 ## Evidence and limits
 
-The handoff snapshot is 2026-12-29 04:08 UTC, December 28 locally. All 16 packet hashes and message counts were checked and 15,145 distinct IDs indexed. This was a selective editorial review. It does not imply that every message was read for lore. The 185 cited message blocks have independent hashes and source URLs in [the review file](../content/reference/source-update-2026-12-28.json). Earlier Babel material was checked against existing citations and retained without reimporting it. Public source links point only to the selected scenes.
+The handoff snapshot is 2026-12-29 04:08 UTC, December 28 locally. All 16 packet hashes and message counts were checked and 15,145 distinct IDs indexed. This was a selective editorial review. It does not imply that every message was read for lore. The 209 cited message blocks have independent hashes and source URLs in [the review file](../content/reference/source-update-2026-12-28.json). Earlier Babel material was checked against existing citations and retained without reimporting it. Public source links point only to the selected scenes.
 
 Quest outcomes take precedence. Conversation adds attributed testimony and compatible context. Entries on existing People of Fenumion pages use observed actions from the source scenes. Player-made background was excluded from canon. Gedankin, private reference packets, OOC logs, business, governance, homebrew and spoiler passages were excluded from these additions. No raw messages or controller information are stored here.
 
@@ -22,4 +22,4 @@ The audit counted 53 updated sources, 208 unchanged and one unavailable. The ret
 
 ## Verification
 
-The canonical build contains 688 records and 3,384 sections. Content checks, calendar tests, timeline and event story browser tests passed. All 38 added sections opened at 375 pixels without horizontal page overflow. All ten timeline destinations were exercised signed out. Context buttons use the existing section route where available. Full stories keep their continuous reading layout.
+The canonical build contains 689 records and 3,387 sections. Content checks, calendar tests, timeline and event story browser tests passed. All 38 added sections opened at 375 pixels without horizontal page overflow. All ten timeline destinations were exercised signed out. Context buttons use the existing section route where available. Full stories keep their continuous reading layout.
